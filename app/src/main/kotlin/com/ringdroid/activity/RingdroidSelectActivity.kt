@@ -3,7 +3,6 @@ package com.ringdroid.activity
 import android.os.Bundle
 import android.os.Environment
 import android.provider.MediaStore
-import android.view.View
 import android.widget.SimpleCursorAdapter
 import android.widget.Toast
 import androidx.activity.ComponentActivity

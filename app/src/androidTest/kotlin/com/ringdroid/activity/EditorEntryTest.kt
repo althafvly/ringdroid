@@ -3,7 +3,6 @@ package com.ringdroid.activity
 import android.app.Activity
 import android.app.Instrumentation
 import android.content.Intent
-import android.net.Uri
 import android.os.SystemClock
 import android.provider.MediaStore
 import android.widget.EditText
