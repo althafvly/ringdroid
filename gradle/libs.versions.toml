@@ -1,7 +1,7 @@
 [versions]
 agp = "9.5.3"
 spotless = "8.12.0"
-detekt = "2.0.0-alpha.7"
+detekt = "2.0.0-alpha.8"
 junit = "4.13.2"
 androidx-test-ext-junit = "1.3.0"
 androidx-test-runner = "1.7.0"
