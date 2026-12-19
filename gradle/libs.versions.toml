@@ -7,7 +7,7 @@ androidx-test-ext-junit = "1.3.0"
 androidx-test-runner = "1.7.0"
 androidx-test-core = "1.7.0"
 androidx-activity = "1.13.0"
-androidx-core = "1.19.1"
+androidx-core = "1.20.0"
 
 [libraries]
 junit = { group = "junit", name = "junit", version.ref = "junit" }
