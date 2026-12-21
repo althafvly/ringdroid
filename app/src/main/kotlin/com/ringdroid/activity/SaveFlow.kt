@@ -82,16 +82,17 @@ internal class SaveFlow(
     }
 
     private fun showFollowUp(uri: Uri) {
-        activity.setResult(
-            Activity.RESULT_OK,
-            Intent().setData(uri).addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION),
-        )
-        // When picking content for another app, just return the file.
+        // When picking content for another app, just return the file. Otherwise set no result:
+        // finishing with a URI grant nobody reads can throw if the system refuses the grant.
         if (activity.intent.getBooleanExtra(
                 RingdroidEditActivity.EXTRA_WAS_GET_CONTENT_INTENT,
                 false,
             )
         ) {
+            activity.setResult(
+                Activity.RESULT_OK,
+                Intent().setData(uri).addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION),
+            )
             activity.finish()
             return
         }
