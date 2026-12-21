@@ -41,6 +41,12 @@
     <string name="menu_about">Informacje</string>
     <string name="menu_show_all_audio">Pokaż wszystkie pliki audio</string>
     <string name="menu_show_all_audio_subtitle">Uwzględnij dźwięki systemowe i ukryte</string>
+    <string name="menu_sort_by">Sortuj według</string>
+    <string name="sort_title">Tytuł</string>
+    <string name="sort_artist">Wykonawca</string>
+    <string name="sort_album">Album</string>
+    <string name="sort_date_added">Ostatnio dodane</string>
+    <string name="sort_duration">Czas trwania</string>
 
     <string name="context_menu_delete">Usuń</string>
     <string name="context_menu_default_ringtone">Ustaw jako domyślny dzwonek</string>

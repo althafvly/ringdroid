@@ -4,18 +4,26 @@ import android.view.LayoutInflater
 import android.view.View
 import com.ringdroid.BuildConfig
 import com.ringdroid.R
+import com.ringdroid.data.AudioSort
 import com.ringdroid.databinding.SelectOptionsPopupBinding
 
-/** The select screen's overflow menu: the "show all audio" switch and the about dialog. */
+/** The select screen's overflow menu: the "show all audio" switch, sorting and the about dialog. */
 internal object OptionsPopup {
     private const val WIDTH_DP = 280
     private const val Y_OFFSET_DP = 8
 
-    fun show(anchor: View, showAll: Boolean, onShowAllChanged: (Boolean) -> Unit) {
+    fun show(
+        anchor: View,
+        showAll: Boolean,
+        sort: AudioSort,
+        onShowAllChanged: (Boolean) -> Unit,
+        onSortChanged: (AudioSort) -> Unit,
+    ) {
         val context = anchor.context
         val binding = SelectOptionsPopupBinding.inflate(LayoutInflater.from(context))
         var checked = showAll
         binding.switchShowAll.isChecked = checked
+        binding.menuSortCurrent.setText(SortPopup.labelOf(sort))
         binding.menuAboutVersion.text =
             context.getString(R.string.version_label, BuildConfig.VERSION_NAME)
         val popup = Popups.create(binding.root, WIDTH_DP)
@@ -23,6 +31,10 @@ internal object OptionsPopup {
             checked = !checked
             binding.switchShowAll.isChecked = checked
             onShowAllChanged(checked)
+        }
+        binding.menuItemSort.setOnClickListener {
+            popup.dismiss()
+            SortPopup.show(anchor, sort, onSortChanged)
         }
         binding.menuItemAbout.setOnClickListener {
             popup.dismiss()

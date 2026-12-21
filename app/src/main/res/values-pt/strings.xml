@@ -41,6 +41,12 @@
     <string name="menu_about">Sobre</string>
     <string name="menu_show_all_audio">Mostrar Todo o Áudio</string>
     <string name="menu_show_all_audio_subtitle">Incluir áudios do sistema e ocultos</string>
+    <string name="menu_sort_by">Ordenar por</string>
+    <string name="sort_title">Título</string>
+    <string name="sort_artist">Artista</string>
+    <string name="sort_album">Álbum</string>
+    <string name="sort_date_added">Adicionados recentemente</string>
+    <string name="sort_duration">Duração</string>
 
     <string name="context_menu_delete">Excluir</string>
     <string name="context_menu_default_ringtone">Definir como Toque Padrão</string>

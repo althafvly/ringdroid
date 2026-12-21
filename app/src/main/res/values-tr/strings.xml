@@ -41,6 +41,12 @@
     <string name="menu_about">Hakkında</string>
     <string name="menu_show_all_audio">Tüm Sesleri Göster</string>
     <string name="menu_show_all_audio_subtitle">Sistem ve gizli sesleri dahil et</string>
+    <string name="menu_sort_by">Sırala</string>
+    <string name="sort_title">Başlık</string>
+    <string name="sort_artist">Sanatçı</string>
+    <string name="sort_album">Albüm</string>
+    <string name="sort_date_added">Son eklenenler</string>
+    <string name="sort_duration">Süre</string>
 
     <string name="context_menu_delete">Sil</string>
     <string name="context_menu_default_ringtone">Varsayılan Zil Sesi Olarak Ayarla</string>

@@ -39,6 +39,23 @@ class AudioQueryTest {
     }
 
     @Test
+    fun sortsByTitleByDefault() {
+        assertEquals("title ASC", AudioQuery.build(true, null, extensions, roots).sortOrder)
+    }
+
+    @Test
+    fun sortOrderFollowsChoice() {
+        assertEquals(
+            "artist ASC, title ASC",
+            AudioQuery.build(true, null, extensions, roots, AudioSort.ARTIST).sortOrder,
+        )
+        assertEquals(
+            "date_added DESC",
+            AudioQuery.build(true, null, extensions, roots, AudioSort.DATE_ADDED).sortOrder,
+        )
+    }
+
+    @Test
     fun emptyFilterIsIgnored() {
         assertEquals(
             AudioQuery.build(true, null, extensions, roots).selection,

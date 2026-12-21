@@ -123,10 +123,19 @@ class RingdroidSelectActivity :
             ) { refreshListView() }
         b.btnRecord.setOnClickListener { editorLauncher.open(null) }
         b.btnMore.setOnClickListener { anchor ->
-            OptionsPopup.show(anchor, viewModel.showAll) { showAll ->
-                viewModel.showAll = showAll
-                refreshListView()
-            }
+            OptionsPopup.show(
+                anchor,
+                viewModel.showAll,
+                viewModel.sort,
+                onShowAllChanged = { showAll ->
+                    viewModel.showAll = showAll
+                    refreshListView()
+                },
+                onSortChanged = { sort ->
+                    viewModel.sort = sort
+                    refreshListView()
+                },
+            )
         }
     }
 

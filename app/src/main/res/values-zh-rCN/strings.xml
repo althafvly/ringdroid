@@ -41,6 +41,12 @@
     <string name="menu_about">关于</string>
     <string name="menu_show_all_audio">显示所有音频</string>
     <string name="menu_show_all_audio_subtitle">包含系统和隐藏音频</string>
+    <string name="menu_sort_by">排序方式</string>
+    <string name="sort_title">标题</string>
+    <string name="sort_artist">艺术家</string>
+    <string name="sort_album">专辑</string>
+    <string name="sort_date_added">最近添加</string>
+    <string name="sort_duration">时长</string>
 
     <string name="context_menu_delete">删除</string>
     <string name="context_menu_default_ringtone">设为默认铃声</string>

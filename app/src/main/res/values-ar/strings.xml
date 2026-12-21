@@ -41,6 +41,12 @@
     <string name="menu_about">حول</string>
     <string name="menu_show_all_audio">عرض كل الملفات الصوتية</string>
     <string name="menu_show_all_audio_subtitle">تضمين ملفات الصوت المخفية والنظام</string>
+    <string name="menu_sort_by">ترتيب حسب</string>
+    <string name="sort_title">العنوان</string>
+    <string name="sort_artist">الفنان</string>
+    <string name="sort_album">الألبوم</string>
+    <string name="sort_date_added">المضافة حديثًا</string>
+    <string name="sort_duration">المدة</string>
 
     <string name="context_menu_delete">حذف</string>
     <string name="context_menu_default_ringtone">تعيين كنغمة رنين افتراضية</string>

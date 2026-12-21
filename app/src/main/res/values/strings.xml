@@ -82,6 +82,12 @@
     <string name="menu_about">About</string>
     <string name="menu_show_all_audio">Show All Audio</string>
     <string name="menu_show_all_audio_subtitle">Include system &amp; hidden audio</string>
+    <string name="menu_sort_by">Sort by</string>
+    <string name="sort_title">Title</string>
+    <string name="sort_artist">Artist</string>
+    <string name="sort_album">Album</string>
+    <string name="sort_date_added">Recently added</string>
+    <string name="sort_duration">Duration</string>
 
     <!--
      Context menu items

@@ -41,6 +41,12 @@
     <string name="menu_about">വിവരം</string>
     <string name="menu_show_all_audio">എല്ലാ ഓഡിയോയും കാണിക്കുക</string>
     <string name="menu_show_all_audio_subtitle">സിസ്റ്റം, മറഞ്ഞിരിക്കുന്ന ഓഡിയോകൾ ഉൾപ്പെടുത്തുക</string>
+    <string name="menu_sort_by">ക്രമീകരിക്കുക</string>
+    <string name="sort_title">ശീർഷകം</string>
+    <string name="sort_artist">കലാകാരൻ</string>
+    <string name="sort_album">ആൽബം</string>
+    <string name="sort_date_added">അടുത്തിടെ ചേർത്തവ</string>
+    <string name="sort_duration">ദൈർഘ്യം</string>
 
     <string name="context_menu_delete">ഡിലീറ്റ് ചെയ്യുക</string>
     <string name="context_menu_default_ringtone">ഡിഫോൾട്ട് റിംഗ്‌ടോൺ ആയി സജ്ജമാക്കുക</string>

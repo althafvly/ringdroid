@@ -41,6 +41,12 @@
     <string name="menu_about">情報</string>
     <string name="menu_show_all_audio">すべてのオーディオを表示</string>
     <string name="menu_show_all_audio_subtitle">システムと非表示の音声を含める</string>
+    <string name="menu_sort_by">並べ替え</string>
+    <string name="sort_title">タイトル</string>
+    <string name="sort_artist">アーティスト</string>
+    <string name="sort_album">アルバム</string>
+    <string name="sort_date_added">最近追加した項目</string>
+    <string name="sort_duration">再生時間</string>
 
     <string name="context_menu_delete">削除</string>
     <string name="context_menu_default_ringtone">デフォルトの着信音に設定</string>

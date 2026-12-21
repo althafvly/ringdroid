@@ -9,13 +9,14 @@ import android.provider.MediaStore
 internal class AudioQuery private constructor(
     val selection: String,
     val selectionArgs: Array<String>,
+    val sortOrder: String,
 ) {
     fun run(resolver: ContentResolver, collection: Uri): Cursor? = resolver.query(
         collection,
         PROJECTION,
         selection,
         selectionArgs,
-        MediaStore.Audio.Media.TITLE + " ASC",
+        sortOrder,
     )
 
     companion object {
@@ -46,6 +47,7 @@ internal class AudioQuery private constructor(
             filter: String?,
             extensions: Array<String>,
             storageRoots: List<String>,
+            sort: AudioSort = AudioSort.TITLE,
         ): AudioQuery {
             val args = ArrayList<String>()
             val selection = StringBuilder()
@@ -72,7 +74,7 @@ internal class AudioQuery private constructor(
                     )
                 repeat(SEARCH_COLUMNS.size) { args.add("%$filter%") }
             }
-            return AudioQuery(selection.toString(), args.toTypedArray())
+            return AudioQuery(selection.toString(), args.toTypedArray(), sort.orderBy)
         }
     }
 }

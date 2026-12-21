@@ -41,6 +41,12 @@
     <string name="menu_about">О программе</string>
     <string name="menu_show_all_audio">Показать все аудио</string>
     <string name="menu_show_all_audio_subtitle">Включить системные и скрытые аудио</string>
+    <string name="menu_sort_by">Сортировать по</string>
+    <string name="sort_title">Название</string>
+    <string name="sort_artist">Исполнитель</string>
+    <string name="sort_album">Альбом</string>
+    <string name="sort_date_added">Недавно добавленные</string>
+    <string name="sort_duration">Длительность</string>
 
     <string name="context_menu_delete">Удалить</string>
     <string name="context_menu_default_ringtone">Установить как рингтон по умолчанию</string>

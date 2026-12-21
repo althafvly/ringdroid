@@ -8,11 +8,14 @@ import android.os.Environment
 import android.os.storage.StorageManager
 import android.provider.MediaStore
 import android.util.Log
+import androidx.core.content.edit
 import androidx.core.content.getSystemService
 import androidx.lifecycle.AndroidViewModel
 import com.ringdroid.data.AudioQuery
+import com.ringdroid.data.AudioSort
 import com.ringdroid.soundfile.SoundFile
 import com.ringdroid.util.ListenerEvents
+import com.ringdroid.util.Prefs
 import com.ringdroid.util.RingdroidUtils
 
 /** Queries the audio list in the background and owns the resulting cursor across recreation. */
@@ -24,6 +27,16 @@ internal class SelectViewModel(application: Application) : AndroidViewModel(appl
     val events = ListenerEvents<Listener>()
 
     var showAll = false
+
+    private val prefs = Prefs.get(application)
+
+    var sort: AudioSort =
+        AudioSort.entries.firstOrNull { it.name == prefs.getString(KEY_SORT, null) }
+            ?: AudioSort.TITLE
+        set(value) {
+            field = value
+            prefs.edit { putString(KEY_SORT, value.name) }
+        }
 
     /** Internal sounds, then external ones; null before the first load or when nothing matched. */
     var cursor: Cursor? = null
@@ -44,6 +57,7 @@ internal class SelectViewModel(application: Application) : AndroidViewModel(appl
                 filter,
                 SoundFile.getSupportedExtensions(),
                 storageRoots(),
+                sort,
             )
         val showingAll = showAll
         val resolver = getApplication<Application>().contentResolver
@@ -126,5 +140,6 @@ internal class SelectViewModel(application: Application) : AndroidViewModel(appl
 
     private companion object {
         const val TAG = "SelectViewModel"
+        const val KEY_SORT = "select_sort"
     }
 }
