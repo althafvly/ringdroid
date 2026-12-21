@@ -93,6 +93,7 @@
     <string name="bad_extension_error">Désolé, Ringdroid n\'est pas encore capable de modifier les fichiers de type</string>
     <string name="no_extension_error">Désolé, Ringdroid ne peut pas modifier un fichier s\'il n\'a pas d\'extension comme .mp3 ou .wav</string>
     <string name="success_contact_ringtone">Sonnerie attribuée avec succès à:</string>
+    <string name="assign_contact_failed">Impossible d\'attribuer la sonnerie à ce contact.</string>
 
     <string name="about_title">À propos de Ringdroid</string>
     <string name="about_text_html">

@@ -93,6 +93,7 @@
     <string name="bad_extension_error">Üzgünüz, Ringdroid henüz bu türdeki dosyaları düzenleyemiyor</string>
     <string name="no_extension_error">Üzgünüz, Ringdroid, .mp3 veya .wav gibi bir uzantısı olmayan bir dosyayı düzenleyemez</string>
     <string name="success_contact_ringtone">Zil sesi başarıyla atandı:</string>
+    <string name="assign_contact_failed">Zil sesi bu kişiye atanamadı.</string>
 
     <string name="about_title">Ringdroid Hakkında</string>
     <string name="about_text_html">

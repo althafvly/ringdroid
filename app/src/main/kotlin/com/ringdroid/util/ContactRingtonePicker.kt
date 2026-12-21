@@ -67,33 +67,46 @@ class ContactRingtonePicker(
         val ringtone = pending.uri
         pending.uri = null
         if (contactUri != null && ringtone != null) {
-            try {
-                assign(contactUri, ringtone)
-            } catch (e: SecurityException) {
-                Log.e(TAG, "Failed to assign ringtone to $contactUri", e)
-            } catch (e: IllegalArgumentException) {
-                Log.e(TAG, "Failed to assign ringtone to $contactUri", e)
-            }
+            val name =
+                try {
+                    assign(contactUri, ringtone)
+                } catch (e: SecurityException) {
+                    Log.e(TAG, "Failed to assign ringtone to $contactUri", e)
+                    null
+                } catch (e: IllegalArgumentException) {
+                    Log.e(TAG, "Failed to assign ringtone to $contactUri", e)
+                    null
+                }
+            val message =
+                if (name != null) {
+                    activity.getString(R.string.success_contact_ringtone) + " " + name
+                } else {
+                    activity.getString(R.string.assign_contact_failed)
+                }
+            Toast.makeText(activity, message, Toast.LENGTH_SHORT).show()
         }
         onDone.run()
     }
 
-    private fun assign(contactUri: Uri, ringtone: Uri) {
+    /** Returns the contact's name, or null if [contactUri] didn't resolve to a contact. */
+    private fun assign(contactUri: Uri, ringtone: Uri): String? {
+        val (id, name) = lookUp(contactUri) ?: return null
+        val uri = ContentUris.withAppendedId(Contacts.CONTENT_URI, id)
+        val values = ContentValues().apply { put(Contacts.CUSTOM_RINGTONE, ringtone.toString()) }
+        return if (activity.contentResolver.update(uri, values, null, null) > 0) name else null
+    }
+
+    // Some contact pickers return rows without the requested columns.
+    private fun lookUp(contactUri: Uri): Pair<Long, String>? {
         val projection = arrayOf(Contacts._ID, Contacts.DISPLAY_NAME)
-        activity.contentResolver.query(contactUri, projection, null, null, null)?.use { c ->
-            if (c.moveToFirst()) {
-                val uri = ContentUris.withAppendedId(Contacts.CONTENT_URI, c.getLong(0))
-                val values =
-                    ContentValues().apply {
-                        put(
-                            Contacts.CUSTOM_RINGTONE,
-                            ringtone.toString(),
-                        )
-                    }
-                activity.contentResolver.update(uri, values, null, null)
-                val message =
-                    activity.getString(R.string.success_contact_ringtone) + " " + c.getString(1)
-                Toast.makeText(activity, message, Toast.LENGTH_SHORT).show()
+        return activity.contentResolver.query(contactUri, projection, null, null, null)?.use { c ->
+            val idColumn = c.getColumnIndex(Contacts._ID)
+            val nameColumn = c.getColumnIndex(Contacts.DISPLAY_NAME)
+            if (idColumn >= 0 && c.moveToFirst() && !c.isNull(idColumn)) {
+                val name = if (nameColumn >= 0) c.getString(nameColumn).orEmpty() else ""
+                c.getLong(idColumn) to name
+            } else {
+                null
             }
         }
     }

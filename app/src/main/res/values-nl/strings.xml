@@ -93,6 +93,7 @@
     <string name="bad_extension_error">Sorry, Ringdroid is nog niet in staat om bestanden van het type</string>
     <string name="no_extension_error">Sorry, Ringdroid kan een bestand niet bewerken als het geen extensie heeft zoals .mp3 of .wav</string>
     <string name="success_contact_ringtone">Beltoon succesvol toegewezen aan:</string>
+    <string name="assign_contact_failed">Kan de beltoon niet aan dit contact toewijzen.</string>
 
     <string name="about_title">Over Ringdroid</string>
     <string name="about_text_html">

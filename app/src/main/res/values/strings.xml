@@ -160,6 +160,7 @@
      Choose Contact Activity
      -->
     <string name="success_contact_ringtone">Successfully assigned ringtone to:</string>
+    <string name="assign_contact_failed">Couldn\'t assign the ringtone to this contact.</string>
 
     <!--
      About

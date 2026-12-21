@@ -93,6 +93,7 @@
     <string name="bad_extension_error">申し訳ありませんが、Ringdroidはまだこの種類のファイルを編集できません</string>
     <string name="no_extension_error">申し訳ありませんが、ファイルに.mp3や.wavなどの拡張子がない場合、Ringdroidは編集できません</string>
     <string name="success_contact_ringtone">着信音が正常に割り当てられました:</string>
+    <string name="assign_contact_failed">この連絡先に着信音を設定できませんでした。</string>
 
     <string name="about_title">Ringdroidについて</string>
     <string name="about_text_html">
