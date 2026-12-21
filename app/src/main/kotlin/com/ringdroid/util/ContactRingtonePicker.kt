@@ -1,6 +1,7 @@
 package com.ringdroid.util
 
 import android.Manifest
+import android.content.ActivityNotFoundException
 import android.content.ContentUris
 import android.content.ContentValues
 import android.content.pm.PackageManager
@@ -25,7 +26,7 @@ class ContactRingtonePicker(
     private val permissionLauncher =
         activity.registerForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
             if (granted) {
-                pickLauncher.launch(null)
+                launchPicker()
             } else {
                 Toast
                     .makeText(
@@ -45,9 +46,20 @@ class ContactRingtonePicker(
         if (activity.checkSelfPermission(Manifest.permission.WRITE_CONTACTS) ==
             PackageManager.PERMISSION_GRANTED
         ) {
-            pickLauncher.launch(null)
+            launchPicker()
         } else {
             permissionLauncher.launch(Manifest.permission.WRITE_CONTACTS)
+        }
+    }
+
+    private fun launchPicker() {
+        try {
+            pickLauncher.launch(null)
+        } catch (e: ActivityNotFoundException) {
+            Log.e(TAG, "No contact picker available", e)
+            pending.uri = null
+            Toast.makeText(activity, R.string.no_contacts_app, Toast.LENGTH_LONG).show()
+            onDone.run()
         }
     }
 

@@ -119,6 +119,7 @@
     </string>
 
     <string name="require_contacts_permission">Proszę włączyć uprawnienie do kontaktów, aby przypisać dzwonek.</string>
+    <string name="no_contacts_app">Nie znaleziono aplikacji kontaktów.</string>
     <string name="required_mic_permission">Wymagane uprawnienie mikrofonu do nagrywania dźwięku</string>
     <string name="required_storage_permission">Wymagane uprawnienie do pamięci, aby wyświetlić listę plików audio</string>
     <string name="required_system_modify_permission">Wymagane jest uprawnienie do modyfikacji ustawień systemowych, aby ustawić dzwonek</string>

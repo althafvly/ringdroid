@@ -190,6 +190,7 @@
     </string>
 
     <string name="require_contacts_permission">Please enable contacts permission to assign a ringtone.</string>
+    <string name="no_contacts_app">No contacts app found.</string>
     <string name="required_mic_permission">Microphone permission required to record audio</string>
     <string name="required_storage_permission">Storage permission required to list audio files</string>
     <string name="required_system_modify_permission">Modify system settings permission is required to set ringtone</string>

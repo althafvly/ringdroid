@@ -119,6 +119,7 @@
     </string>
 
     <string name="require_contacts_permission">请启用联系人权限以分配铃声。</string>
+    <string name="no_contacts_app">未找到通讯录应用。</string>
     <string name="required_mic_permission">录制音频需要麦克风权限</string>
     <string name="required_storage_permission">列出音频文件需要存储权限</string>
     <string name="required_system_modify_permission">设置铃声需要修改系统设置权限</string>

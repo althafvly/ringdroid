@@ -1,8 +1,6 @@
 package com.ringdroid.activity
 
-import android.content.ActivityNotFoundException
 import android.media.RingtoneManager
-import android.util.Log
 import android.view.View
 import androidx.activity.ComponentActivity
 import com.ringdroid.data.AudioRow
@@ -45,11 +43,7 @@ internal class RowActions(
                 }
 
                 override fun onAssignContact() {
-                    try {
-                        contactPicker.pick(row.uri)
-                    } catch (e: ActivityNotFoundException) {
-                        Log.e(TAG, "Couldn't open the contact picker", e)
-                    }
+                    contactPicker.pick(row.uri)
                 }
 
                 override fun onDelete() {
@@ -57,9 +51,5 @@ internal class RowActions(
                 }
             },
         )
-    }
-
-    private companion object {
-        const val TAG = "RowActions"
     }
 }

@@ -119,6 +119,7 @@
     </string>
 
     <string name="require_contacts_permission">Si prega di abilitare il permesso dei contatti per assegnare una suoneria.</string>
+    <string name="no_contacts_app">Nessuna app Contatti trovata.</string>
     <string name="required_mic_permission">Permesso microfono richiesto per registrare l\'audio</string>
     <string name="required_storage_permission">Permesso di archiviazione richiesto per elencare i file audio</string>
     <string name="required_system_modify_permission">Il permesso di modifica delle impostazioni di sistema è richiesto per impostare la suoneria</string>

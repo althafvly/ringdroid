@@ -2,11 +2,9 @@ package com.ringdroid.activity
 
 import android.app.Activity
 import android.app.AlertDialog
-import android.content.ActivityNotFoundException
 import android.content.Intent
 import android.media.RingtoneManager
 import android.net.Uri
-import android.util.Log
 import android.widget.Toast
 import androidx.activity.ComponentActivity
 import com.ringdroid.R
@@ -128,7 +126,7 @@ internal class SaveFlow(
                         }
 
                         AfterSaveActionDialog.ACTION_CHOOSE_CONTACT -> {
-                            chooseContact(uri)
+                            contactPicker.pick(uri)
                         }
 
                         else -> {
@@ -143,17 +141,5 @@ internal class SaveFlow(
     // A recreated editor shouldn't offer the follow-up again once one was chosen.
     private fun onFollowUpChosen() {
         viewModel.savedUri = null
-    }
-
-    private fun chooseContact(uri: Uri) {
-        try {
-            contactPicker.pick(uri)
-        } catch (e: ActivityNotFoundException) {
-            Log.e(TAG, "Couldn't open the contact picker", e)
-        }
-    }
-
-    private companion object {
-        const val TAG = "SaveFlow"
     }
 }
