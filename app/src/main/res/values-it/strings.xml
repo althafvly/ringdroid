@@ -87,9 +87,6 @@
     <string name="no_unique_filename">Impossibile trovare un nome file univoco</string>
     <string name="bad_extension_error">Spiacenti, Ringdroid non è ancora in grado di modificare file di tipo</string>
     <string name="no_extension_error">Spiacenti, Ringdroid non può modificare un file se non ha un\'estensione come .mp3 o .wav</string>
-    <string name="sdcard_readonly">Spiacenti, la scheda SD è montata in sola lettura e Ringdroid richiede che sia scrivibile.</string>
-    <string name="no_sdcard">Spiacenti, Ringdroid non può essere eseguito senza una scheda SD inserita.</string>
-    <string name="sdcard_shared">Spiacenti, Ringdroid non può essere eseguito mentre il dispositivo è montato come dispositivo USB.</string>
 
     <string name="required_storage_permission">Permesso di archiviazione richiesto per elencare i file audio</string>
     <string name="required_mic_permission">Permesso microfono richiesto per registrare l\'audio</string>

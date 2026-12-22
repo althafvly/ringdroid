@@ -87,9 +87,6 @@
     <string name="no_unique_filename">No se puede encontrar un nombre de archivo único</string>
     <string name="bad_extension_error">Lo sentimos, Ringdroid aún no puede editar archivos del tipo</string>
     <string name="no_extension_error">Lo sentimos, Ringdroid no puede editar un archivo si no tiene una extensión como .mp3 o .wav</string>
-    <string name="sdcard_readonly">Lo sentimos, la tarjeta SD está montada como de solo lectura y Ringdroid requiere que sea editable.</string>
-    <string name="no_sdcard">Lo sentimos, Ringdroid no puede ejecutarse a menos que haya insertado una tarjeta SD.</string>
-    <string name="sdcard_shared">Lo sentimos, Ringdroid no puede ejecutarse mientras su teléfono está montado como un dispositivo USB.</string>
 
     <string name="required_storage_permission">Se requiere permiso de almacenamiento para listar archivos de audio</string>
     <string name="required_mic_permission">Se requiere permiso de micrófono para grabar audio</string>

@@ -87,9 +87,6 @@
     <string name="no_unique_filename">無法找到唯一的檔案名稱</string>
     <string name="bad_extension_error">抱歉，Ringdroid 尚不能編輯此類型的檔案</string>
     <string name="no_extension_error">抱歉，如果檔案沒有 .mp3 或 .wav 等副檔名，Ringdroid 無法編輯它</string>
-    <string name="sdcard_readonly">抱歉，SD卡已掛載為唯讀，而Ringdroid要求它是可寫入的。</string>
-    <string name="no_sdcard">抱歉，除非您插入了SD卡，否則Ringdroid無法執行。</string>
-    <string name="sdcard_shared">抱歉，當您的手機作為USB設備掛載時，Ringdroid無法執行。</string>
 
     <string name="required_storage_permission">列出音訊檔案需要儲存權限</string>
     <string name="required_mic_permission">錄製音訊需要麥克風權限</string>

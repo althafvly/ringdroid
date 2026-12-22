@@ -87,9 +87,6 @@
     <string name="no_unique_filename">തനതായ ഫയൽ നാമം കണ്ടെത്താൻ കഴിഞ്ഞില്ല</string>
     <string name="bad_extension_error">ക്ഷമിക്കണം, Ringdroid-ന് ഈ തരം ഫയലുകൾ എഡിറ്റ് ചെയ്യാൻ ഇതുവരെ കഴിഞ്ഞിട്ടില്ല</string>
     <string name="no_extension_error">ക്ഷമിക്കണം, .mp3 അല്ലെങ്കിൽ .wav പോലുള്ള എക്സ്റ്റൻഷൻ ഇല്ലെങ്കിൽ Ringdroid-ന് ഒരു ഫയൽ എഡിറ്റ് ചെയ്യാൻ കഴിയില്ല</string>
-    <string name="sdcard_readonly">ക്ഷമിക്കണം, SD കാർഡ് റീഡ്-ഓൺലിയായി മൗണ്ട് ചെയ്‌തിരിക്കുന്നു. Ringdroid-ന് എഴുതാനാകണം.</string>
-    <string name="no_sdcard">ക്ഷമിക്കണം, SD കാർഡ് ഇട്ടിട്ടില്ലെങ്കിൽ Ringdroid പ്രവർത്തിപ്പിക്കാൻ കഴിയില്ല.</string>
-    <string name="sdcard_shared">ക്ഷമിക്കണം, നിങ്ങളുടെ ഹാൻഡ്‌സെറ്റ് ഒരു USB ഉപകരണമായി മൗണ്ട് ചെയ്‌തിരിക്കുമ്പോൾ Ringdroid-ന് പ്രവർത്തിക്കാൻ കഴിയില്ല.</string>
 
     <string name="required_storage_permission">ഓഡിയോ ഫയലുകൾ ലിസ്റ്റ് ചെയ്യാൻ സ്റ്റോറേജ് പെർമിഷൻ ആവശ്യമാണ്</string>
     <string name="required_mic_permission">ഓഡിയോ റെക്കോർഡ് ചെയ്യാൻ മൈക്രോഫോൺ പെർമിഷൻ ആവശ്യമാണ്</string>

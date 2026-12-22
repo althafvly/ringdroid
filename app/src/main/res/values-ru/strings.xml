@@ -87,9 +87,6 @@
     <string name="no_unique_filename">Не удалось найти уникальное имя файла</string>
     <string name="bad_extension_error">К сожалению, Ringdroid еще не может редактировать файлы типа</string>
     <string name="no_extension_error">К сожалению, Ringdroid не может редактировать файл, если у него нет расширения, например .mp3 или .wav</string>
-    <string name="sdcard_readonly">К сожалению, SD-карта смонтирована только для чтения, а Ringdroid требует, чтобы она была доступна для записи.</string>
-    <string name="no_sdcard">К сожалению, Ringdroid не может работать, если не вставлена SD-карта.</string>
-    <string name="sdcard_shared">К сожалению, Ringdroid не может работать, пока ваш телефон смонтирован как USB-устройство.</string>
 
     <string name="required_storage_permission">Требуется разрешение на хранение для отображения списка аудиофайлов</string>
     <string name="required_mic_permission">Требуется разрешение микрофона для записи аудио</string>

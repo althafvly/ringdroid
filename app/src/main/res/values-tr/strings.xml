@@ -87,9 +87,6 @@
     <string name="no_unique_filename">Benzersiz dosya adı bulunamadı</string>
     <string name="bad_extension_error">Üzgünüz, Ringdroid henüz bu türdeki dosyaları düzenleyemiyor</string>
     <string name="no_extension_error">Üzgünüz, Ringdroid, .mp3 veya .wav gibi bir uzantısı olmayan bir dosyayı düzenleyemez</string>
-    <string name="sdcard_readonly">Üzgünüz, SD Kart salt okunur olarak bağlanmış ve Ringdroid yazılabilir olmasını gerektiriyor.</string>
-    <string name="no_sdcard">Üzgünüz, bir SD Kart takılı olmadıkça Ringdroid çalışamaz.</string>
-    <string name="sdcard_shared">Üzgünüz, cep telefonunuz bir USB cihazı olarak bağlıyken Ringdroid çalışamaz.</string>
 
     <string name="required_storage_permission">Ses dosyalarını listelemek için depolama izni gereklidir</string>
     <string name="required_mic_permission">Ses kaydetmek için mikrofon izni gereklidir</string>

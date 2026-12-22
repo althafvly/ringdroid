@@ -87,9 +87,6 @@
     <string name="no_unique_filename">一意のファイル名を見つけることができません</string>
     <string name="bad_extension_error">申し訳ありませんが、Ringdroidはまだこの種類のファイルを編集できません</string>
     <string name="no_extension_error">申し訳ありませんが、ファイルに.mp3や.wavなどの拡張子がない場合、Ringdroidは編集できません</string>
-    <string name="sdcard_readonly">申し訳ありませんが、SDカードが読み取り専用でマウントされており、Ringdroidは書き込み可能である必要があります。</string>
-    <string name="no_sdcard">申し訳ありませんが、SDカードが挿入されていないとRingdroidは実行できません。</string>
-    <string name="sdcard_shared">申し訳ありませんが、ハンドセットがUSBデバイスとしてマウントされている間、Ringdroidは実行できません。</string>
 
     <string name="required_storage_permission">オーディオファイルを一覧表示するにはストレージ権限が必要です</string>
     <string name="required_mic_permission">オーディオを録音するにはマイク権限が必要です</string>

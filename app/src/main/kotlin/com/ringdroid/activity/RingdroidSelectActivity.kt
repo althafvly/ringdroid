@@ -1,7 +1,6 @@
 package com.ringdroid.activity
 
 import android.os.Bundle
-import android.os.Environment
 import android.provider.MediaStore
 import android.widget.SimpleCursorAdapter
 import android.widget.Toast
@@ -15,7 +14,6 @@ import com.ringdroid.databinding.MediaSelectBinding
 import com.ringdroid.dialog.OptionsPopup
 import com.ringdroid.util.PermissionUtils
 import com.ringdroid.util.RingdroidUtils
-import com.ringdroid.util.showFinalAlert
 import com.ringdroid.view.AudioRowBinder
 import com.ringdroid.view.SearchToolbarHelper
 import com.ringdroid.viewmodel.SelectViewModel
@@ -43,18 +41,6 @@ class RingdroidSelectActivity :
         }
         if (savedInstanceState == null) {
             editorLauncher.openIncoming(intent)
-        }
-
-        val storageError =
-            when (Environment.getExternalStorageState()) {
-                Environment.MEDIA_MOUNTED -> null
-                Environment.MEDIA_MOUNTED_READ_ONLY -> R.string.sdcard_readonly
-                Environment.MEDIA_SHARED -> R.string.sdcard_shared
-                else -> R.string.no_sdcard
-            }
-        if (storageError != null) {
-            showFinalAlert(this, getText(storageError))
-            return
         }
 
         val b = MediaSelectBinding.inflate(layoutInflater)

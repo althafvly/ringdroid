@@ -87,9 +87,6 @@
     <string name="no_unique_filename">Kan geen unieke bestandsnaam vinden</string>
     <string name="bad_extension_error">Sorry, Ringdroid is nog niet in staat om bestanden van het type</string>
     <string name="no_extension_error">Sorry, Ringdroid kan een bestand niet bewerken als het geen extensie heeft zoals .mp3 of .wav</string>
-    <string name="sdcard_readonly">Sorry, de SD-kaart is alleen-lezen gemount en Ringdroid vereist dat deze beschrijfbaar is.</string>
-    <string name="no_sdcard">Sorry, Ringdroid kan niet worden uitgevoerd tenzij u een SD-kaart hebt geplaatst.</string>
-    <string name="sdcard_shared">Sorry, Ringdroid kan niet worden uitgevoerd terwijl uw toestel is gemount als een USB-apparaat.</string>
 
     <string name="required_storage_permission">Opslagtoestemming vereist om audiobestanden weer te geven</string>
     <string name="required_mic_permission">Microfoon toestemming vereist om audio op te nemen</string>
