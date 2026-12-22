@@ -17,9 +17,7 @@ jobs:
           java-version: '21'
 
       - name: Build and test with Gradle
-        run: >
-          ./gradlew spotlessCheck detekt detektMain detektTest assembleFdroidDebug
-          assembleFdroidDebugAndroidTest testFdroidDebugUnitTest lintFdroidDebug
+        run: ./gradlew spotlessCheck detektMain detektTest assemble assembleAndroidTest test lint
 
       - name: Upload test reports
         if: always()
@@ -37,11 +35,11 @@ jobs:
           path: |
             app/build/reports/detekt/**
 
-      - name: Upload APK artifact
+      - name: Upload APK artifacts
         uses: actions/upload-artifact@v7
         with:
-          name: app-debug
-          path: app/build/outputs/apk/fdroid/debug/app-fdroid-debug.apk
+          name: apks
+          path: app/build/outputs/apk/**/*.apk
 
       - name: Android Lint Report
         uses: yutailang0119/action-android-lint@v6
