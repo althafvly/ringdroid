@@ -38,11 +38,11 @@ internal class EditorLauncher(private val activity: ComponentActivity) {
         }
     }
 
-    /** Opens the editor for audio viewed or shared from another app. */
+    /** Opens the editor for audio viewed, edited or shared from another app. */
     fun openIncoming(intent: Intent) {
         val uri =
             when (intent.action) {
-                Intent.ACTION_VIEW -> {
+                Intent.ACTION_VIEW, Intent.ACTION_EDIT -> {
                     intent.data
                 }
 

@@ -153,16 +153,12 @@ class SoundFile private constructor() {
             arrayOf(
                 "mp3",
                 "wav",
-                "3gpp",
-                "3gp",
                 "amr",
                 "aac",
                 "m4a",
                 "ogg",
                 "flac",
                 "opus",
-                "wma",
-                "mkv",
             )
 
         fun getSupportedExtensions(): Array<String> = SUPPORTED_EXTENSIONS.copyOf()

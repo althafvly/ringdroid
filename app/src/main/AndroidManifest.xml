@@ -57,7 +57,8 @@
         android:supportsRtl="true"
         android:theme="@style/AppTheme.NoActionBar">
 
-        <!-- Main activity that's launched when the user opens Ringdroid. -->
+        <!-- Main activity: the audio list. Also takes supported audio picked, viewed, edited or
+        shared from other apps and passes it to the editor. -->
         <activity
             android:name=".activity.RingdroidSelectActivity"
             android:exported="true">
@@ -65,11 +66,30 @@
                 <action android:name="android.intent.action.GET_CONTENT" />
                 <action android:name="android.intent.action.VIEW" />
                 <action android:name="android.intent.action.SEND" />
+                <action android:name="android.intent.action.EDIT" />
 
                 <category android:name="android.intent.category.DEFAULT" />
                 <category android:name="android.intent.category.OPENABLE" />
 
-                <data android:mimeType="audio/*" />
+                <data android:mimeType="audio/mpeg" />
+                <data android:mimeType="audio/mp3" />
+                <data android:mimeType="audio/wav" />
+                <data android:mimeType="audio/x-wav" />
+                <data android:mimeType="audio/wave" />
+                <data android:mimeType="audio/amr" />
+                <data android:mimeType="audio/amr-wb" />
+                <data android:mimeType="audio/aac" />
+                <data android:mimeType="audio/x-aac" />
+                <data android:mimeType="audio/aac-adts" />
+                <data android:mimeType="audio/mp4" />
+                <data android:mimeType="audio/m4a" />
+                <data android:mimeType="audio/x-m4a" />
+                <data android:mimeType="audio/mp4a-latm" />
+                <data android:mimeType="audio/ogg" />
+                <data android:mimeType="audio/vorbis" />
+                <data android:mimeType="audio/opus" />
+                <data android:mimeType="audio/flac" />
+                <data android:mimeType="audio/x-flac" />
             </intent-filter>
 
         </activity>
@@ -85,20 +105,13 @@
             </intent-filter>
         </activity-alias>
 
-        <!-- Activity for actually editing a particular audio file.
-        Controls viewing the waveform, setting the start and end
-        positions, playback, and triggering saving of the output
-        file. -->
+        <!-- Editor for one audio file: waveform, start and end markers, playback and saving.
+        Only opened by Ringdroid itself. -->
         <activity
             android:name=".activity.RingdroidEditActivity"
-            android:exported="true"
+            android:exported="false"
             android:hardwareAccelerated="true"
-            android:windowSoftInputMode="adjustResize">
-            <intent-filter android:label="@string/edit_intent">
-                <action android:name="android.intent.action.EDIT" />
-                <data android:mimeType="audio/*" />
-            </intent-filter>
-        </activity>
+            android:windowSoftInputMode="adjustResize" />
 
     </application>
 
