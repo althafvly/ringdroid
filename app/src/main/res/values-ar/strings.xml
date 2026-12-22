@@ -4,7 +4,6 @@
     <string name="button_start_record_activity">تسجيل جديد</string>
     <string name="button_options">خيارات</string>
     <string name="list_is_empty">لا توجد ملفات صوتية. فعّل خيار "إظهار كل الصوتيات" من قائمة النقاط الثلاث لعرض ملفات النظام الصوتية.</string>
-    <string name="icon_media">وسائط</string>
 
     <string name="menu_show_all_audio">عرض كل الملفات الصوتية</string>
     <string name="menu_show_all_audio_subtitle">تضمين ملفات الصوت المخفية والنظام</string>

@@ -4,7 +4,6 @@
     <string name="button_start_record_activity">नया रिकॉर्ड करें</string>
     <string name="button_options">विकल्प</string>
     <string name="list_is_empty">कोई ऑडियो फ़ाइल नहीं मिली। सिस्टम की ऑडियो फ़ाइलें देखने के लिए तीन-डॉट मेनू से “सभी ऑडियो दिखाएँ” सक्षम करें।</string>
-    <string name="icon_media">मीडिया</string>
 
     <string name="menu_show_all_audio">सभी ऑडियो दिखाएँ</string>
     <string name="menu_show_all_audio_subtitle">सिस्टम और छिपे हुए ऑडियो शामिल करें</string>

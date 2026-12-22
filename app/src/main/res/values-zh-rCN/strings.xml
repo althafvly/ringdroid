@@ -4,7 +4,6 @@
     <string name="button_start_record_activity">录制新内容</string>
     <string name="button_options">选项</string>
     <string name="list_is_empty">未找到音频文件。请在右上角三点菜单中启用“显示所有音频”以查看系统音频文件。</string>
-    <string name="icon_media">媒体</string>
 
     <string name="menu_show_all_audio">显示所有音频</string>
     <string name="menu_show_all_audio_subtitle">包含系统和隐藏音频</string>

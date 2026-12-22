@@ -4,7 +4,6 @@
     <string name="button_start_record_activity">Registra Nuovo</string>
     <string name="button_options">Opzioni</string>
     <string name="list_is_empty">Nessun file audio trovato. Abilita “Mostra tutti gli audio” dal menu con i tre punti per visualizzare i file audio di sistema.</string>
-    <string name="icon_media">Media</string>
 
     <string name="menu_show_all_audio">Mostra tutti gli audio</string>
     <string name="menu_show_all_audio_subtitle">Includi audio di sistema e nascosti</string>

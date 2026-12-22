@@ -4,7 +4,6 @@
     <string name="button_start_record_activity">Enregistrer Nouveau</string>
     <string name="button_options">Options</string>
     <string name="list_is_empty">Aucun fichier audio trouvé. Activez « Afficher tous les fichiers audio » depuis le menu à trois points pour voir les fichiers audio du système.</string>
-    <string name="icon_media">Média</string>
 
     <string name="menu_show_all_audio">Afficher tous les fichiers audio</string>
     <string name="menu_show_all_audio_subtitle">Inclure les fichiers audio système et masqués</string>

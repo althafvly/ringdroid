@@ -4,7 +4,6 @@
     <string name="button_start_record_activity">പുതിയത് റെക്കോർഡ് ചെയ്യുക</string>
     <string name="button_options">ഓപ്ഷനുകൾ</string>
     <string name="list_is_empty">ഓഡിയോ ഫയലുകളൊന്നും കണ്ടെത്താനായില്ല. സിസ്റ്റം ഓഡിയോ ഫയലുകൾ കാണുന്നതിന് മൂന്ന്-ഡോട്ട് മെനുവിൽ നിന്ന് “എല്ലാ ഓഡിയോയും കാണിക്കുക” സജ്ജമാക്കുക.</string>
-    <string name="icon_media">മീഡിയ</string>
 
     <string name="menu_show_all_audio">എല്ലാ ഓഡിയോയും കാണിക്കുക</string>
     <string name="menu_show_all_audio_subtitle">സിസ്റ്റം, മറഞ്ഞിരിക്കുന്ന ഓഡിയോകൾ ഉൾപ്പെടുത്തുക</string>

@@ -4,7 +4,6 @@
     <string name="button_start_record_activity">Записать новый</string>
     <string name="button_options">Настройки</string>
     <string name="list_is_empty">Аудиофайлы не найдены. Включите «Показать все аудио» в меню с тремя точками, чтобы просмотреть системные аудиофайлы.</string>
-    <string name="icon_media">Медиа</string>
 
     <string name="menu_show_all_audio">Показать все аудио</string>
     <string name="menu_show_all_audio_subtitle">Включить системные и скрытые аудио</string>

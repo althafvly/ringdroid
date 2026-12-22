@@ -4,7 +4,6 @@
     <string name="button_start_record_activity">新しく録音</string>
     <string name="button_options">オプション</string>
     <string name="list_is_empty">オーディオファイルが見つかりません。システムのオーディオファイルを表示するには、三点メニューから「すべてのオーディオを表示」を有効にしてください。</string>
-    <string name="icon_media">メディア</string>
 
     <string name="menu_show_all_audio">すべてのオーディオを表示</string>
     <string name="menu_show_all_audio_subtitle">システムと非表示の音声を含める</string>

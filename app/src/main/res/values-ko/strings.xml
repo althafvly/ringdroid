@@ -4,7 +4,6 @@
     <string name="button_start_record_activity">새로 녹음</string>
     <string name="button_options">옵션</string>
     <string name="list_is_empty">오디오 파일이 없습니다. 시스템 오디오 파일을 보려면 오른쪽 상단의 점 세 개 메뉴에서 ‘모든 오디오 표시’를 활성화하세요.</string>
-    <string name="icon_media">미디어</string>
 
     <string name="menu_show_all_audio">모든 오디오 표시</string>
     <string name="menu_show_all_audio_subtitle">시스템 및 숨김 오디오 포함</string>

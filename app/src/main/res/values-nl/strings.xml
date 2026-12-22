@@ -4,7 +4,6 @@
     <string name="button_start_record_activity">Nieuwe opname</string>
     <string name="button_options">Opties</string>
     <string name="list_is_empty">Geen audiobestanden gevonden. Schakel ‘Alle audio tonen’ in via het menu met drie puntjes om systeemaudiobestanden te bekijken.</string>
-    <string name="icon_media">Media</string>
 
     <string name="menu_show_all_audio">Toon alle audio</string>
     <string name="menu_show_all_audio_subtitle">Systeem- en verborgen audio opnemen</string>

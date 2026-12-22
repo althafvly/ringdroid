@@ -4,7 +4,6 @@
     <string name="button_start_record_activity">Yeni Kaydet</string>
     <string name="button_options">Seçenekler</string>
     <string name="list_is_empty">Ses dosyası bulunamadı. Sistem ses dosyalarını görmek için üç nokta menüsünden “Tüm sesleri göster” seçeneğini etkinleştirin.</string>
-    <string name="icon_media">Medya</string>
 
     <string name="menu_show_all_audio">Tüm Sesleri Göster</string>
     <string name="menu_show_all_audio_subtitle">Sistem ve gizli sesleri dahil et</string>

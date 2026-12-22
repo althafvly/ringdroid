@@ -4,7 +4,6 @@
     <string name="button_start_record_activity">Neu aufnehmen</string>
     <string name="button_options">Optionen</string>
     <string name="list_is_empty">Keine Audiodateien gefunden. Aktivieren Sie „Alle Audiodateien anzeigen“ über das Drei-Punkte-Menü, um Systemaudiodateien anzuzeigen.</string>
-    <string name="icon_media">Medien</string>
 
     <string name="menu_show_all_audio">Alle Audiodateien anzeigen</string>
     <string name="menu_show_all_audio_subtitle">System- und versteckte Audiodateien einbeziehen</string>

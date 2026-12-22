@@ -4,7 +4,6 @@
     <string name="button_start_record_activity">Gravar Novo</string>
     <string name="button_options">Opções</string>
     <string name="list_is_empty">Nenhum arquivo de áudio encontrado. Ative “Mostrar todos os áudios” no menu de três pontos para visualizar os arquivos de áudio do sistema.</string>
-    <string name="icon_media">Mídia</string>
 
     <string name="menu_show_all_audio">Mostrar Todo o Áudio</string>
     <string name="menu_show_all_audio_subtitle">Incluir áudios do sistema e ocultos</string>
