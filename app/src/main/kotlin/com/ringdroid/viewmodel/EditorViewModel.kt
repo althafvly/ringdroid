@@ -53,6 +53,8 @@ internal class EditorViewModel(application: Application) : AndroidViewModel(appl
         private set
     var amplifyFactor = 1.0f
     var zoomLevel: Int? = null
+    var playStartMsec = 0
+    var playEndMsec = 0
     val selection = EditorSelection()
 
     val events = ListenerEvents<Listener>()

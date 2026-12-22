@@ -96,7 +96,7 @@ class RingdroidEditActivity : ComponentActivity() {
         if (::binding.isInitialized) {
             // The view model keeps the sound; only this editor's views and playback go.
             viewModel.zoomLevel = waveformView.zoomLevel
-            playback.release()
+            playback.release(keepPlaying = isChangingConfigurations)
             waveformView.listener = null
             binding.startmarker.listener = null
             binding.endmarker.listener = null

@@ -18,8 +18,6 @@ internal class EditorPlayback(
 ) {
     var isPlaying = false
         private set
-    private var startMsec = 0
-    private var endMsec = 0
 
     init {
         binding.play.setOnClickListener { toggle(viewModel.selection.startPos) }
@@ -27,6 +25,10 @@ internal class EditorPlayback(
         binding.ffwd.setOnClickListener { skip(SKIP_MSEC, binding.endmarker) }
         binding.markStart.setOnClickListener { markAtPlayback(isStart = true) }
         binding.markEnd.setOnClickListener { markAtPlayback(isStart = false) }
+        viewModel.player?.takeIf { it.isPlaying }?.let {
+            it.onCompletionListener = { pause() }
+            isPlaying = true
+        }
         showState()
     }
 
@@ -52,7 +54,7 @@ internal class EditorPlayback(
             return
         }
         val seekMsec = binding.waveform.scale.pixelsToMillisecs(pos)
-        if (seekMsec in startMsec until endMsec) {
+        if (seekMsec in viewModel.playStartMsec until viewModel.playEndMsec) {
             viewModel.player?.seekTo(seekMsec)
         } else {
             pause()
@@ -66,13 +68,15 @@ internal class EditorPlayback(
         val pos = binding.waveform.scale.millisecsToPixels(now)
         binding.waveform.playbackPos = pos
         viewModel.selection.scroll.scrollToCenter(pos)
-        if (now >= endMsec) {
+        if (now >= viewModel.playEndMsec) {
             pause()
         }
     }
 
-    fun release() {
-        pause()
+    fun release(keepPlaying: Boolean) {
+        if (!keepPlaying) {
+            pause()
+        }
         viewModel.player?.onCompletionListener = null
     }
 
@@ -81,8 +85,9 @@ internal class EditorPlayback(
         val selection = viewModel.selection
         val scale = binding.waveform.scale
         try {
-            startMsec = scale.pixelsToMillisecs(startPosition)
-            endMsec =
+            val startMsec = scale.pixelsToMillisecs(startPosition)
+            viewModel.playStartMsec = startMsec
+            viewModel.playEndMsec =
                 scale.pixelsToMillisecs(
                     when {
                         startPosition < selection.startPos -> selection.startPos
@@ -108,7 +113,13 @@ internal class EditorPlayback(
         val player = viewModel.player
         if (isPlaying && player != null) {
             val target = player.currentPosition + deltaMsec
-            player.seekTo(if (deltaMsec < 0) maxOf(target, startMsec) else minOf(target, endMsec))
+            player.seekTo(
+                if (deltaMsec < 0) {
+                    maxOf(target, viewModel.playStartMsec)
+                } else {
+                    minOf(target, viewModel.playEndMsec)
+                },
+            )
         } else {
             marker.requestFocus()
             markerInput.markerFocus(marker)
