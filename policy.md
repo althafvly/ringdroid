@@ -1,6 +1,6 @@
 # Privacy Policy
 
-_Last updated: 24 October 2026_
+_Last updated: 23 December 2026_
 
 ## Introduction
 
@@ -23,10 +23,16 @@ This includes, but is not limited to:
 ### Audio Files
 The App allows users to:
 - Access audio files stored on their device
+- Open audio files shared from other apps
 - Edit audio files to create ringtones, notifications, or alarms
+- Delete audio files, after confirming
 
 All audio processing is performed **entirely on the user’s device**.
 No audio files are uploaded, transmitted, or shared with any external servers or third parties.
+
+While editing, the App keeps temporary working files in its private cache, which other apps cannot access:
+- Decoded audio, deleted when you leave the editor
+- A copy of the last audio file shared from another app, replaced when you share the next one
 
 ---
 
@@ -86,6 +92,8 @@ All edited audio files remain stored locally on the device.
 
 Users have full control over their data:
 - Audio files can be edited or deleted at any time
+- The App's cache can be cleared from the system settings
+- Uninstalling the App removes all of its private data
 
 ---
 
