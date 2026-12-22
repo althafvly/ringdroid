@@ -1,44 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="search_edit_box">検索</string>
-
     <string name="button_start_record_activity">新しく録音</string>
-
-    <string name="sdcard_readonly">申し訳ありませんが、SDカードが読み取り専用でマウントされており、Ringdroidは書き込み可能である必要があります。</string>
-    <string name="no_sdcard">申し訳ありませんが、SDカードが挿入されていないとRingdroidは実行できません。</string>
-    <string name="sdcard_shared">申し訳ありませんが、ハンドセットがUSBデバイスとしてマウントされている間、Ringdroidは実行できません。</string>
-
     <string name="button_options">オプション</string>
+    <string name="list_is_empty">オーディオファイルが見つかりません。システムのオーディオファイルを表示するには、三点メニューから「すべてのオーディオを表示」を有効にしてください。</string>
+    <string name="icon_media">メディア</string>
 
-    <string name="start_label">開始:</string>
-    <string name="end_label">終了:</string>
-
-    <string name="edit_intent">編集</string>
-
-    <string name="time_seconds">秒</string>
-
-    <string name="what_to_do_with_ringtone">保存しました！これをデフォルトの着信音にしますか、それとも連絡先に割り当てますか？</string>
-    <string name="set_default_notification">保存しました！これをデフォルトの通知にしますか？</string>
-
-    <string name="make_default_ringtone_button">デフォルトにする</string>
-    <string name="choose_contact_ringtone_button">連絡先に割り当てる</string>
-    <string name="do_nothing_with_ringtone_button">閉じる</string>
-
-    <string name="progress_dialog_loading">読み込み中…</string>
-    <string name="progress_dialog_recording">録音中…</string>
-    <string name="progress_dialog_saving">保存中…</string>
-    <string name="progress_dialog_cancel">キャンセル</string>
-    <string name="progress_dialog_stop">停止</string>
-
-    <string name="start_marker">開始マーカー</string>
-    <string name="end_marker">終了マーカー</string>
-    <string name="rewind">巻き戻し</string>
-    <string name="play">再生</string>
-    <string name="ffwd">早送り</string>
-    <string name="save_button">保存</string>
-
-    <string name="menu_reset">リセット</string>
-    <string name="menu_about">情報</string>
     <string name="menu_show_all_audio">すべてのオーディオを表示</string>
     <string name="menu_show_all_audio_subtitle">システムと非表示の音声を含める</string>
     <string name="menu_sort_by">並べ替え</string>
@@ -47,30 +14,64 @@
     <string name="sort_album">アルバム</string>
     <string name="sort_date_added">最近追加した項目</string>
     <string name="sort_duration">再生時間</string>
+    <string name="menu_about">情報</string>
 
-    <string name="context_menu_delete">削除</string>
     <string name="context_menu_default_ringtone">デフォルトの着信音に設定</string>
-    <string name="context_menu_contact">連絡先に割り当てる</string>
     <string name="context_menu_default_notification">デフォルトの通知に設定</string>
+    <string name="context_menu_contact">連絡先に割り当てる</string>
+    <string name="context_menu_delete">削除</string>
+
+    <string name="delete_audio">オーディオを削除</string>
+    <string name="confirm_delete_ringdroid">よろしいですか？</string>
+    <string name="confirm_delete_message">この音声ファイルを削除しますか？\n\n「%1$s」</string>
+    <string name="delete_failed">ファイルを削除できません</string>
+
+    <string name="edit_intent">編集</string>
+    <string name="start_label">開始:</string>
+    <string name="end_label">終了:</string>
+    <string name="time_seconds">秒</string>
+    <string name="start_marker">開始マーカー</string>
+    <string name="end_marker">終了マーカー</string>
+    <string name="rewind">巻き戻し</string>
+    <string name="play">再生</string>
+    <string name="ffwd">早送り</string>
+    <string name="zoom_in">拡大</string>
+    <string name="zoom_out">縮小</string>
+    <string name="waveform_description">音声波形</string>
+    <string name="save_button">保存</string>
+    <string name="menu_reset">リセット</string>
+    <string name="menu_amplify">増幅</string>
+
+    <string name="amplify_description">音量を調整</string>
+    <string name="amplify_normal_percentage">100%%（標準）</string>
+
+    <string name="progress_dialog_loading">読み込み中…</string>
+    <string name="progress_dialog_recording">録音中…</string>
+    <string name="progress_dialog_saving">保存中…</string>
+    <string name="progress_dialog_cancel">キャンセル</string>
+    <string name="progress_dialog_stop">停止</string>
+    <string name="decoding_audio_samples">音声サンプルをデコード中…</string>
+    <string name="saving_audio_file">音声ファイルを書き込み中…</string>
 
     <string name="file_save_title">名前を付けて保存:</string>
-
-    <!-- Permission requirement dialog -->
-
     <string name="ringtone_type_label">タイプ:</string>
-
     <string name="type_music">音楽</string>
     <string name="type_alarm">アラーム</string>
     <string name="type_notification">通知</string>
     <string name="type_ringtone">着信音</string>
-
     <string name="ringtone_name_label">名前:</string>
 
-    <string name="delete_audio">オーディオを削除</string>
-
-    <string name="confirm_delete_ringdroid">よろしいですか？</string>
-
-    <string name="delete_failed">ファイルを削除できません</string>
+    <string name="save_success_message">保存しました！</string>
+    <string name="what_to_do_with_ringtone">保存しました！これをデフォルトの着信音にしますか、それとも連絡先に割り当てますか？</string>
+    <string name="set_default_notification">保存しました！これをデフォルトの通知にしますか？</string>
+    <string name="make_default_ringtone_button">デフォルトにする</string>
+    <string name="choose_contact_ringtone_button">連絡先に割り当てる</string>
+    <string name="do_nothing_with_ringtone_button">閉じる</string>
+    <string name="default_ringtone_success_message">デフォルトの着信音が変更されました</string>
+    <string name="default_notification_success_message">デフォルトの通知音が変更されました</string>
+    <string name="success_contact_ringtone">着信音が正常に割り当てられました:</string>
+    <string name="assign_contact_failed">この連絡先に着信音を設定できませんでした。</string>
+    <string name="no_contacts_app">連絡先アプリが見つかりません。</string>
 
     <string name="alert_title_success">成功</string>
     <string name="alert_title_failure">エラー</string>
@@ -78,22 +79,23 @@
     <string name="alert_yes_button">はい、お願いします！</string>
     <string name="alert_no_button">いいえ、結構です。</string>
 
-    <string name="save_success_message">保存しました！</string>
-    <string name="default_ringtone_success_message">デフォルトの着信音が変更されました</string>
-    <string name="default_notification_success_message">デフォルトの通知音が変更されました</string>
+    <string name="read_error">ファイル読み取りエラー</string>
+    <string name="write_error">ファイル書き込みエラー</string>
     <string name="play_error">このメディアファイルを再生できません</string>
-    <string name="no_unique_filename">一意のファイル名を見つけることができません</string>
     <string name="record_error">オーディオ録音エラー</string>
     <string name="too_small_error">ファイルが小さすぎて保存できません。もっと長くしてみてください。</string>
-    <string name="write_error">ファイル書き込みエラー</string>
-    <string name="read_error">ファイル読み取りエラー</string>
-
     <string name="no_space_error">SDカードが満杯です。このファイルを保存するのに十分なスペースがありません。</string>
-
+    <string name="no_unique_filename">一意のファイル名を見つけることができません</string>
     <string name="bad_extension_error">申し訳ありませんが、Ringdroidはまだこの種類のファイルを編集できません</string>
     <string name="no_extension_error">申し訳ありませんが、ファイルに.mp3や.wavなどの拡張子がない場合、Ringdroidは編集できません</string>
-    <string name="success_contact_ringtone">着信音が正常に割り当てられました:</string>
-    <string name="assign_contact_failed">この連絡先に着信音を設定できませんでした。</string>
+    <string name="sdcard_readonly">申し訳ありませんが、SDカードが読み取り専用でマウントされており、Ringdroidは書き込み可能である必要があります。</string>
+    <string name="no_sdcard">申し訳ありませんが、SDカードが挿入されていないとRingdroidは実行できません。</string>
+    <string name="sdcard_shared">申し訳ありませんが、ハンドセットがUSBデバイスとしてマウントされている間、Ringdroidは実行できません。</string>
+
+    <string name="required_storage_permission">オーディオファイルを一覧表示するにはストレージ権限が必要です</string>
+    <string name="required_mic_permission">オーディオを録音するにはマイク権限が必要です</string>
+    <string name="required_system_modify_permission">着信音を設定するには、システム設定の変更権限が必要です</string>
+    <string name="require_contacts_permission">着信音を割り当てるには、連絡先権限を有効にしてください。</string>
 
     <string name="about_title">Ringdroidについて</string>
     <string name="about_text_html">
@@ -118,23 +120,4 @@
             ソースコード: <a href="https://github.com/althafvly/ringdroid">github.com/althafvly/ringdroid</a>
         ]]>
     </string>
-
-    <string name="require_contacts_permission">着信音を割り当てるには、連絡先権限を有効にしてください。</string>
-    <string name="no_contacts_app">連絡先アプリが見つかりません。</string>
-    <string name="required_mic_permission">オーディオを録音するにはマイク権限が必要です</string>
-    <string name="required_storage_permission">オーディオファイルを一覧表示するにはストレージ権限が必要です</string>
-    <string name="required_system_modify_permission">着信音を設定するには、システム設定の変更権限が必要です</string>
-    <string name="list_is_empty">オーディオファイルが見つかりません。システムのオーディオファイルを表示するには、三点メニューから「すべてのオーディオを表示」を有効にしてください。</string>
-
-    <string name="zoom_in">拡大</string>
-    <string name="zoom_out">縮小</string>
-
-    <string name="menu_amplify">増幅</string>
-    <string name="icon_media">メディア</string>
-    <string name="waveform_description">音声波形</string>
-    <string name="confirm_delete_message">この音声ファイルを削除しますか？\n\n「%1$s」</string>
-    <string name="amplify_description">音量を調整</string>
-    <string name="amplify_normal_percentage">100%%（標準）</string>
-    <string name="saving_audio_file">音声ファイルを書き込み中…</string>
-    <string name="decoding_audio_samples">音声サンプルをデコード中…</string>
 </resources>

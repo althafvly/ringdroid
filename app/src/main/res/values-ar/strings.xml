@@ -1,44 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="search_edit_box">بحث</string>
-
     <string name="button_start_record_activity">تسجيل جديد</string>
-
-    <string name="sdcard_readonly">عذراً، بطاقة SD مثبتة كقراءة فقط ويتطلب Ringdroid أن تكون قابلة للكتابة.</string>
-    <string name="no_sdcard">عذراً، لا يمكن تشغيل Ringdroid إلا إذا قمت بإدخال بطاقة SD.</string>
-    <string name="sdcard_shared">عذراً، لا يمكن تشغيل Ringdroid أثناء تثبيت هاتفك كجهاز USB.</string>
-
     <string name="button_options">خيارات</string>
+    <string name="list_is_empty">لا توجد ملفات صوتية. فعّل خيار "إظهار كل الصوتيات" من قائمة النقاط الثلاث لعرض ملفات النظام الصوتية.</string>
+    <string name="icon_media">وسائط</string>
 
-    <string name="start_label">البداية:</string>
-    <string name="end_label">النهاية:</string>
-
-    <string name="edit_intent">تعديل</string>
-
-    <string name="time_seconds">ثواني</string>
-
-    <string name="what_to_do_with_ringtone">تم الحفظ! هل تريد تعيين هذا كنغمة رنين افتراضية أو تعيينه لجهة اتصال؟</string>
-    <string name="set_default_notification">تم الحفظ! هل تريد تعيين هذا كإشعار افتراضي؟</string>
-
-    <string name="make_default_ringtone_button">جعله افتراضياً</string>
-    <string name="choose_contact_ringtone_button">تعيين لجهة اتصال</string>
-    <string name="do_nothing_with_ringtone_button">إغلاق</string>
-
-    <string name="progress_dialog_loading">جارٍ التحميل…</string>
-    <string name="progress_dialog_recording">جارٍ التسجيل…</string>
-    <string name="progress_dialog_saving">جارٍ الحفظ…</string>
-    <string name="progress_dialog_cancel">إلغاء</string>
-    <string name="progress_dialog_stop">إيقاف</string>
-
-    <string name="start_marker">علامة البداية</string>
-    <string name="end_marker">علامة النهاية</string>
-    <string name="rewind">ترجيع</string>
-    <string name="play">تشغيل</string>
-    <string name="ffwd">تقديم سريع</string>
-    <string name="save_button">حفظ</string>
-
-    <string name="menu_reset">إعادة ضبط</string>
-    <string name="menu_about">حول</string>
     <string name="menu_show_all_audio">عرض كل الملفات الصوتية</string>
     <string name="menu_show_all_audio_subtitle">تضمين ملفات الصوت المخفية والنظام</string>
     <string name="menu_sort_by">ترتيب حسب</string>
@@ -47,30 +14,64 @@
     <string name="sort_album">الألبوم</string>
     <string name="sort_date_added">المضافة حديثًا</string>
     <string name="sort_duration">المدة</string>
+    <string name="menu_about">حول</string>
 
-    <string name="context_menu_delete">حذف</string>
     <string name="context_menu_default_ringtone">تعيين كنغمة رنين افتراضية</string>
-    <string name="context_menu_contact">تعيين لجهة اتصال</string>
     <string name="context_menu_default_notification">تعيين كإشعار افتراضي</string>
+    <string name="context_menu_contact">تعيين لجهة اتصال</string>
+    <string name="context_menu_delete">حذف</string>
+
+    <string name="delete_audio">حذف الملف الصوتي</string>
+    <string name="confirm_delete_ringdroid">هل أنت متأكد؟</string>
+    <string name="confirm_delete_message">هل تريد حذف هذا الملف الصوتي؟\n\n“%1$s”</string>
+    <string name="delete_failed">تعذر حذف الملف</string>
+
+    <string name="edit_intent">تعديل</string>
+    <string name="start_label">البداية:</string>
+    <string name="end_label">النهاية:</string>
+    <string name="time_seconds">ثواني</string>
+    <string name="start_marker">علامة البداية</string>
+    <string name="end_marker">علامة النهاية</string>
+    <string name="rewind">ترجيع</string>
+    <string name="play">تشغيل</string>
+    <string name="ffwd">تقديم سريع</string>
+    <string name="zoom_in">تكبير</string>
+    <string name="zoom_out">تصغير</string>
+    <string name="waveform_description">شكل الموجة الصوتية</string>
+    <string name="save_button">حفظ</string>
+    <string name="menu_reset">إعادة ضبط</string>
+    <string name="menu_amplify">تضخيم</string>
+
+    <string name="amplify_description">اضبط مستوى صوت الملف</string>
+    <string name="amplify_normal_percentage">100%% (عادي)</string>
+
+    <string name="progress_dialog_loading">جارٍ التحميل…</string>
+    <string name="progress_dialog_recording">جارٍ التسجيل…</string>
+    <string name="progress_dialog_saving">جارٍ الحفظ…</string>
+    <string name="progress_dialog_cancel">إلغاء</string>
+    <string name="progress_dialog_stop">إيقاف</string>
+    <string name="decoding_audio_samples">جارٍ فك ترميز عينات الصوت…</string>
+    <string name="saving_audio_file">جارٍ كتابة الملف الصوتي…</string>
 
     <string name="file_save_title">حفظ باسم:</string>
-
-    <!-- Permission requirement dialog -->
-
     <string name="ringtone_type_label">النوع:</string>
-
     <string name="type_music">موسيقى</string>
     <string name="type_alarm">منبه</string>
     <string name="type_notification">إشعار</string>
     <string name="type_ringtone">نغمة رنين</string>
-
     <string name="ringtone_name_label">الاسم:</string>
 
-    <string name="delete_audio">حذف الملف الصوتي</string>
-
-    <string name="confirm_delete_ringdroid">هل أنت متأكد؟</string>
-
-    <string name="delete_failed">تعذر حذف الملف</string>
+    <string name="save_success_message">تم الحفظ!</string>
+    <string name="what_to_do_with_ringtone">تم الحفظ! هل تريد تعيين هذا كنغمة رنين افتراضية أو تعيينه لجهة اتصال؟</string>
+    <string name="set_default_notification">تم الحفظ! هل تريد تعيين هذا كإشعار افتراضي؟</string>
+    <string name="make_default_ringtone_button">جعله افتراضياً</string>
+    <string name="choose_contact_ringtone_button">تعيين لجهة اتصال</string>
+    <string name="do_nothing_with_ringtone_button">إغلاق</string>
+    <string name="default_ringtone_success_message">تم تغيير نغمة الرنين الافتراضية</string>
+    <string name="default_notification_success_message">تم تغيير صوت الإشعار الافتراضي</string>
+    <string name="success_contact_ringtone">تم تعيين نغمة الرنين بنجاح لـ:</string>
+    <string name="assign_contact_failed">تعذّر تعيين نغمة الرنين لجهة الاتصال هذه.</string>
+    <string name="no_contacts_app">لم يتم العثور على تطبيق جهات اتصال.</string>
 
     <string name="alert_title_success">نجاح</string>
     <string name="alert_title_failure">خطأ</string>
@@ -78,22 +79,23 @@
     <string name="alert_yes_button">نعم، من فضلك!</string>
     <string name="alert_no_button">لا، شكراً.</string>
 
-    <string name="save_success_message">تم الحفظ!</string>
-    <string name="default_ringtone_success_message">تم تغيير نغمة الرنين الافتراضية</string>
-    <string name="default_notification_success_message">تم تغيير صوت الإشعار الافتراضي</string>
+    <string name="read_error">خطأ في قراءة الملف</string>
+    <string name="write_error">خطأ في كتابة الملف</string>
     <string name="play_error">تعذر تشغيل ملف الوسائط هذا</string>
-    <string name="no_unique_filename">تعذر العثور على اسم ملف فريد</string>
     <string name="record_error">خطأ في تسجيل الصوت</string>
     <string name="too_small_error">لا يمكن حفظ ملف بهذا الحجم، حاول جعله أطول.</string>
-    <string name="write_error">خطأ في كتابة الملف</string>
-    <string name="read_error">خطأ في قراءة الملف</string>
-
     <string name="no_space_error">بطاقة SD الخاصة بك ممتلئة، لا توجد مساحة كافية لحفظ هذا الملف.</string>
-
+    <string name="no_unique_filename">تعذر العثور على اسم ملف فريد</string>
     <string name="bad_extension_error">عذراً، Ringdroid غير قادر بعد على تعديل ملفات من نوع</string>
     <string name="no_extension_error">عذراً، لا يمكن لـ Ringdroid تعديل ملف إذا لم يكن له امتداد مثل .mp3 أو .wav</string>
-    <string name="success_contact_ringtone">تم تعيين نغمة الرنين بنجاح لـ:</string>
-    <string name="assign_contact_failed">تعذّر تعيين نغمة الرنين لجهة الاتصال هذه.</string>
+    <string name="sdcard_readonly">عذراً، بطاقة SD مثبتة كقراءة فقط ويتطلب Ringdroid أن تكون قابلة للكتابة.</string>
+    <string name="no_sdcard">عذراً، لا يمكن تشغيل Ringdroid إلا إذا قمت بإدخال بطاقة SD.</string>
+    <string name="sdcard_shared">عذراً، لا يمكن تشغيل Ringdroid أثناء تثبيت هاتفك كجهاز USB.</string>
+
+    <string name="required_storage_permission">إذن التخزين مطلوب لعرض ملفات الصوت</string>
+    <string name="required_mic_permission">إذن الميكروفون مطلوب لتسجيل الصوت</string>
+    <string name="required_system_modify_permission">إذن تعديل إعدادات النظام مطلوب لتعيين نغمة الرنين</string>
+    <string name="require_contacts_permission">الرجاء تمكين إذن جهات الاتصال لتعيين نغمة رنين.</string>
 
     <string name="about_title">حول Ringdroid</string>
     <string name="about_text_html">
@@ -118,23 +120,4 @@
             كود المصدر: <a href="https://github.com/althafvly/ringdroid">github.com/althafvly/ringdroid</a>
         ]]>
     </string>
-
-    <string name="require_contacts_permission">الرجاء تمكين إذن جهات الاتصال لتعيين نغمة رنين.</string>
-    <string name="no_contacts_app">لم يتم العثور على تطبيق جهات اتصال.</string>
-    <string name="required_mic_permission">إذن الميكروفون مطلوب لتسجيل الصوت</string>
-    <string name="required_storage_permission">إذن التخزين مطلوب لعرض ملفات الصوت</string>
-    <string name="required_system_modify_permission">إذن تعديل إعدادات النظام مطلوب لتعيين نغمة الرنين</string>
-    <string name="list_is_empty">لا توجد ملفات صوتية. فعّل خيار "إظهار كل الصوتيات" من قائمة النقاط الثلاث لعرض ملفات النظام الصوتية.</string>
-
-    <string name="zoom_in">تكبير</string>
-    <string name="zoom_out">تصغير</string>
-
-    <string name="menu_amplify">تضخيم</string>
-    <string name="icon_media">وسائط</string>
-    <string name="waveform_description">شكل الموجة الصوتية</string>
-    <string name="confirm_delete_message">هل تريد حذف هذا الملف الصوتي؟\n\n“%1$s”</string>
-    <string name="amplify_description">اضبط مستوى صوت الملف</string>
-    <string name="amplify_normal_percentage">100%% (عادي)</string>
-    <string name="saving_audio_file">جارٍ كتابة الملف الصوتي…</string>
-    <string name="decoding_audio_samples">جارٍ فك ترميز عينات الصوت…</string>
 </resources>

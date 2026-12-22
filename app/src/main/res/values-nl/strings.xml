@@ -1,44 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="search_edit_box">Zoeken</string>
-
     <string name="button_start_record_activity">Nieuwe opname</string>
-
-    <string name="sdcard_readonly">Sorry, de SD-kaart is alleen-lezen gemount en Ringdroid vereist dat deze beschrijfbaar is.</string>
-    <string name="no_sdcard">Sorry, Ringdroid kan niet worden uitgevoerd tenzij u een SD-kaart hebt geplaatst.</string>
-    <string name="sdcard_shared">Sorry, Ringdroid kan niet worden uitgevoerd terwijl uw toestel is gemount als een USB-apparaat.</string>
-
     <string name="button_options">Opties</string>
+    <string name="list_is_empty">Geen audiobestanden gevonden. Schakel ‘Alle audio tonen’ in via het menu met drie puntjes om systeemaudiobestanden te bekijken.</string>
+    <string name="icon_media">Media</string>
 
-    <string name="start_label">Start:</string>
-    <string name="end_label">Einde:</string>
-
-    <string name="edit_intent">Bewerken</string>
-
-    <string name="time_seconds">seconden</string>
-
-    <string name="what_to_do_with_ringtone">Opgeslagen! Dit uw standaardbeltoon maken of toewijzen aan een contactpersoon?</string>
-    <string name="set_default_notification">Opgeslagen! Dit uw standaardmelding maken?</string>
-
-    <string name="make_default_ringtone_button">Maak Standaard</string>
-    <string name="choose_contact_ringtone_button">Toewijzen aan contact</string>
-    <string name="do_nothing_with_ringtone_button">Sluiten</string>
-
-    <string name="progress_dialog_loading">Laden…</string>
-    <string name="progress_dialog_recording">Opnemen…</string>
-    <string name="progress_dialog_saving">Opslaan…</string>
-    <string name="progress_dialog_cancel">Annuleren</string>
-    <string name="progress_dialog_stop">Stop</string>
-
-    <string name="start_marker">Startmarkering</string>
-    <string name="end_marker">Eindmarkering</string>
-    <string name="rewind">Terugspoelen</string>
-    <string name="play">Afspelen</string>
-    <string name="ffwd">Snel vooruitspoelen</string>
-    <string name="save_button">Opslaan</string>
-
-    <string name="menu_reset">Herstellen</string>
-    <string name="menu_about">Over</string>
     <string name="menu_show_all_audio">Toon alle audio</string>
     <string name="menu_show_all_audio_subtitle">Systeem- en verborgen audio opnemen</string>
     <string name="menu_sort_by">Sorteren op</string>
@@ -47,30 +14,64 @@
     <string name="sort_album">Album</string>
     <string name="sort_date_added">Recent toegevoegd</string>
     <string name="sort_duration">Duur</string>
+    <string name="menu_about">Over</string>
 
-    <string name="context_menu_delete">Verwijderen</string>
     <string name="context_menu_default_ringtone">Instellen als Standaardbeltoon</string>
-    <string name="context_menu_contact">Toewijzen aan contact</string>
     <string name="context_menu_default_notification">Instellen als Standaardmelding</string>
+    <string name="context_menu_contact">Toewijzen aan contact</string>
+    <string name="context_menu_delete">Verwijderen</string>
+
+    <string name="delete_audio">Audio verwijderen</string>
+    <string name="confirm_delete_ringdroid">Weet u het zeker?</string>
+    <string name="confirm_delete_message">Dit audiobestand verwijderen?\n\n“%1$s”</string>
+    <string name="delete_failed">Kan bestand niet verwijderen</string>
+
+    <string name="edit_intent">Bewerken</string>
+    <string name="start_label">Start:</string>
+    <string name="end_label">Einde:</string>
+    <string name="time_seconds">seconden</string>
+    <string name="start_marker">Startmarkering</string>
+    <string name="end_marker">Eindmarkering</string>
+    <string name="rewind">Terugspoelen</string>
+    <string name="play">Afspelen</string>
+    <string name="ffwd">Snel vooruitspoelen</string>
+    <string name="zoom_in">Inzoomen</string>
+    <string name="zoom_out">Uitzoomen</string>
+    <string name="waveform_description">Audiogolfvorm</string>
+    <string name="save_button">Opslaan</string>
+    <string name="menu_reset">Herstellen</string>
+    <string name="menu_amplify">Versterken</string>
+
+    <string name="amplify_description">Audiovolume aanpassen</string>
+    <string name="amplify_normal_percentage">100%% (Normaal)</string>
+
+    <string name="progress_dialog_loading">Laden…</string>
+    <string name="progress_dialog_recording">Opnemen…</string>
+    <string name="progress_dialog_saving">Opslaan…</string>
+    <string name="progress_dialog_cancel">Annuleren</string>
+    <string name="progress_dialog_stop">Stop</string>
+    <string name="decoding_audio_samples">Audiosamples worden gedecodeerd…</string>
+    <string name="saving_audio_file">Audiobestand wordt geschreven…</string>
 
     <string name="file_save_title">Opslaan als:</string>
-
-    <!-- Permission requirement dialog -->
-
     <string name="ringtone_type_label">Type:</string>
-
     <string name="type_music">Muziek</string>
     <string name="type_alarm">Alarm</string>
     <string name="type_notification">Melding</string>
     <string name="type_ringtone">Beltoon</string>
-
     <string name="ringtone_name_label">Naam:</string>
 
-    <string name="delete_audio">Audio verwijderen</string>
-
-    <string name="confirm_delete_ringdroid">Weet u het zeker?</string>
-
-    <string name="delete_failed">Kan bestand niet verwijderen</string>
+    <string name="save_success_message">Opgeslagen!</string>
+    <string name="what_to_do_with_ringtone">Opgeslagen! Dit uw standaardbeltoon maken of toewijzen aan een contactpersoon?</string>
+    <string name="set_default_notification">Opgeslagen! Dit uw standaardmelding maken?</string>
+    <string name="make_default_ringtone_button">Maak Standaard</string>
+    <string name="choose_contact_ringtone_button">Toewijzen aan contact</string>
+    <string name="do_nothing_with_ringtone_button">Sluiten</string>
+    <string name="default_ringtone_success_message">Standaardbeltoon gewijzigd</string>
+    <string name="default_notification_success_message">Standaardmeldingsgeluid gewijzigd</string>
+    <string name="success_contact_ringtone">Beltoon succesvol toegewezen aan:</string>
+    <string name="assign_contact_failed">Kan de beltoon niet aan dit contact toewijzen.</string>
+    <string name="no_contacts_app">Geen contacten-app gevonden.</string>
 
     <string name="alert_title_success">Succes</string>
     <string name="alert_title_failure">Fout</string>
@@ -78,22 +79,23 @@
     <string name="alert_yes_button">Ja, graag!</string>
     <string name="alert_no_button">Nee, bedankt.</string>
 
-    <string name="save_success_message">Opgeslagen!</string>
-    <string name="default_ringtone_success_message">Standaardbeltoon gewijzigd</string>
-    <string name="default_notification_success_message">Standaardmeldingsgeluid gewijzigd</string>
+    <string name="read_error">Fout bij het lezen van het bestand</string>
+    <string name="write_error">Fout bij het schrijven van het bestand</string>
     <string name="play_error">Kan dit mediabestand niet afspelen</string>
-    <string name="no_unique_filename">Kan geen unieke bestandsnaam vinden</string>
     <string name="record_error">Fout bij het opnemen van audio</string>
     <string name="too_small_error">Kan zo\'n klein bestand niet opslaan, probeer het langer te maken.</string>
-    <string name="write_error">Fout bij het schrijven van het bestand</string>
-    <string name="read_error">Fout bij het lezen van het bestand</string>
-
     <string name="no_space_error">Uw SD-kaart is vol, er is niet genoeg ruimte om dit bestand op te slaan.</string>
-
+    <string name="no_unique_filename">Kan geen unieke bestandsnaam vinden</string>
     <string name="bad_extension_error">Sorry, Ringdroid is nog niet in staat om bestanden van het type</string>
     <string name="no_extension_error">Sorry, Ringdroid kan een bestand niet bewerken als het geen extensie heeft zoals .mp3 of .wav</string>
-    <string name="success_contact_ringtone">Beltoon succesvol toegewezen aan:</string>
-    <string name="assign_contact_failed">Kan de beltoon niet aan dit contact toewijzen.</string>
+    <string name="sdcard_readonly">Sorry, de SD-kaart is alleen-lezen gemount en Ringdroid vereist dat deze beschrijfbaar is.</string>
+    <string name="no_sdcard">Sorry, Ringdroid kan niet worden uitgevoerd tenzij u een SD-kaart hebt geplaatst.</string>
+    <string name="sdcard_shared">Sorry, Ringdroid kan niet worden uitgevoerd terwijl uw toestel is gemount als een USB-apparaat.</string>
+
+    <string name="required_storage_permission">Opslagtoestemming vereist om audiobestanden weer te geven</string>
+    <string name="required_mic_permission">Microfoon toestemming vereist om audio op te nemen</string>
+    <string name="required_system_modify_permission">Toestemming om systeeminstellingen te wijzigen is vereist om de beltoon in te stellen</string>
+    <string name="require_contacts_permission">Schakel de contacten toestemming in om een beltoon toe te wijzen.</string>
 
     <string name="about_title">Over Ringdroid</string>
     <string name="about_text_html">
@@ -118,23 +120,4 @@
             Broncode: <a href="https://github.com/althafvly/ringdroid">github.com/althafvly/ringdroid</a>
         ]]>
     </string>
-
-    <string name="require_contacts_permission">Schakel de contacten toestemming in om een beltoon toe te wijzen.</string>
-    <string name="no_contacts_app">Geen contacten-app gevonden.</string>
-    <string name="required_mic_permission">Microfoon toestemming vereist om audio op te nemen</string>
-    <string name="required_storage_permission">Opslagtoestemming vereist om audiobestanden weer te geven</string>
-    <string name="required_system_modify_permission">Toestemming om systeeminstellingen te wijzigen is vereist om de beltoon in te stellen</string>
-    <string name="list_is_empty">Geen audiobestanden gevonden. Schakel ‘Alle audio tonen’ in via het menu met drie puntjes om systeemaudiobestanden te bekijken.</string>
-
-    <string name="zoom_in">Inzoomen</string>
-    <string name="zoom_out">Uitzoomen</string>
-
-    <string name="menu_amplify">Versterken</string>
-    <string name="icon_media">Media</string>
-    <string name="waveform_description">Audiogolfvorm</string>
-    <string name="confirm_delete_message">Dit audiobestand verwijderen?\n\n“%1$s”</string>
-    <string name="amplify_description">Audiovolume aanpassen</string>
-    <string name="amplify_normal_percentage">100%% (Normaal)</string>
-    <string name="saving_audio_file">Audiobestand wordt geschreven…</string>
-    <string name="decoding_audio_samples">Audiosamples worden gedecodeerd…</string>
 </resources>

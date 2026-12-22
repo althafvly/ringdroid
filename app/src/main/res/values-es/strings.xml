@@ -1,44 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="search_edit_box">Buscar</string>
-
     <string name="button_start_record_activity">Grabar Nuevo</string>
-
-    <string name="sdcard_readonly">Lo sentimos, la tarjeta SD está montada como de solo lectura y Ringdroid requiere que sea editable.</string>
-    <string name="no_sdcard">Lo sentimos, Ringdroid no puede ejecutarse a menos que haya insertado una tarjeta SD.</string>
-    <string name="sdcard_shared">Lo sentimos, Ringdroid no puede ejecutarse mientras su teléfono está montado como un dispositivo USB.</string>
-
     <string name="button_options">Opciones</string>
+    <string name="list_is_empty">No se encontraron archivos de audio. Habilita “Mostrar todo el audio” desde el menú de tres puntos para ver los archivos de audio del sistema.</string>
+    <string name="icon_media">Multimedia</string>
 
-    <string name="start_label">Inicio:</string>
-    <string name="end_label">Fin:</string>
-
-    <string name="edit_intent">Editar</string>
-
-    <string name="time_seconds">segundos</string>
-
-    <string name="what_to_do_with_ringtone">¡Guardado! ¿Establecerlo como su tono de llamada predeterminado o asignarlo a un contacto?</string>
-    <string name="set_default_notification">¡Guardado! ¿Establecerlo como su notificación predeterminada?</string>
-
-    <string name="make_default_ringtone_button">Establecer Predeterminado</string>
-    <string name="choose_contact_ringtone_button">Asignar a Contacto</string>
-    <string name="do_nothing_with_ringtone_button">Cerrar</string>
-
-    <string name="progress_dialog_loading">Cargando…</string>
-    <string name="progress_dialog_recording">Grabando…</string>
-    <string name="progress_dialog_saving">Guardando…</string>
-    <string name="progress_dialog_cancel">Cancelar</string>
-    <string name="progress_dialog_stop">Detener</string>
-
-    <string name="start_marker">Marcador de inicio</string>
-    <string name="end_marker">Marcador de fin</string>
-    <string name="rewind">Rebobinar</string>
-    <string name="play">Reproducir</string>
-    <string name="ffwd">Avance rápido</string>
-    <string name="save_button">Guardar</string>
-
-    <string name="menu_reset">Restablecer</string>
-    <string name="menu_about">Acerca de</string>
     <string name="menu_show_all_audio">Mostrar todo el audio</string>
     <string name="menu_show_all_audio_subtitle">Incluir audios del sistema y ocultos</string>
     <string name="menu_sort_by">Ordenar por</string>
@@ -47,28 +14,64 @@
     <string name="sort_album">Álbum</string>
     <string name="sort_date_added">Añadidos recientemente</string>
     <string name="sort_duration">Duración</string>
+    <string name="menu_about">Acerca de</string>
 
-    <string name="context_menu_delete">Eliminar</string>
     <string name="context_menu_default_ringtone">Establecer como Tono de Llamada Predeterminado</string>
-    <string name="context_menu_contact">Asignar a Contacto</string>
     <string name="context_menu_default_notification">Establecer como Notificación Predeterminada</string>
+    <string name="context_menu_contact">Asignar a Contacto</string>
+    <string name="context_menu_delete">Eliminar</string>
+
+    <string name="delete_audio">Eliminar Audio</string>
+    <string name="confirm_delete_ringdroid">¿Está seguro?</string>
+    <string name="confirm_delete_message">¿Eliminar este archivo de audio?\n\n“%1$s”</string>
+    <string name="delete_failed">No se puede eliminar el archivo</string>
+
+    <string name="edit_intent">Editar</string>
+    <string name="start_label">Inicio:</string>
+    <string name="end_label">Fin:</string>
+    <string name="time_seconds">segundos</string>
+    <string name="start_marker">Marcador de inicio</string>
+    <string name="end_marker">Marcador de fin</string>
+    <string name="rewind">Rebobinar</string>
+    <string name="play">Reproducir</string>
+    <string name="ffwd">Avance rápido</string>
+    <string name="zoom_in">Acercar</string>
+    <string name="zoom_out">Alejar</string>
+    <string name="waveform_description">Forma de onda de audio</string>
+    <string name="save_button">Guardar</string>
+    <string name="menu_reset">Restablecer</string>
+    <string name="menu_amplify">Amplificar</string>
+
+    <string name="amplify_description">Ajustar el volumen del audio</string>
+    <string name="amplify_normal_percentage">100%% (Normal)</string>
+
+    <string name="progress_dialog_loading">Cargando…</string>
+    <string name="progress_dialog_recording">Grabando…</string>
+    <string name="progress_dialog_saving">Guardando…</string>
+    <string name="progress_dialog_cancel">Cancelar</string>
+    <string name="progress_dialog_stop">Detener</string>
+    <string name="decoding_audio_samples">Decodificando muestras de audio…</string>
+    <string name="saving_audio_file">Escribiendo archivo de audio…</string>
 
     <string name="file_save_title">Guardar como:</string>
-
     <string name="ringtone_type_label">Tipo:</string>
-
     <string name="type_music">Música</string>
     <string name="type_alarm">Alarma</string>
     <string name="type_notification">Notificación</string>
     <string name="type_ringtone">Tono de llamada</string>
-
     <string name="ringtone_name_label">Nombre:</string>
 
-    <string name="delete_audio">Eliminar Audio</string>
-
-    <string name="confirm_delete_ringdroid">¿Está seguro?</string>
-
-    <string name="delete_failed">No se puede eliminar el archivo</string>
+    <string name="save_success_message">¡Guardado!</string>
+    <string name="what_to_do_with_ringtone">¡Guardado! ¿Establecerlo como su tono de llamada predeterminado o asignarlo a un contacto?</string>
+    <string name="set_default_notification">¡Guardado! ¿Establecerlo como su notificación predeterminada?</string>
+    <string name="make_default_ringtone_button">Establecer Predeterminado</string>
+    <string name="choose_contact_ringtone_button">Asignar a Contacto</string>
+    <string name="do_nothing_with_ringtone_button">Cerrar</string>
+    <string name="default_ringtone_success_message">Tono de llamada predeterminado cambiado</string>
+    <string name="default_notification_success_message">Sonido de notificación predeterminado cambiado</string>
+    <string name="success_contact_ringtone">Tono de llamada asignado exitosamente a:</string>
+    <string name="assign_contact_failed">No se pudo asignar el tono a este contacto.</string>
+    <string name="no_contacts_app">No se encontró ninguna aplicación de contactos.</string>
 
     <string name="alert_title_success">Éxito</string>
     <string name="alert_title_failure">Error</string>
@@ -76,22 +79,23 @@
     <string name="alert_yes_button">Sí, por favor!</string>
     <string name="alert_no_button">No, gracias.</string>
 
-    <string name="save_success_message">¡Guardado!</string>
-    <string name="default_ringtone_success_message">Tono de llamada predeterminado cambiado</string>
-    <string name="default_notification_success_message">Sonido de notificación predeterminado cambiado</string>
+    <string name="read_error">Error al leer el archivo</string>
+    <string name="write_error">Error al escribir el archivo</string>
     <string name="play_error">No se puede reproducir este archivo multimedia</string>
-    <string name="no_unique_filename">No se puede encontrar un nombre de archivo único</string>
     <string name="record_error">Error al grabar audio</string>
     <string name="too_small_error">No se puede guardar un archivo tan pequeño, intente hacerlo más largo.</string>
-    <string name="write_error">Error al escribir el archivo</string>
-    <string name="read_error">Error al leer el archivo</string>
-
     <string name="no_space_error">Su tarjeta SD está llena, no hay suficiente espacio para guardar este archivo.</string>
-
+    <string name="no_unique_filename">No se puede encontrar un nombre de archivo único</string>
     <string name="bad_extension_error">Lo sentimos, Ringdroid aún no puede editar archivos del tipo</string>
     <string name="no_extension_error">Lo sentimos, Ringdroid no puede editar un archivo si no tiene una extensión como .mp3 o .wav</string>
-    <string name="success_contact_ringtone">Tono de llamada asignado exitosamente a:</string>
-    <string name="assign_contact_failed">No se pudo asignar el tono a este contacto.</string>
+    <string name="sdcard_readonly">Lo sentimos, la tarjeta SD está montada como de solo lectura y Ringdroid requiere que sea editable.</string>
+    <string name="no_sdcard">Lo sentimos, Ringdroid no puede ejecutarse a menos que haya insertado una tarjeta SD.</string>
+    <string name="sdcard_shared">Lo sentimos, Ringdroid no puede ejecutarse mientras su teléfono está montado como un dispositivo USB.</string>
+
+    <string name="required_storage_permission">Se requiere permiso de almacenamiento para listar archivos de audio</string>
+    <string name="required_mic_permission">Se requiere permiso de micrófono para grabar audio</string>
+    <string name="required_system_modify_permission">Se requiere el permiso de modificar la configuración del sistema para establecer el tono de llamada</string>
+    <string name="require_contacts_permission">Por favor, habilite el permiso de contactos para asignar un tono de llamada.</string>
 
     <string name="about_title">Acerca de Ringdroid</string>
     <string name="about_text_html">
@@ -116,26 +120,4 @@
             Código fuente: <a href="https://github.com/althafvly/ringdroid">github.com/althafvly/ringdroid</a>
         ]]>
     </string>
-
-    <string name="require_contacts_permission">Por favor, habilite el permiso de contactos para asignar un tono de llamada.</string>
-    <string name="no_contacts_app">No se encontró ninguna aplicación de contactos.</string>
-    <string name="required_mic_permission">Se requiere permiso de micrófono para grabar audio</string>
-    <string name="required_storage_permission">Se requiere permiso de almacenamiento para listar archivos de audio</string>
-    <string name="required_system_modify_permission">Se requiere el permiso de modificar la configuración del sistema para establecer el tono de llamada</string>
-
-    <string name="list_is_empty">No se encontraron archivos de audio. Habilita “Mostrar todo el audio” desde el menú de tres puntos para ver los archivos de audio del sistema.</string>
-
-    <!-- Permission requirement dialog -->
-
-    <string name="zoom_in">Acercar</string>
-    <string name="zoom_out">Alejar</string>
-
-    <string name="menu_amplify">Amplificar</string>
-    <string name="icon_media">Multimedia</string>
-    <string name="waveform_description">Forma de onda de audio</string>
-    <string name="confirm_delete_message">¿Eliminar este archivo de audio?\n\n“%1$s”</string>
-    <string name="amplify_description">Ajustar el volumen del audio</string>
-    <string name="amplify_normal_percentage">100%% (Normal)</string>
-    <string name="saving_audio_file">Escribiendo archivo de audio…</string>
-    <string name="decoding_audio_samples">Decodificando muestras de audio…</string>
 </resources>

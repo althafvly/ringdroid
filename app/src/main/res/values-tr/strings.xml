@@ -1,44 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="search_edit_box">Ara</string>
-
     <string name="button_start_record_activity">Yeni Kaydet</string>
-
-    <string name="sdcard_readonly">Üzgünüz, SD Kart salt okunur olarak bağlanmış ve Ringdroid yazılabilir olmasını gerektiriyor.</string>
-    <string name="no_sdcard">Üzgünüz, bir SD Kart takılı olmadıkça Ringdroid çalışamaz.</string>
-    <string name="sdcard_shared">Üzgünüz, cep telefonunuz bir USB cihazı olarak bağlıyken Ringdroid çalışamaz.</string>
-
     <string name="button_options">Seçenekler</string>
+    <string name="list_is_empty">Ses dosyası bulunamadı. Sistem ses dosyalarını görmek için üç nokta menüsünden “Tüm sesleri göster” seçeneğini etkinleştirin.</string>
+    <string name="icon_media">Medya</string>
 
-    <string name="start_label">Başlangıç:</string>
-    <string name="end_label">Bitiş:</string>
-
-    <string name="edit_intent">Düzenle</string>
-
-    <string name="time_seconds">saniye</string>
-
-    <string name="what_to_do_with_ringtone">Kaydedildi! Bunu varsayılan zil sesiniz yapın veya bir kişiye atayın?</string>
-    <string name="set_default_notification">Kaydedildi! Bunu varsayılan bildiriminiz yapın?</string>
-
-    <string name="make_default_ringtone_button">Varsayılan Yap</string>
-    <string name="choose_contact_ringtone_button">Kişiye Ata</string>
-    <string name="do_nothing_with_ringtone_button">Kapat</string>
-
-    <string name="progress_dialog_loading">Yükleniyor…</string>
-    <string name="progress_dialog_recording">Kaydediliyor…</string>
-    <string name="progress_dialog_saving">Kaydediliyor…</string>
-    <string name="progress_dialog_cancel">İptal</string>
-    <string name="progress_dialog_stop">Durdur</string>
-
-    <string name="start_marker">Başlangıç işareti</string>
-    <string name="end_marker">Bitiş işareti</string>
-    <string name="rewind">Geri sar</string>
-    <string name="play">Oynat</string>
-    <string name="ffwd">Hızlı ileri sar</string>
-    <string name="save_button">Kaydet</string>
-
-    <string name="menu_reset">Sıfırla</string>
-    <string name="menu_about">Hakkında</string>
     <string name="menu_show_all_audio">Tüm Sesleri Göster</string>
     <string name="menu_show_all_audio_subtitle">Sistem ve gizli sesleri dahil et</string>
     <string name="menu_sort_by">Sırala</string>
@@ -47,30 +14,64 @@
     <string name="sort_album">Albüm</string>
     <string name="sort_date_added">Son eklenenler</string>
     <string name="sort_duration">Süre</string>
+    <string name="menu_about">Hakkında</string>
 
-    <string name="context_menu_delete">Sil</string>
     <string name="context_menu_default_ringtone">Varsayılan Zil Sesi Olarak Ayarla</string>
-    <string name="context_menu_contact">Kişiye Ata</string>
     <string name="context_menu_default_notification">Varsayılan Bildirim Olarak Ayarla</string>
+    <string name="context_menu_contact">Kişiye Ata</string>
+    <string name="context_menu_delete">Sil</string>
+
+    <string name="delete_audio">Sesi Sil</string>
+    <string name="confirm_delete_ringdroid">Emin misiniz?</string>
+    <string name="confirm_delete_message">Bu ses dosyası silinsin mi?\n\n“%1$s”</string>
+    <string name="delete_failed">Dosya silinemedi</string>
+
+    <string name="edit_intent">Düzenle</string>
+    <string name="start_label">Başlangıç:</string>
+    <string name="end_label">Bitiş:</string>
+    <string name="time_seconds">saniye</string>
+    <string name="start_marker">Başlangıç işareti</string>
+    <string name="end_marker">Bitiş işareti</string>
+    <string name="rewind">Geri sar</string>
+    <string name="play">Oynat</string>
+    <string name="ffwd">Hızlı ileri sar</string>
+    <string name="zoom_in">Yakınlaştır</string>
+    <string name="zoom_out">Uzaklaştır</string>
+    <string name="waveform_description">Ses Dalgası Formu</string>
+    <string name="save_button">Kaydet</string>
+    <string name="menu_reset">Sıfırla</string>
+    <string name="menu_amplify">Yükselt</string>
+
+    <string name="amplify_description">Ses düzeyini ayarla</string>
+    <string name="amplify_normal_percentage">100%% (Normal)</string>
+
+    <string name="progress_dialog_loading">Yükleniyor…</string>
+    <string name="progress_dialog_recording">Kaydediliyor…</string>
+    <string name="progress_dialog_saving">Kaydediliyor…</string>
+    <string name="progress_dialog_cancel">İptal</string>
+    <string name="progress_dialog_stop">Durdur</string>
+    <string name="decoding_audio_samples">Ses örnekleri çözümleniyor…</string>
+    <string name="saving_audio_file">Ses dosyası yazılıyor…</string>
 
     <string name="file_save_title">Farklı Kaydet:</string>
-
-    <!-- Permission requirement dialog -->
-
     <string name="ringtone_type_label">Tür:</string>
-
     <string name="type_music">Müzik</string>
     <string name="type_alarm">Alarm</string>
     <string name="type_notification">Bildirim</string>
     <string name="type_ringtone">Zil sesi</string>
-
     <string name="ringtone_name_label">Ad:</string>
 
-    <string name="delete_audio">Sesi Sil</string>
-
-    <string name="confirm_delete_ringdroid">Emin misiniz?</string>
-
-    <string name="delete_failed">Dosya silinemedi</string>
+    <string name="save_success_message">Kaydedildi!</string>
+    <string name="what_to_do_with_ringtone">Kaydedildi! Bunu varsayılan zil sesiniz yapın veya bir kişiye atayın?</string>
+    <string name="set_default_notification">Kaydedildi! Bunu varsayılan bildiriminiz yapın?</string>
+    <string name="make_default_ringtone_button">Varsayılan Yap</string>
+    <string name="choose_contact_ringtone_button">Kişiye Ata</string>
+    <string name="do_nothing_with_ringtone_button">Kapat</string>
+    <string name="default_ringtone_success_message">Varsayılan zil sesi değiştirildi</string>
+    <string name="default_notification_success_message">Varsayılan bildirim sesi değiştirildi</string>
+    <string name="success_contact_ringtone">Zil sesi başarıyla atandı:</string>
+    <string name="assign_contact_failed">Zil sesi bu kişiye atanamadı.</string>
+    <string name="no_contacts_app">Kişiler uygulaması bulunamadı.</string>
 
     <string name="alert_title_success">Başarılı</string>
     <string name="alert_title_failure">Hata</string>
@@ -78,22 +79,23 @@
     <string name="alert_yes_button">Evet, lütfen!</string>
     <string name="alert_no_button">Hayır, teşekkürler.</string>
 
-    <string name="save_success_message">Kaydedildi!</string>
-    <string name="default_ringtone_success_message">Varsayılan zil sesi değiştirildi</string>
-    <string name="default_notification_success_message">Varsayılan bildirim sesi değiştirildi</string>
+    <string name="read_error">Dosya okuma hatası</string>
+    <string name="write_error">Dosya yazma hatası</string>
     <string name="play_error">Bu medya dosyası oynatılamıyor</string>
-    <string name="no_unique_filename">Benzersiz dosya adı bulunamadı</string>
     <string name="record_error">Ses kaydı hatası</string>
     <string name="too_small_error">Bu kadar küçük bir dosya kaydedilemez, daha uzun yapmayı deneyin.</string>
-    <string name="write_error">Dosya yazma hatası</string>
-    <string name="read_error">Dosya okuma hatası</string>
-
     <string name="no_space_error">SD kartınız dolu, bu dosyayı kaydetmek için yeterli alan yok.</string>
-
+    <string name="no_unique_filename">Benzersiz dosya adı bulunamadı</string>
     <string name="bad_extension_error">Üzgünüz, Ringdroid henüz bu türdeki dosyaları düzenleyemiyor</string>
     <string name="no_extension_error">Üzgünüz, Ringdroid, .mp3 veya .wav gibi bir uzantısı olmayan bir dosyayı düzenleyemez</string>
-    <string name="success_contact_ringtone">Zil sesi başarıyla atandı:</string>
-    <string name="assign_contact_failed">Zil sesi bu kişiye atanamadı.</string>
+    <string name="sdcard_readonly">Üzgünüz, SD Kart salt okunur olarak bağlanmış ve Ringdroid yazılabilir olmasını gerektiriyor.</string>
+    <string name="no_sdcard">Üzgünüz, bir SD Kart takılı olmadıkça Ringdroid çalışamaz.</string>
+    <string name="sdcard_shared">Üzgünüz, cep telefonunuz bir USB cihazı olarak bağlıyken Ringdroid çalışamaz.</string>
+
+    <string name="required_storage_permission">Ses dosyalarını listelemek için depolama izni gereklidir</string>
+    <string name="required_mic_permission">Ses kaydetmek için mikrofon izni gereklidir</string>
+    <string name="required_system_modify_permission">Zil sesini ayarlamak için sistem ayarlarını değiştirme izni gereklidir</string>
+    <string name="require_contacts_permission">Bir zil sesi atamak için lütfen kişiler iznini etkinleştirin.</string>
 
     <string name="about_title">Ringdroid Hakkında</string>
     <string name="about_text_html">
@@ -118,23 +120,4 @@
             Kaynak kodu: <a href="https://github.com/althafvly/ringdroid">github.com/althafvly/ringdroid</a>
         ]]>
     </string>
-
-    <string name="require_contacts_permission">Bir zil sesi atamak için lütfen kişiler iznini etkinleştirin.</string>
-    <string name="no_contacts_app">Kişiler uygulaması bulunamadı.</string>
-    <string name="required_mic_permission">Ses kaydetmek için mikrofon izni gereklidir</string>
-    <string name="required_storage_permission">Ses dosyalarını listelemek için depolama izni gereklidir</string>
-    <string name="required_system_modify_permission">Zil sesini ayarlamak için sistem ayarlarını değiştirme izni gereklidir</string>
-    <string name="list_is_empty">Ses dosyası bulunamadı. Sistem ses dosyalarını görmek için üç nokta menüsünden “Tüm sesleri göster” seçeneğini etkinleştirin.</string>
-
-    <string name="zoom_in">Yakınlaştır</string>
-    <string name="zoom_out">Uzaklaştır</string>
-
-    <string name="menu_amplify">Yükselt</string>
-    <string name="icon_media">Medya</string>
-    <string name="waveform_description">Ses Dalgası Formu</string>
-    <string name="confirm_delete_message">Bu ses dosyası silinsin mi?\n\n“%1$s”</string>
-    <string name="amplify_description">Ses düzeyini ayarla</string>
-    <string name="amplify_normal_percentage">100%% (Normal)</string>
-    <string name="saving_audio_file">Ses dosyası yazılıyor…</string>
-    <string name="decoding_audio_samples">Ses örnekleri çözümleniyor…</string>
 </resources>
