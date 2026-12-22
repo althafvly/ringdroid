@@ -1,2 +1,1 @@
-An application for creating your own ringtones.
-
+Cut audio files into ringtones, alarms and notifications

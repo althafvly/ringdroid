@@ -1,2 +1,14 @@
-An application for editing and creating your own ringtones, alarms, and notification sounds.
+Ringdroid lets you cut your audio files into ringtones, alarms and notification sounds.
 
+Features:
+• Edit MP3, OGG, WAV, M4A, AAC, FLAC, Opus and AMR files
+• Record new audio with the microphone
+• Select the part you want on a zoomable waveform and preview it
+• Adjust the volume before saving
+• Save as a ringtone, alarm, notification or music
+• Set it as the default ringtone or notification, or assign it to a contact
+• Search and sort your audio, including system sounds
+• Open audio shared from other apps
+• Light and dark theme, available in 17 languages
+
+Free and open source, with no ads and no tracking.
