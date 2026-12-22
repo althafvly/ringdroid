@@ -35,7 +35,7 @@
         android:layout_width="56dp"
         android:layout_height="56dp"
         android:contentDescription="@string/ringdroid_app_name"
-        android:src="@mipmap/ic_launcher" />
+        android:src="@drawable/ic_launcher" />
 
     <!-- Title -->
     <TextView
