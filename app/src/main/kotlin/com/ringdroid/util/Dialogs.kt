@@ -52,7 +52,7 @@ fun showFinalAlert(activity: Activity, message: CharSequence) {
         .Builder(activity)
         .setTitle(R.string.alert_title_failure)
         .setMessage(message)
-        .setPositiveButton(R.string.alert_ok_button) { _, _ -> activity.finish() }
+        .setPositiveButton(android.R.string.ok) { _, _ -> activity.finish() }
         .setCancelable(false)
         .show()
         .dismissOnDestroy()
@@ -67,7 +67,7 @@ fun showErrorAlert(activity: Activity, messageId: Int) {
         .Builder(activity)
         .setTitle(R.string.alert_title_failure)
         .setMessage(messageId)
-        .setPositiveButton(R.string.alert_ok_button, null)
+        .setPositiveButton(android.R.string.ok, null)
         .show()
         .dismissOnDestroy()
 }

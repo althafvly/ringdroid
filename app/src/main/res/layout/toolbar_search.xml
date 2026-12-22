@@ -13,7 +13,7 @@
         style="@style/ToolbarButton"
         android:layout_alignParentStart="true"
         android:layout_centerVertical="true"
-        android:contentDescription="@string/alert_ok_button"
+        android:contentDescription="@android:string/ok"
         android:src="@drawable/baseline_arrow_back_24" />
 
     <EditText
@@ -25,7 +25,7 @@
         android:background="@null"
         android:fontFamily="sans-serif"
         android:gravity="center_vertical"
-        android:hint="@string/search_edit_box"
+        android:hint="@android:string/search_go"
         android:importantForAutofill="no"
         android:imeOptions="actionSearch|flagNoExtractUi"
         android:inputType="text"
@@ -41,7 +41,7 @@
         style="@style/ToolbarButton"
         android:layout_alignParentEnd="true"
         android:layout_centerVertical="true"
-        android:contentDescription="@string/alert_ok_button"
+        android:contentDescription="@android:string/ok"
         android:src="@drawable/baseline_close_24"
         android:tint="@color/text_secondary"
         android:visibility="gone" />

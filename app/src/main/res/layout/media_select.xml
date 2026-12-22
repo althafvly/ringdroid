@@ -56,7 +56,7 @@
                 <ImageView
                     android:id="@+id/btn_search"
                     style="@style/ToolbarButton"
-                    android:contentDescription="@string/search_edit_box"
+                    android:contentDescription="@android:string/search_go"
                     android:src="@drawable/baseline_search_24" />
 
                 <ImageView

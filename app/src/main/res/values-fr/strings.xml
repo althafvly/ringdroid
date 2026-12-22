@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="search_edit_box">Rechercher</string>
     <string name="button_start_record_activity">Enregistrer Nouveau</string>
     <string name="button_options">Options</string>
     <string name="list_is_empty">Aucun fichier audio trouvé. Activez « Afficher tous les fichiers audio » depuis le menu à trois points pour voir les fichiers audio du système.</string>
@@ -47,7 +46,6 @@
     <string name="progress_dialog_loading">Chargement…</string>
     <string name="progress_dialog_recording">Enregistrement…</string>
     <string name="progress_dialog_saving">Enregistrement…</string>
-    <string name="progress_dialog_cancel">Annuler</string>
     <string name="progress_dialog_stop">Arrêter</string>
     <string name="decoding_audio_samples">Décodage des échantillons audio…</string>
     <string name="saving_audio_file">Écriture du fichier audio…</string>
@@ -61,8 +59,8 @@
     <string name="ringtone_name_label">Nom:</string>
 
     <string name="save_success_message">Enregistré!</string>
-    <string name="what_to_do_with_ringtone">Enregistré! Voulez-vous en faire votre sonnerie par défaut ou l\'attribuer à un contact?</string>
-    <string name="set_default_notification">Enregistré! Voulez-vous en faire votre notification par défaut?</string>
+    <string name="what_to_do_with_ringtone">Voulez-vous en faire votre sonnerie par défaut ou l\'attribuer à un contact?</string>
+    <string name="set_default_notification">Voulez-vous en faire votre notification par défaut?</string>
     <string name="make_default_ringtone_button">Définir par Défaut</string>
     <string name="do_nothing_with_ringtone_button">Fermer</string>
     <string name="default_ringtone_success_message">Sonnerie par défaut changée</string>
@@ -71,11 +69,7 @@
     <string name="assign_contact_failed">Impossible d\'attribuer la sonnerie à ce contact.</string>
     <string name="no_contacts_app">Aucune application de contacts trouvée.</string>
 
-    <string name="alert_title_success">Succès</string>
     <string name="alert_title_failure">Erreur</string>
-    <string name="alert_ok_button">OK</string>
-    <string name="alert_yes_button">Oui, s\'il vous plaît!</string>
-    <string name="alert_no_button">Non, merci.</string>
 
     <string name="read_error">Erreur de lecture du fichier</string>
     <string name="write_error">Erreur d\'écriture du fichier</string>

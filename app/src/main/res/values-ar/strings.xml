@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="search_edit_box">بحث</string>
     <string name="button_start_record_activity">تسجيل جديد</string>
     <string name="button_options">خيارات</string>
     <string name="list_is_empty">لا توجد ملفات صوتية. فعّل خيار "إظهار كل الصوتيات" من قائمة النقاط الثلاث لعرض ملفات النظام الصوتية.</string>
@@ -47,7 +46,6 @@
     <string name="progress_dialog_loading">جارٍ التحميل…</string>
     <string name="progress_dialog_recording">جارٍ التسجيل…</string>
     <string name="progress_dialog_saving">جارٍ الحفظ…</string>
-    <string name="progress_dialog_cancel">إلغاء</string>
     <string name="progress_dialog_stop">إيقاف</string>
     <string name="decoding_audio_samples">جارٍ فك ترميز عينات الصوت…</string>
     <string name="saving_audio_file">جارٍ كتابة الملف الصوتي…</string>
@@ -61,8 +59,8 @@
     <string name="ringtone_name_label">الاسم:</string>
 
     <string name="save_success_message">تم الحفظ!</string>
-    <string name="what_to_do_with_ringtone">تم الحفظ! هل تريد تعيين هذا كنغمة رنين افتراضية أو تعيينه لجهة اتصال؟</string>
-    <string name="set_default_notification">تم الحفظ! هل تريد تعيين هذا كإشعار افتراضي؟</string>
+    <string name="what_to_do_with_ringtone">هل تريد تعيين هذا كنغمة رنين افتراضية أو تعيينه لجهة اتصال؟</string>
+    <string name="set_default_notification">هل تريد تعيين هذا كإشعار افتراضي؟</string>
     <string name="make_default_ringtone_button">جعله افتراضياً</string>
     <string name="do_nothing_with_ringtone_button">إغلاق</string>
     <string name="default_ringtone_success_message">تم تغيير نغمة الرنين الافتراضية</string>
@@ -71,11 +69,7 @@
     <string name="assign_contact_failed">تعذّر تعيين نغمة الرنين لجهة الاتصال هذه.</string>
     <string name="no_contacts_app">لم يتم العثور على تطبيق جهات اتصال.</string>
 
-    <string name="alert_title_success">نجاح</string>
     <string name="alert_title_failure">خطأ</string>
-    <string name="alert_ok_button">موافق</string>
-    <string name="alert_yes_button">نعم، من فضلك!</string>
-    <string name="alert_no_button">لا، شكراً.</string>
 
     <string name="read_error">خطأ في قراءة الملف</string>
     <string name="write_error">خطأ في كتابة الملف</string>

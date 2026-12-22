@@ -103,12 +103,14 @@ internal class SaveFlow(
             FileSaveDialog.FILE_KIND_NOTIFICATION -> {
                 AlertDialog
                     .Builder(activity)
-                    .setTitle(R.string.alert_title_success)
+                    .setTitle(R.string.save_success_message)
                     .setMessage(R.string.set_default_notification)
-                    .setPositiveButton(R.string.alert_yes_button) { _, _ ->
+                    .setPositiveButton(R.string.make_default_ringtone_button) { _, _ ->
                         onFollowUpChosen()
                         defaultSoundSetter.set(RingtoneManager.TYPE_NOTIFICATION, uri)
-                    }.setNegativeButton(R.string.alert_no_button) { _, _ -> activity.finish() }
+                    }.setNegativeButton(R.string.do_nothing_with_ringtone_button) { _, _ ->
+                        activity.finish()
+                    }
                     .setCancelable(false)
                     .show()
                     .dismissOnDestroy()

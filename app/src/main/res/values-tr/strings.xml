@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="search_edit_box">Ara</string>
     <string name="button_start_record_activity">Yeni Kaydet</string>
     <string name="button_options">Seçenekler</string>
     <string name="list_is_empty">Ses dosyası bulunamadı. Sistem ses dosyalarını görmek için üç nokta menüsünden “Tüm sesleri göster” seçeneğini etkinleştirin.</string>
@@ -47,7 +46,6 @@
     <string name="progress_dialog_loading">Yükleniyor…</string>
     <string name="progress_dialog_recording">Kaydediliyor…</string>
     <string name="progress_dialog_saving">Kaydediliyor…</string>
-    <string name="progress_dialog_cancel">İptal</string>
     <string name="progress_dialog_stop">Durdur</string>
     <string name="decoding_audio_samples">Ses örnekleri çözümleniyor…</string>
     <string name="saving_audio_file">Ses dosyası yazılıyor…</string>
@@ -61,8 +59,8 @@
     <string name="ringtone_name_label">Ad:</string>
 
     <string name="save_success_message">Kaydedildi!</string>
-    <string name="what_to_do_with_ringtone">Kaydedildi! Bunu varsayılan zil sesiniz yapın veya bir kişiye atayın?</string>
-    <string name="set_default_notification">Kaydedildi! Bunu varsayılan bildiriminiz yapın?</string>
+    <string name="what_to_do_with_ringtone">Bunu varsayılan zil sesiniz yapın veya bir kişiye atayın?</string>
+    <string name="set_default_notification">Bunu varsayılan bildiriminiz yapın?</string>
     <string name="make_default_ringtone_button">Varsayılan Yap</string>
     <string name="do_nothing_with_ringtone_button">Kapat</string>
     <string name="default_ringtone_success_message">Varsayılan zil sesi değiştirildi</string>
@@ -71,11 +69,7 @@
     <string name="assign_contact_failed">Zil sesi bu kişiye atanamadı.</string>
     <string name="no_contacts_app">Kişiler uygulaması bulunamadı.</string>
 
-    <string name="alert_title_success">Başarılı</string>
     <string name="alert_title_failure">Hata</string>
-    <string name="alert_ok_button">Tamam</string>
-    <string name="alert_yes_button">Evet, lütfen!</string>
-    <string name="alert_no_button">Hayır, teşekkürler.</string>
 
     <string name="read_error">Dosya okuma hatası</string>
     <string name="write_error">Dosya yazma hatası</string>

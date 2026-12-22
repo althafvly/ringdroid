@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="search_edit_box">Suchen</string>
     <string name="button_start_record_activity">Neu aufnehmen</string>
     <string name="button_options">Optionen</string>
     <string name="list_is_empty">Keine Audiodateien gefunden. Aktivieren Sie „Alle Audiodateien anzeigen“ über das Drei-Punkte-Menü, um Systemaudiodateien anzuzeigen.</string>
@@ -47,7 +46,6 @@
     <string name="progress_dialog_loading">Laden…</string>
     <string name="progress_dialog_recording">Aufnahme…</string>
     <string name="progress_dialog_saving">Speichern…</string>
-    <string name="progress_dialog_cancel">Abbrechen</string>
     <string name="progress_dialog_stop">Stoppen</string>
     <string name="decoding_audio_samples">Audioproben werden dekodiert…</string>
     <string name="saving_audio_file">Audiodatei wird geschrieben…</string>
@@ -61,8 +59,8 @@
     <string name="ringtone_name_label">Name:</string>
 
     <string name="save_success_message">Gespeichert!</string>
-    <string name="what_to_do_with_ringtone">Gespeichert! Als Standard-Klingelton festlegen oder einem Kontakt zuweisen?</string>
-    <string name="set_default_notification">Gespeichert! Als Standard-Benachrichtigung festlegen?</string>
+    <string name="what_to_do_with_ringtone">Als Standard-Klingelton festlegen oder einem Kontakt zuweisen?</string>
+    <string name="set_default_notification">Als Standard-Benachrichtigung festlegen?</string>
     <string name="make_default_ringtone_button">Als Standard festlegen</string>
     <string name="do_nothing_with_ringtone_button">Schließen</string>
     <string name="default_ringtone_success_message">Standard-Klingelton geändert</string>
@@ -71,11 +69,7 @@
     <string name="assign_contact_failed">Klingelton konnte diesem Kontakt nicht zugewiesen werden.</string>
     <string name="no_contacts_app">Keine Kontakte-App gefunden.</string>
 
-    <string name="alert_title_success">Erfolg</string>
     <string name="alert_title_failure">Fehler</string>
-    <string name="alert_ok_button">OK</string>
-    <string name="alert_yes_button">Ja, bitte!</string>
-    <string name="alert_no_button">Nein, danke.</string>
 
     <string name="read_error">Fehler beim Lesen der Datei</string>
     <string name="write_error">Fehler beim Schreiben der Datei</string>

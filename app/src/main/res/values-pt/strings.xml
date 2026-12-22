@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="search_edit_box">Pesquisar</string>
     <string name="button_start_record_activity">Gravar Novo</string>
     <string name="button_options">Opções</string>
     <string name="list_is_empty">Nenhum arquivo de áudio encontrado. Ative “Mostrar todos os áudios” no menu de três pontos para visualizar os arquivos de áudio do sistema.</string>
@@ -47,7 +46,6 @@
     <string name="progress_dialog_loading">Carregando…</string>
     <string name="progress_dialog_recording">Gravando…</string>
     <string name="progress_dialog_saving">Salvando…</string>
-    <string name="progress_dialog_cancel">Cancelar</string>
     <string name="progress_dialog_stop">Parar</string>
     <string name="decoding_audio_samples">Decodificando amostras de áudio…</string>
     <string name="saving_audio_file">Gravando arquivo de áudio…</string>
@@ -61,8 +59,8 @@
     <string name="ringtone_name_label">Nome:</string>
 
     <string name="save_success_message">Salvo!</string>
-    <string name="what_to_do_with_ringtone">Salvo! Tornar este seu toque padrão ou atribuí-lo a um contato?</string>
-    <string name="set_default_notification">Salvo! Tornar este sua notificação padrão?</string>
+    <string name="what_to_do_with_ringtone">Tornar este seu toque padrão ou atribuí-lo a um contato?</string>
+    <string name="set_default_notification">Tornar este sua notificação padrão?</string>
     <string name="make_default_ringtone_button">Tornar Padrão</string>
     <string name="do_nothing_with_ringtone_button">Fechar</string>
     <string name="default_ringtone_success_message">Toque padrão alterado</string>
@@ -71,11 +69,7 @@
     <string name="assign_contact_failed">Não foi possível atribuir o toque a este contato.</string>
     <string name="no_contacts_app">Nenhum aplicativo de contatos encontrado.</string>
 
-    <string name="alert_title_success">Sucesso</string>
     <string name="alert_title_failure">Erro</string>
-    <string name="alert_ok_button">OK</string>
-    <string name="alert_yes_button">Sim, por favor!</string>
-    <string name="alert_no_button">Não, obrigado.</string>
 
     <string name="read_error">Erro ao ler o arquivo</string>
     <string name="write_error">Erro ao escrever o arquivo</string>

@@ -122,7 +122,7 @@
             android:background="@drawable/btn_secondary"
             android:fontFamily="sans-serif-medium"
             android:gravity="center"
-            android:text="@string/progress_dialog_cancel"
+            android:text="@android:string/cancel"
             android:textAllCaps="false"
             android:textColor="?android:attr/colorAccent"
             android:textSize="15sp" />

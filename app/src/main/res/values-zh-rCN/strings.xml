@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="search_edit_box">搜索</string>
     <string name="button_start_record_activity">录制新内容</string>
     <string name="button_options">选项</string>
     <string name="list_is_empty">未找到音频文件。请在右上角三点菜单中启用“显示所有音频”以查看系统音频文件。</string>
@@ -47,7 +46,6 @@
     <string name="progress_dialog_loading">正在加载…</string>
     <string name="progress_dialog_recording">正在录制…</string>
     <string name="progress_dialog_saving">正在保存…</string>
-    <string name="progress_dialog_cancel">取消</string>
     <string name="progress_dialog_stop">停止</string>
     <string name="decoding_audio_samples">正在解码音频采样…</string>
     <string name="saving_audio_file">正在写入音频文件…</string>
@@ -61,8 +59,8 @@
     <string name="ringtone_name_label">名称:</string>
 
     <string name="save_success_message">已保存!</string>
-    <string name="what_to_do_with_ringtone">已保存! 将此设为您的默认铃声或分配给联系人？</string>
-    <string name="set_default_notification">已保存! 将此设为您的默认通知？</string>
+    <string name="what_to_do_with_ringtone">将此设为您的默认铃声或分配给联系人？</string>
+    <string name="set_default_notification">将此设为您的默认通知？</string>
     <string name="make_default_ringtone_button">设为默认</string>
     <string name="do_nothing_with_ringtone_button">关闭</string>
     <string name="default_ringtone_success_message">默认铃声已更改</string>
@@ -71,11 +69,7 @@
     <string name="assign_contact_failed">无法为此联系人设置铃声。</string>
     <string name="no_contacts_app">未找到通讯录应用。</string>
 
-    <string name="alert_title_success">成功</string>
     <string name="alert_title_failure">错误</string>
-    <string name="alert_ok_button">确定</string>
-    <string name="alert_yes_button">是的，请！</string>
-    <string name="alert_no_button">不，谢谢。</string>
 
     <string name="read_error">读取文件时出错</string>
     <string name="write_error">写入文件时出错</string>

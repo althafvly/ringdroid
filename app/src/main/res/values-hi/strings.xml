@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="search_edit_box">खोजें</string>
     <string name="button_start_record_activity">नया रिकॉर्ड करें</string>
     <string name="button_options">विकल्प</string>
     <string name="list_is_empty">कोई ऑडियो फ़ाइल नहीं मिली। सिस्टम की ऑडियो फ़ाइलें देखने के लिए तीन-डॉट मेनू से “सभी ऑडियो दिखाएँ” सक्षम करें।</string>
@@ -47,7 +46,6 @@
     <string name="progress_dialog_loading">लोड हो रहा है…</string>
     <string name="progress_dialog_recording">रिकॉर्ड हो रहा है…</string>
     <string name="progress_dialog_saving">सहेजा जा रहा है…</string>
-    <string name="progress_dialog_cancel">रद्द करें</string>
     <string name="progress_dialog_stop">रोकें</string>
     <string name="decoding_audio_samples">ऑडियो नमूने डिकोड किए जा रहे हैं…</string>
     <string name="saving_audio_file">ऑडियो फ़ाइल लिखी जा रही है…</string>
@@ -61,8 +59,8 @@
     <string name="ringtone_name_label">नाम:</string>
 
     <string name="save_success_message">सहेज लिया गया!</string>
-    <string name="what_to_do_with_ringtone">सहेज लिया गया! क्या इसे अपना डिफ़ॉल्ट रिंगटोन बनाना है या किसी संपर्क को असाइन करना है?</string>
-    <string name="set_default_notification">सहेज लिया गया! क्या इसे अपनी डिफ़ॉल्ट अधिसूचना बनाना है?</string>
+    <string name="what_to_do_with_ringtone">क्या इसे अपना डिफ़ॉल्ट रिंगटोन बनाना है या किसी संपर्क को असाइन करना है?</string>
+    <string name="set_default_notification">क्या इसे अपनी डिफ़ॉल्ट अधिसूचना बनाना है?</string>
     <string name="make_default_ringtone_button">डिफ़ॉल्ट बनाएं</string>
     <string name="do_nothing_with_ringtone_button">बंद करें</string>
     <string name="default_ringtone_success_message">डिफ़ॉल्ट रिंगटोन बदल दिया गया</string>
@@ -71,11 +69,7 @@
     <string name="assign_contact_failed">इस संपर्क को रिंगटोन असाइन नहीं की जा सकी।</string>
     <string name="no_contacts_app">कोई संपर्क ऐप नहीं मिला।</string>
 
-    <string name="alert_title_success">सफलता</string>
     <string name="alert_title_failure">त्रुटि</string>
-    <string name="alert_ok_button">ठीक है</string>
-    <string name="alert_yes_button">हाँ, कृपया!</string>
-    <string name="alert_no_button">नहीं, धन्यवाद।</string>
 
     <string name="read_error">फ़ाइल पढ़ने में त्रुटि</string>
     <string name="write_error">फ़ाइल लिखने में त्रुटि</string>

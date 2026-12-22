@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="search_edit_box">തിരയുക</string>
     <string name="button_start_record_activity">പുതിയത് റെക്കോർഡ് ചെയ്യുക</string>
     <string name="button_options">ഓപ്ഷനുകൾ</string>
     <string name="list_is_empty">ഓഡിയോ ഫയലുകളൊന്നും കണ്ടെത്താനായില്ല. സിസ്റ്റം ഓഡിയോ ഫയലുകൾ കാണുന്നതിന് മൂന്ന്-ഡോട്ട് മെനുവിൽ നിന്ന് “എല്ലാ ഓഡിയോയും കാണിക്കുക” സജ്ജമാക്കുക.</string>
@@ -47,7 +46,6 @@
     <string name="progress_dialog_loading">ലോഡ് ചെയ്യുന്നു…</string>
     <string name="progress_dialog_recording">റെക്കോർഡ് ചെയ്യുന്നു…</string>
     <string name="progress_dialog_saving">സേവ് ചെയ്യുന്നു…</string>
-    <string name="progress_dialog_cancel">റദ്ദാക്കുക</string>
     <string name="progress_dialog_stop">നിർത്തുക</string>
     <string name="decoding_audio_samples">ഓഡിയോ സാമ്പിളുകൾ ഡീകോഡ് ചെയ്യുന്നു…</string>
     <string name="saving_audio_file">ഓഡിയോ ഫയൽ എഴുതുന്നു…</string>
@@ -61,8 +59,8 @@
     <string name="ringtone_name_label">പേര്:</string>
 
     <string name="save_success_message">സേവ് ചെയ്തു!</string>
-    <string name="what_to_do_with_ringtone">സേവ് ചെയ്തു! ഇത് നിങ്ങളുടെ ഡിഫോൾട്ട് റിംഗ്‌ടോൺ ആക്കണോ അതോ ഒരു കോൺടാക്റ്റിന് നൽകണോ?</string>
-    <string name="set_default_notification">സേവ് ചെയ്തു! ഇത് നിങ്ങളുടെ ഡിഫോൾട്ട് നോട്ടിഫിക്കേഷനാക്കണോ?</string>
+    <string name="what_to_do_with_ringtone">ഇത് നിങ്ങളുടെ ഡിഫോൾട്ട് റിംഗ്‌ടോൺ ആക്കണോ അതോ ഒരു കോൺടാക്റ്റിന് നൽകണോ?</string>
+    <string name="set_default_notification">ഇത് നിങ്ങളുടെ ഡിഫോൾട്ട് നോട്ടിഫിക്കേഷനാക്കണോ?</string>
     <string name="make_default_ringtone_button">ഡിഫോൾട്ട് ആക്കുക</string>
     <string name="do_nothing_with_ringtone_button">അടയ്ക്കുക</string>
     <string name="default_ringtone_success_message">ഡിഫോൾട്ട് റിംഗ്‌ടോൺ മാറ്റി</string>
@@ -71,11 +69,7 @@
     <string name="assign_contact_failed">ഈ കോൺടാക്റ്റിന് റിംഗ്ടോൺ നൽകാനായില്ല.</string>
     <string name="no_contacts_app">കോൺടാക്റ്റ് ആപ്പ് കണ്ടെത്തിയില്ല.</string>
 
-    <string name="alert_title_success">വിജയം</string>
     <string name="alert_title_failure">പിശക്</string>
-    <string name="alert_ok_button">ശരി</string>
-    <string name="alert_yes_button">അതെ, ദയവായി!</string>
-    <string name="alert_no_button">വേണ്ട, നന്ദി.</string>
 
     <string name="read_error">ഫയൽ വായിക്കുന്നതിൽ പിശക്</string>
     <string name="write_error">ഫയൽ എഴുതുന്നതിൽ പിശക്</string>

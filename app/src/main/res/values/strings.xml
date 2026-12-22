@@ -22,7 +22,6 @@
     <string name="version_label" translatable="false">v%1$s</string>
 
     <!-- Audio list screen -->
-    <string name="search_edit_box">Search</string>
     <string name="button_start_record_activity">Record New</string>
     <string name="button_options">Options</string>
     <string name="list_is_empty">No audio files found. Enable ‘Show all audio’ from the three-dot menu to view system audio files</string>
@@ -75,7 +74,6 @@
     <string name="progress_dialog_loading">Loading…</string>
     <string name="progress_dialog_recording">Recording…</string>
     <string name="progress_dialog_saving">Saving…</string>
-    <string name="progress_dialog_cancel">Cancel</string>
     <string name="progress_dialog_stop">Stop</string>
     <string name="decoding_audio_samples">Decoding audio samples…</string>
     <string name="saving_audio_file">Writing audio file…</string>
@@ -93,8 +91,8 @@
 
     <!-- After saving: default sound and contact assignment -->
     <string name="save_success_message">Saved!</string>
-    <string name="what_to_do_with_ringtone">Saved!  Make this your default ringtone or assign it to a contact?</string>
-    <string name="set_default_notification">Saved!  Make this your default notification?</string>
+    <string name="what_to_do_with_ringtone">Make this your default ringtone or assign it to a contact?</string>
+    <string name="set_default_notification">Make this your default notification?</string>
     <string name="make_default_ringtone_button">Make Default</string>
     <string name="do_nothing_with_ringtone_button">Close</string>
     <string name="default_ringtone_success_message">Changed default ringtone</string>
@@ -104,11 +102,7 @@
     <string name="no_contacts_app">No contacts app found.</string>
 
     <!-- Alert dialogs -->
-    <string name="alert_title_success">Success</string>
     <string name="alert_title_failure">Error</string>
-    <string name="alert_ok_button">OK</string>
-    <string name="alert_yes_button">Yes, please!</string>
-    <string name="alert_no_button">No, thanks.</string>
 
     <!-- Errors -->
     <string name="read_error">Error reading file</string>

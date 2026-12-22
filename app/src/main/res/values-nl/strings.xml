@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="search_edit_box">Zoeken</string>
     <string name="button_start_record_activity">Nieuwe opname</string>
     <string name="button_options">Opties</string>
     <string name="list_is_empty">Geen audiobestanden gevonden. Schakel ‘Alle audio tonen’ in via het menu met drie puntjes om systeemaudiobestanden te bekijken.</string>
@@ -47,7 +46,6 @@
     <string name="progress_dialog_loading">Laden…</string>
     <string name="progress_dialog_recording">Opnemen…</string>
     <string name="progress_dialog_saving">Opslaan…</string>
-    <string name="progress_dialog_cancel">Annuleren</string>
     <string name="progress_dialog_stop">Stop</string>
     <string name="decoding_audio_samples">Audiosamples worden gedecodeerd…</string>
     <string name="saving_audio_file">Audiobestand wordt geschreven…</string>
@@ -61,8 +59,8 @@
     <string name="ringtone_name_label">Naam:</string>
 
     <string name="save_success_message">Opgeslagen!</string>
-    <string name="what_to_do_with_ringtone">Opgeslagen! Dit uw standaardbeltoon maken of toewijzen aan een contactpersoon?</string>
-    <string name="set_default_notification">Opgeslagen! Dit uw standaardmelding maken?</string>
+    <string name="what_to_do_with_ringtone">Dit uw standaardbeltoon maken of toewijzen aan een contactpersoon?</string>
+    <string name="set_default_notification">Dit uw standaardmelding maken?</string>
     <string name="make_default_ringtone_button">Maak Standaard</string>
     <string name="do_nothing_with_ringtone_button">Sluiten</string>
     <string name="default_ringtone_success_message">Standaardbeltoon gewijzigd</string>
@@ -71,11 +69,7 @@
     <string name="assign_contact_failed">Kan de beltoon niet aan dit contact toewijzen.</string>
     <string name="no_contacts_app">Geen contacten-app gevonden.</string>
 
-    <string name="alert_title_success">Succes</string>
     <string name="alert_title_failure">Fout</string>
-    <string name="alert_ok_button">OK</string>
-    <string name="alert_yes_button">Ja, graag!</string>
-    <string name="alert_no_button">Nee, bedankt.</string>
 
     <string name="read_error">Fout bij het lezen van het bestand</string>
     <string name="write_error">Fout bij het schrijven van het bestand</string>

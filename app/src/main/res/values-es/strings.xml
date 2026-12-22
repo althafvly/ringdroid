@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="search_edit_box">Buscar</string>
     <string name="button_start_record_activity">Grabar Nuevo</string>
     <string name="button_options">Opciones</string>
     <string name="list_is_empty">No se encontraron archivos de audio. Habilita “Mostrar todo el audio” desde el menú de tres puntos para ver los archivos de audio del sistema.</string>
@@ -47,7 +46,6 @@
     <string name="progress_dialog_loading">Cargando…</string>
     <string name="progress_dialog_recording">Grabando…</string>
     <string name="progress_dialog_saving">Guardando…</string>
-    <string name="progress_dialog_cancel">Cancelar</string>
     <string name="progress_dialog_stop">Detener</string>
     <string name="decoding_audio_samples">Decodificando muestras de audio…</string>
     <string name="saving_audio_file">Escribiendo archivo de audio…</string>
@@ -61,8 +59,8 @@
     <string name="ringtone_name_label">Nombre:</string>
 
     <string name="save_success_message">¡Guardado!</string>
-    <string name="what_to_do_with_ringtone">¡Guardado! ¿Establecerlo como su tono de llamada predeterminado o asignarlo a un contacto?</string>
-    <string name="set_default_notification">¡Guardado! ¿Establecerlo como su notificación predeterminada?</string>
+    <string name="what_to_do_with_ringtone">¿Establecerlo como su tono de llamada predeterminado o asignarlo a un contacto?</string>
+    <string name="set_default_notification">¿Establecerlo como su notificación predeterminada?</string>
     <string name="make_default_ringtone_button">Establecer Predeterminado</string>
     <string name="do_nothing_with_ringtone_button">Cerrar</string>
     <string name="default_ringtone_success_message">Tono de llamada predeterminado cambiado</string>
@@ -71,11 +69,7 @@
     <string name="assign_contact_failed">No se pudo asignar el tono a este contacto.</string>
     <string name="no_contacts_app">No se encontró ninguna aplicación de contactos.</string>
 
-    <string name="alert_title_success">Éxito</string>
     <string name="alert_title_failure">Error</string>
-    <string name="alert_ok_button">Aceptar</string>
-    <string name="alert_yes_button">Sí, por favor!</string>
-    <string name="alert_no_button">No, gracias.</string>
 
     <string name="read_error">Error al leer el archivo</string>
     <string name="write_error">Error al escribir el archivo</string>

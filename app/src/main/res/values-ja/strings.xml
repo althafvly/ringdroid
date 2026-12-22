@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="search_edit_box">検索</string>
     <string name="button_start_record_activity">新しく録音</string>
     <string name="button_options">オプション</string>
     <string name="list_is_empty">オーディオファイルが見つかりません。システムのオーディオファイルを表示するには、三点メニューから「すべてのオーディオを表示」を有効にしてください。</string>
@@ -47,7 +46,6 @@
     <string name="progress_dialog_loading">読み込み中…</string>
     <string name="progress_dialog_recording">録音中…</string>
     <string name="progress_dialog_saving">保存中…</string>
-    <string name="progress_dialog_cancel">キャンセル</string>
     <string name="progress_dialog_stop">停止</string>
     <string name="decoding_audio_samples">音声サンプルをデコード中…</string>
     <string name="saving_audio_file">音声ファイルを書き込み中…</string>
@@ -61,8 +59,8 @@
     <string name="ringtone_name_label">名前:</string>
 
     <string name="save_success_message">保存しました！</string>
-    <string name="what_to_do_with_ringtone">保存しました！これをデフォルトの着信音にしますか、それとも連絡先に割り当てますか？</string>
-    <string name="set_default_notification">保存しました！これをデフォルトの通知にしますか？</string>
+    <string name="what_to_do_with_ringtone">これをデフォルトの着信音にしますか、それとも連絡先に割り当てますか？</string>
+    <string name="set_default_notification">これをデフォルトの通知にしますか？</string>
     <string name="make_default_ringtone_button">デフォルトにする</string>
     <string name="do_nothing_with_ringtone_button">閉じる</string>
     <string name="default_ringtone_success_message">デフォルトの着信音が変更されました</string>
@@ -71,11 +69,7 @@
     <string name="assign_contact_failed">この連絡先に着信音を設定できませんでした。</string>
     <string name="no_contacts_app">連絡先アプリが見つかりません。</string>
 
-    <string name="alert_title_success">成功</string>
     <string name="alert_title_failure">エラー</string>
-    <string name="alert_ok_button">OK</string>
-    <string name="alert_yes_button">はい、お願いします！</string>
-    <string name="alert_no_button">いいえ、結構です。</string>
 
     <string name="read_error">ファイル読み取りエラー</string>
     <string name="write_error">ファイル書き込みエラー</string>

@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="search_edit_box">Szukaj</string>
     <string name="button_start_record_activity">Nagraj nowy</string>
     <string name="button_options">Opcje</string>
     <string name="list_is_empty">Nie znaleziono plików audio. Włącz „Pokaż wszystkie pliki audio” z menu trzech kropek, aby wyświetlić systemowe pliki audio.</string>
@@ -47,7 +46,6 @@
     <string name="progress_dialog_loading">Ładowanie…</string>
     <string name="progress_dialog_recording">Nagrywanie…</string>
     <string name="progress_dialog_saving">Zapisywanie…</string>
-    <string name="progress_dialog_cancel">Anuluj</string>
     <string name="progress_dialog_stop">Zatrzymaj</string>
     <string name="decoding_audio_samples">Dekodowanie próbek audio…</string>
     <string name="saving_audio_file">Zapisywanie pliku audio…</string>
@@ -61,8 +59,8 @@
     <string name="ringtone_name_label">Nazwa:</string>
 
     <string name="save_success_message">Zapisano!</string>
-    <string name="what_to_do_with_ringtone">Zapisano! Ustawić jako domyślny dzwonek czy przypisać do kontaktu?</string>
-    <string name="set_default_notification">Zapisano! Ustawić jako domyślne powiadomienie?</string>
+    <string name="what_to_do_with_ringtone">Ustawić jako domyślny dzwonek czy przypisać do kontaktu?</string>
+    <string name="set_default_notification">Ustawić jako domyślne powiadomienie?</string>
     <string name="make_default_ringtone_button">Ustaw domyślny</string>
     <string name="do_nothing_with_ringtone_button">Zamknij</string>
     <string name="default_ringtone_success_message">Zmieniono domyślny dzwonek</string>
@@ -71,11 +69,7 @@
     <string name="assign_contact_failed">Nie udało się przypisać dzwonka do tego kontaktu.</string>
     <string name="no_contacts_app">Nie znaleziono aplikacji kontaktów.</string>
 
-    <string name="alert_title_success">Sukces</string>
     <string name="alert_title_failure">Błąd</string>
-    <string name="alert_ok_button">OK</string>
-    <string name="alert_yes_button">Tak, poproszę!</string>
-    <string name="alert_no_button">Nie, dziękuję.</string>
 
     <string name="read_error">Błąd odczytu pliku</string>
     <string name="write_error">Błąd zapisu pliku</string>

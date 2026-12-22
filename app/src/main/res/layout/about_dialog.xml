@@ -95,7 +95,7 @@
         android:background="@drawable/btn_primary"
         android:fontFamily="sans-serif-medium"
         android:gravity="center"
-        android:text="@string/alert_ok_button"
+        android:text="@android:string/ok"
         android:textAllCaps="false"
         android:textColor="#FFFFFF"
         android:textSize="15sp" />

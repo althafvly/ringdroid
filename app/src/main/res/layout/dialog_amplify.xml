@@ -128,9 +128,9 @@
             android:layout_height="48dp"
             android:layout_weight="1"
             android:background="@drawable/btn_secondary"
-            android:contentDescription="@string/progress_dialog_cancel"
+            android:contentDescription="@android:string/cancel"
             android:fontFamily="sans-serif-medium"
-            android:text="@string/progress_dialog_cancel"
+            android:text="@android:string/cancel"
             android:textAllCaps="false"
             android:textColor="@color/text_secondary"
             android:textSize="15sp" />
@@ -143,9 +143,9 @@
             android:layout_marginStart="12dp"
             android:layout_weight="1"
             android:background="@drawable/btn_primary"
-            android:contentDescription="@string/alert_ok_button"
+            android:contentDescription="@android:string/ok"
             android:fontFamily="sans-serif-medium"
-            android:text="@string/alert_ok_button"
+            android:text="@android:string/ok"
             android:textAllCaps="false"
             android:textColor="@color/bg_base"
             android:textSize="15sp" />
