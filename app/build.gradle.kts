@@ -69,4 +69,5 @@ dependencies {
 configurations.configureEach {
     // Baseline profiles barely help an app this small.
     exclude(group = "androidx.profileinstaller")
+    exclude(group = "androidx.versionedparcelable")
 }
