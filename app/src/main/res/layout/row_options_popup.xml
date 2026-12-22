@@ -48,7 +48,7 @@
             android:layout_height="34dp"
             android:background="@drawable/bg_category_avatar"
             android:backgroundTint="@color/accent_container"
-            android:contentDescription="@string/edit_intent"
+            android:contentDescription="@null"
             android:padding="8dp"
             android:src="@drawable/baseline_edit_24"
             android:tint="@color/accent" />
@@ -85,7 +85,7 @@
             android:layout_height="34dp"
             android:background="@drawable/bg_category_avatar"
             android:backgroundTint="@color/category_container_ringtone"
-            android:contentDescription="@string/context_menu_default_ringtone"
+            android:contentDescription="@null"
             android:padding="8dp"
             android:src="@drawable/baseline_call_24"
             android:tint="@color/category_icon_ringtone" />
@@ -122,7 +122,7 @@
             android:layout_height="34dp"
             android:background="@drawable/bg_category_avatar"
             android:backgroundTint="@color/category_container_notification"
-            android:contentDescription="@string/context_menu_contact"
+            android:contentDescription="@null"
             android:padding="8dp"
             android:src="@drawable/baseline_person_24"
             android:tint="@color/category_icon_notification" />
@@ -167,7 +167,7 @@
             android:layout_height="34dp"
             android:background="@drawable/bg_category_avatar"
             android:backgroundTint="@color/danger_container"
-            android:contentDescription="@string/context_menu_delete"
+            android:contentDescription="@null"
             android:padding="8dp"
             android:src="@drawable/baseline_delete_24"
             android:tint="@color/danger_text" />

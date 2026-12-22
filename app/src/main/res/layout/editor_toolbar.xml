@@ -67,14 +67,12 @@
             <ImageView
                 android:id="@+id/btn_reset"
                 style="@style/ToolbarButton"
-                android:layout_marginStart="4dp"
                 android:contentDescription="@string/menu_reset"
                 android:src="@drawable/baseline_restore_24" />
 
             <ImageView
                 android:id="@+id/btn_save"
                 style="@style/ToolbarButton"
-                android:layout_marginStart="4dp"
                 android:contentDescription="@string/save_button"
                 android:src="@drawable/baseline_save_24"
                 android:tint="@color/waveform_selected" />

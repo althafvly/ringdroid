@@ -62,14 +62,12 @@
                 <ImageView
                     android:id="@+id/btn_record"
                     style="@style/ToolbarButton"
-                    android:layout_marginStart="4dp"
                     android:contentDescription="@string/button_start_record_activity"
                     android:src="@drawable/baseline_mic_24" />
 
                 <ImageView
                     android:id="@+id/btn_more"
                     style="@style/ToolbarButton"
-                    android:layout_marginStart="4dp"
                     android:contentDescription="@string/button_options"
                     android:src="@drawable/baseline_more_vert_24" />
             </LinearLayout>
