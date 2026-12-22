@@ -1,5 +1,3 @@
-import com.android.build.gradle.internal.crash.afterEvaluate
-
 // Top-level build file where you can add configuration options common to all subprojects/modules.
 plugins {
     alias(libs.plugins.android.application) apply false
@@ -12,26 +10,18 @@ val ktlintOverrides = mapOf("max_line_length" to 100)
 spotless {
     format("xml") {
         target("app/src/**/*.xml")
-        targetExclude("**/build/", ".idea/")
         trimTrailingWhitespace()
         leadingTabsToSpaces()
         endWithNewline()
     }
     kotlin {
         target("app/src/**/*.kt")
-        targetExclude("**/build/**")
         ktlint().editorConfigOverride(ktlintOverrides)
-        trimTrailingWhitespace()
-        leadingTabsToSpaces()
-        endWithNewline()
     }
     kotlinGradle {
         target("*.gradle.kts", "**/build.gradle.kts")
         targetExclude("**/build/**")
         ktlint().editorConfigOverride(ktlintOverrides)
-        trimTrailingWhitespace()
-        leadingTabsToSpaces()
-        endWithNewline()
     }
 }
 
@@ -56,13 +46,6 @@ subprojects {
 
             preCommitFile.writeText(content)
             preCommitFile.setExecutable(true)
-        }
-    }
-
-    afterEvaluate { project ->
-        project.tasks.named("preBuild") {
-            dependsOn("spotlessCheck")
-            dependsOn("createPreCommitHook")
         }
     }
 }

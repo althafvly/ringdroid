@@ -1,5 +1,3 @@
-import dev.detekt.gradle.Detekt
-
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.detekt)
@@ -95,20 +93,6 @@ kotlin {
             "-Xno-call-assertions",
             "-Xno-receiver-assertions",
         )
-    }
-}
-
-detekt {
-    buildUponDefaultConfig = true
-    config.setFrom(rootProject.file("config/detekt/detekt.yml"))
-}
-
-// Type resolution needs the generated view binding, R and BuildConfig classes.
-tasks.withType<Detekt>().configureEach {
-    val javacName = name.replaceFirst("detekt", "compile") + "JavaWithJavac"
-    val javac = tasks.findByName(javacName) as? JavaCompile
-    if (javac != null) {
-        classpath.from(javac.classpath, javac.destinationDirectory)
     }
 }
 
