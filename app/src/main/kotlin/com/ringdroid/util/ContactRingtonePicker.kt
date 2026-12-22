@@ -22,7 +22,9 @@ class ContactRingtonePicker(
     private val onDone: Runnable,
 ) {
     private val pickLauncher =
-        activity.registerForActivityResult(ActivityResultContracts.PickContact(), ::onContactPicked)
+        activity.registerForActivityResult(ActivityResultContracts.PickContact()) {
+            onContactPicked(it)
+        }
     private val permissionLauncher =
         activity.registerForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
             if (granted) {

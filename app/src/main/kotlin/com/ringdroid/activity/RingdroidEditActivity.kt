@@ -121,16 +121,16 @@ class RingdroidEditActivity : ComponentActivity() {
                 resetPositions()
                 selection.scroll.scrollToStart()
                 updateDisplay()
-            }, onSave = ::onSave)
+            }, onSave = { onSave() })
 
         waveformView = binding.waveform
-        val markerInput = MarkerInput(selection, binding.startmarker, handler, ::updateDisplay)
+        val markerInput = MarkerInput(selection, binding.startmarker, handler) { updateDisplay() }
         playback =
-            EditorPlayback(binding, viewModel, markerInput, ::updateDisplay) {
+            EditorPlayback(binding, viewModel, markerInput, { updateDisplay() }) {
                 closeWithError(it, getText(R.string.play_error))
             }
-        labels = PositionLabels(binding, selection, handler, ::updateDisplay)
-        val waveformInput = WaveformInput(selection, waveformView, playback, ::updateDisplay)
+        labels = PositionLabels(binding, selection, handler) { updateDisplay() }
+        val waveformInput = WaveformInput(selection, waveformView, playback) { updateDisplay() }
         waveformView.listener = waveformInput
         binding.zoomIn.setOnClickListener {
             waveformInput.waveformZoomIn()
@@ -155,7 +155,7 @@ class RingdroidEditActivity : ComponentActivity() {
                 resources.displayMetrics.density,
             )
         // The markers are placed relative to the waveform's size, which is only known after layout.
-        waveformView.doOnLayout { it.post(::updateDisplay) }
+        waveformView.doOnLayout { it.post { updateDisplay() } }
     }
 
     /** Shows [sound] at [zoomLevel], or at the zoom level that fits its length. */

@@ -28,7 +28,7 @@ class RingdroidSelectActivity :
         registerForActivityResult(ActivityResultContracts.RequestMultiplePermissions()) {
             onPermissionChanged()
         }
-    private val rowActions = RowActions(this, editorLauncher, ::rowAt) { refreshListView() }
+    private val rowActions = RowActions(this, editorLauncher, { rowAt(it) }) { refreshListView() }
 
     private var binding: MediaSelectBinding? = null
     private var adapter: SimpleCursorAdapter? = null
@@ -147,7 +147,8 @@ class RingdroidSelectActivity :
                 ),
                 0,
             )
-        cursorAdapter.viewBinder = AudioRowBinder(rowActions::show)
+        cursorAdapter.viewBinder =
+            AudioRowBinder { anchor, position -> rowActions.show(anchor, position) }
         adapter = cursorAdapter
         b.list.adapter = cursorAdapter
         b.list.itemsCanFocus = true
