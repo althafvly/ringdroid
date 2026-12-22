@@ -84,7 +84,6 @@
     <string name="record_error">Erro ao gravar áudio</string>
     <string name="too_small_error">Não é possível salvar um arquivo tão pequeno, tente torná-lo mais longo.</string>
     <string name="no_space_error">Não há espaço suficiente para salvar este arquivo.</string>
-    <string name="no_unique_filename">Não foi possível encontrar um nome de arquivo exclusivo</string>
     <string name="bad_extension_error">Desculpe, o Ringdroid ainda não é capaz de editar arquivos do tipo</string>
     <string name="no_extension_error">Desculpe, o Ringdroid não pode editar um arquivo se ele não tiver uma extensão como .mp3 ou .wav</string>
 

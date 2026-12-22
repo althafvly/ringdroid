@@ -125,7 +125,7 @@ internal class RingtoneSaver(
     ): Uri {
         val path =
             makeRingtoneFilename(title, if (wav) ".wav" else ".m4a")
-                ?: throw SaveException(R.string.no_unique_filename, null)
+                ?: throw SaveException(R.string.write_error, null)
         val file = File(path)
         var saved = false
         try {

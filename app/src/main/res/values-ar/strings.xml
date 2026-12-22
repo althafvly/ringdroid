@@ -84,7 +84,6 @@
     <string name="record_error">خطأ في تسجيل الصوت</string>
     <string name="too_small_error">لا يمكن حفظ ملف بهذا الحجم، حاول جعله أطول.</string>
     <string name="no_space_error">لا توجد مساحة كافية لحفظ هذا الملف.</string>
-    <string name="no_unique_filename">تعذر العثور على اسم ملف فريد</string>
     <string name="bad_extension_error">عذراً، Ringdroid غير قادر بعد على تعديل ملفات من نوع</string>
     <string name="no_extension_error">عذراً، لا يمكن لـ Ringdroid تعديل ملف إذا لم يكن له امتداد مثل .mp3 أو .wav</string>
 

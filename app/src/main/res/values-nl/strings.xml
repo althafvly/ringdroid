@@ -84,7 +84,6 @@
     <string name="record_error">Fout bij het opnemen van audio</string>
     <string name="too_small_error">Kan zo\'n klein bestand niet opslaan, probeer het langer te maken.</string>
     <string name="no_space_error">Er is niet genoeg ruimte om dit bestand op te slaan.</string>
-    <string name="no_unique_filename">Kan geen unieke bestandsnaam vinden</string>
     <string name="bad_extension_error">Sorry, Ringdroid is nog niet in staat om bestanden van het type</string>
     <string name="no_extension_error">Sorry, Ringdroid kan een bestand niet bewerken als het geen extensie heeft zoals .mp3 of .wav</string>
 

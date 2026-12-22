@@ -84,7 +84,6 @@
     <string name="record_error">ഓഡിയോ റെക്കോർഡിംഗിൽ പിശക്</string>
     <string name="too_small_error">ഇത്രയും ചെറിയ ഫയൽ സേവ് ചെയ്യാൻ കഴിയില്ല, വലുതാക്കി നോക്കുക.</string>
     <string name="no_space_error">ഈ ഫയൽ സേവ് ചെയ്യാൻ ആവശ്യത്തിന് സ്ഥലമില്ല.</string>
-    <string name="no_unique_filename">തനതായ ഫയൽ നാമം കണ്ടെത്താൻ കഴിഞ്ഞില്ല</string>
     <string name="bad_extension_error">ക്ഷമിക്കണം, Ringdroid-ന് ഈ തരം ഫയലുകൾ എഡിറ്റ് ചെയ്യാൻ ഇതുവരെ കഴിഞ്ഞിട്ടില്ല</string>
     <string name="no_extension_error">ക്ഷമിക്കണം, .mp3 അല്ലെങ്കിൽ .wav പോലുള്ള എക്സ്റ്റൻഷൻ ഇല്ലെങ്കിൽ Ringdroid-ന് ഒരു ഫയൽ എഡിറ്റ് ചെയ്യാൻ കഴിയില്ല</string>
 

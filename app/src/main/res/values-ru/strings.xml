@@ -84,7 +84,6 @@
     <string name="record_error">Ошибка записи аудио</string>
     <string name="too_small_error">Невозможно сохранить такой маленький файл, попробуйте сделать его длиннее.</string>
     <string name="no_space_error">Недостаточно места для сохранения этого файла.</string>
-    <string name="no_unique_filename">Не удалось найти уникальное имя файла</string>
     <string name="bad_extension_error">К сожалению, Ringdroid еще не может редактировать файлы типа</string>
     <string name="no_extension_error">К сожалению, Ringdroid не может редактировать файл, если у него нет расширения, например .mp3 или .wav</string>
 

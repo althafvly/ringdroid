@@ -84,7 +84,6 @@
     <string name="record_error">Ses kaydı hatası</string>
     <string name="too_small_error">Bu kadar küçük bir dosya kaydedilemez, daha uzun yapmayı deneyin.</string>
     <string name="no_space_error">Bu dosyayı kaydetmek için yeterli alan yok.</string>
-    <string name="no_unique_filename">Benzersiz dosya adı bulunamadı</string>
     <string name="bad_extension_error">Üzgünüz, Ringdroid henüz bu türdeki dosyaları düzenleyemiyor</string>
     <string name="no_extension_error">Üzgünüz, Ringdroid, .mp3 veya .wav gibi bir uzantısı olmayan bir dosyayı düzenleyemez</string>
 

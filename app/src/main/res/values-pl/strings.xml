@@ -84,7 +84,6 @@
     <string name="record_error">Błąd nagrywania audio</string>
     <string name="too_small_error">Nie można zapisać tak małego pliku, spróbuj go wydłużyć.</string>
     <string name="no_space_error">Nie ma wystarczająco dużo miejsca, aby zapisać ten plik.</string>
-    <string name="no_unique_filename">Nie można znaleźć unikalnej nazwy pliku</string>
     <string name="bad_extension_error">Przepraszamy, Ringdroid nie jest jeszcze w stanie edytować plików typu</string>
     <string name="no_extension_error">Przepraszamy, Ringdroid nie może edytować pliku, jeśli nie ma rozszerzenia, takiego jak .mp3 lub .wav</string>
 

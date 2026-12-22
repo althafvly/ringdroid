@@ -84,7 +84,6 @@
     <string name="record_error">オーディオ録音エラー</string>
     <string name="too_small_error">ファイルが小さすぎて保存できません。もっと長くしてみてください。</string>
     <string name="no_space_error">このファイルを保存するのに十分なスペースがありません。</string>
-    <string name="no_unique_filename">一意のファイル名を見つけることができません</string>
     <string name="bad_extension_error">申し訳ありませんが、Ringdroidはまだこの種類のファイルを編集できません</string>
     <string name="no_extension_error">申し訳ありませんが、ファイルに.mp3や.wavなどの拡張子がない場合、Ringdroidは編集できません</string>
 

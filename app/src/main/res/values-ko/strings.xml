@@ -84,7 +84,6 @@
     <string name="record_error">오디오 녹음 오류</string>
     <string name="too_small_error">파일이 너무 작아 저장할 수 없습니다. 더 길게 만들어보세요.</string>
     <string name="no_space_error">이 파일을 저장할 공간이 충분하지 않습니다.</string>
-    <string name="no_unique_filename">고유한 파일 이름을 찾을 수 없습니다</string>
     <string name="bad_extension_error">죄송합니다. Ringdroid는 아직 이 유형의 파일을 편집할 수 없습니다</string>
     <string name="no_extension_error">죄송합니다. 파일에 .mp3 또는 .wav와 같은 확장자가 없으면 Ringdroid는 편집할 수 없습니다</string>
 
