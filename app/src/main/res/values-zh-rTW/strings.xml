@@ -83,7 +83,7 @@
     <string name="play_error">無法播放此媒體檔案</string>
     <string name="record_error">錄製音訊時出錯</string>
     <string name="too_small_error">無法儲存這麼小的檔案，請嘗試將其加長。</string>
-    <string name="no_space_error">您的 SD 卡已滿，沒有足夠的空間儲存此檔案。</string>
+    <string name="no_space_error">沒有足夠的空間儲存此檔案。</string>
     <string name="no_unique_filename">無法找到唯一的檔案名稱</string>
     <string name="bad_extension_error">抱歉，Ringdroid 尚不能編輯此類型的檔案</string>
     <string name="no_extension_error">抱歉，如果檔案沒有 .mp3 或 .wav 等副檔名，Ringdroid 無法編輯它</string>
@@ -94,9 +94,8 @@
     <string name="require_contacts_permission">請啟用聯絡人權限以分配鈴聲。</string>
 
     <string name="about_title">關於 Ringdroid</string>
-    <string name="about_description">使用 Ringdroid 編輯 MP3、OGG、WAV、AAC 和 AMR 音訊檔案，並建立鈴聲、鬧鐘和通知。</string>
+    <string name="about_description">使用 Ringdroid 編輯 MP3、OGG、WAV、M4A、FLAC、Opus、AAC 和 AMR 音訊檔案，並建立鈴聲、鬧鐘和通知。</string>
     <string name="about_tips_title">提示:</string>
-    <string name="about_tip_usb">使用 USB 複製音訊檔案</string>
     <string name="about_tip_play">輕觸波形圖上的任意位置即可播放</string>
     <string name="about_tip_markers">播放時輕觸「開始/結束」設定標記</string>
     <string name="about_developers_title">開發者:</string>

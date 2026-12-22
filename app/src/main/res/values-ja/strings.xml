@@ -83,7 +83,7 @@
     <string name="play_error">このメディアファイルを再生できません</string>
     <string name="record_error">オーディオ録音エラー</string>
     <string name="too_small_error">ファイルが小さすぎて保存できません。もっと長くしてみてください。</string>
-    <string name="no_space_error">SDカードが満杯です。このファイルを保存するのに十分なスペースがありません。</string>
+    <string name="no_space_error">このファイルを保存するのに十分なスペースがありません。</string>
     <string name="no_unique_filename">一意のファイル名を見つけることができません</string>
     <string name="bad_extension_error">申し訳ありませんが、Ringdroidはまだこの種類のファイルを編集できません</string>
     <string name="no_extension_error">申し訳ありませんが、ファイルに.mp3や.wavなどの拡張子がない場合、Ringdroidは編集できません</string>
@@ -94,9 +94,8 @@
     <string name="require_contacts_permission">着信音を割り当てるには、連絡先権限を有効にしてください。</string>
 
     <string name="about_title">Ringdroidについて</string>
-    <string name="about_description">Ringdroidを使用して、MP3、OGG、WAV、AAC、AMRオーディオファイルを編集し、着信音、アラーム、通知を作成します。</string>
+    <string name="about_description">Ringdroidを使用して、MP3、OGG、WAV、M4A、FLAC、Opus、AAC、AMRオーディオファイルを編集し、着信音、アラーム、通知を作成します。</string>
     <string name="about_tips_title">ヒント:</string>
-    <string name="about_tip_usb">USBを使用してオーディオファイルをコピーします</string>
     <string name="about_tip_play">波形の任意の場所をタップして再生します</string>
     <string name="about_tip_markers">再生中に開始/終了をタップしてマーカーを設定します</string>
     <string name="about_developers_title">開発者:</string>

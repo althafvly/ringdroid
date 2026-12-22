@@ -83,7 +83,7 @@
     <string name="play_error">تعذر تشغيل ملف الوسائط هذا</string>
     <string name="record_error">خطأ في تسجيل الصوت</string>
     <string name="too_small_error">لا يمكن حفظ ملف بهذا الحجم، حاول جعله أطول.</string>
-    <string name="no_space_error">بطاقة SD الخاصة بك ممتلئة، لا توجد مساحة كافية لحفظ هذا الملف.</string>
+    <string name="no_space_error">لا توجد مساحة كافية لحفظ هذا الملف.</string>
     <string name="no_unique_filename">تعذر العثور على اسم ملف فريد</string>
     <string name="bad_extension_error">عذراً، Ringdroid غير قادر بعد على تعديل ملفات من نوع</string>
     <string name="no_extension_error">عذراً، لا يمكن لـ Ringdroid تعديل ملف إذا لم يكن له امتداد مثل .mp3 أو .wav</string>
@@ -94,9 +94,8 @@
     <string name="require_contacts_permission">الرجاء تمكين إذن جهات الاتصال لتعيين نغمة رنين.</string>
 
     <string name="about_title">حول Ringdroid</string>
-    <string name="about_description">استخدم Ringdroid لتعديل ملفات الصوت MP3 و OGG و WAV و AAC و AMR وإنشاء نغمات رنين ومنبهات وإشعارات.</string>
+    <string name="about_description">استخدم Ringdroid لتعديل ملفات الصوت MP3 و OGG و WAV و M4A و FLAC و Opus و AAC و AMR وإنشاء نغمات رنين ومنبهات وإشعارات.</string>
     <string name="about_tips_title">نصائح:</string>
-    <string name="about_tip_usb">انسخ الملفات الصوتية باستخدام USB</string>
     <string name="about_tip_play">انقر في أي مكان على شكل الموجة للتشغيل</string>
     <string name="about_tip_markers">انقر على البداية/النهاية أثناء التشغيل لتعيين العلامات</string>
     <string name="about_developers_title">المطورون:</string>

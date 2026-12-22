@@ -14,7 +14,7 @@ import com.ringdroid.util.createDialog
 
 object AboutDialog {
     private val TIPS =
-        intArrayOf(R.string.about_tip_usb, R.string.about_tip_play, R.string.about_tip_markers)
+        intArrayOf(R.string.about_tip_play, R.string.about_tip_markers)
     private val CREDITS =
         listOf(
             R.string.about_graphics_title to R.string.about_graphics_name,

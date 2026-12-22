@@ -83,7 +83,7 @@
     <string name="play_error">इस मीडिया फ़ाइल को चलाने में असमर्थ</string>
     <string name="record_error">ऑडियो रिकॉर्ड करने में त्रुटि</string>
     <string name="too_small_error">इतनी छोटी फ़ाइल को सहेजा नहीं जा सकता, इसे लंबा करने का प्रयास करें।</string>
-    <string name="no_space_error">आपका SD कार्ड भरा हुआ है, इस फ़ाइल को सहेजने के लिए पर्याप्त जगह नहीं है।</string>
+    <string name="no_space_error">इस फ़ाइल को सहेजने के लिए पर्याप्त जगह नहीं है।</string>
     <string name="no_unique_filename">अद्वितीय फ़ाइल नाम खोजने में असमर्थ</string>
     <string name="bad_extension_error">क्षमा करें, Ringdroid अभी इस प्रकार की फ़ाइलों को संपादित करने में सक्षम नहीं है</string>
     <string name="no_extension_error">क्षमा करें, यदि किसी फ़ाइल में .mp3 या .wav जैसा कोई एक्सटेंशन नहीं है तो Ringdroid उसे संपादित नहीं कर सकता</string>
@@ -94,9 +94,8 @@
     <string name="require_contacts_permission">रिंगटोन असाइन करने के लिए कृपया संपर्क अनुमति सक्षम करें।</string>
 
     <string name="about_title">Ringdroid के बारे में</string>
-    <string name="about_description">MP3, OGG, WAV, AAC, और AMR ऑडियो फ़ाइलों को संपादित करने और रिंगटोन, अलार्म और सूचनाएं बनाने के लिए Ringdroid का उपयोग करें।</string>
+    <string name="about_description">MP3, OGG, WAV, M4A, FLAC, Opus, AAC, और AMR ऑडियो फ़ाइलों को संपादित करने और रिंगटोन, अलार्म और सूचनाएं बनाने के लिए Ringdroid का उपयोग करें।</string>
     <string name="about_tips_title">टिप्स:</string>
-    <string name="about_tip_usb">USB का उपयोग करके ऑडियो फ़ाइलें कॉपी करें</string>
     <string name="about_tip_play">चलाने के लिए वेवफॉर्म पर कहीं भी टैप करें</string>
     <string name="about_tip_markers">मार्कर सेट करने के लिए चलाने के दौरान शुरुआत/समाप्ति पर टैप करें</string>
     <string name="about_developers_title">डेवलपर्स:</string>

@@ -83,7 +83,7 @@
     <string name="play_error">Kan dit mediabestand niet afspelen</string>
     <string name="record_error">Fout bij het opnemen van audio</string>
     <string name="too_small_error">Kan zo\'n klein bestand niet opslaan, probeer het langer te maken.</string>
-    <string name="no_space_error">Uw SD-kaart is vol, er is niet genoeg ruimte om dit bestand op te slaan.</string>
+    <string name="no_space_error">Er is niet genoeg ruimte om dit bestand op te slaan.</string>
     <string name="no_unique_filename">Kan geen unieke bestandsnaam vinden</string>
     <string name="bad_extension_error">Sorry, Ringdroid is nog niet in staat om bestanden van het type</string>
     <string name="no_extension_error">Sorry, Ringdroid kan een bestand niet bewerken als het geen extensie heeft zoals .mp3 of .wav</string>
@@ -94,9 +94,8 @@
     <string name="require_contacts_permission">Schakel de contacten toestemming in om een beltoon toe te wijzen.</string>
 
     <string name="about_title">Over Ringdroid</string>
-    <string name="about_description">Gebruik Ringdroid om MP3-, OGG-, WAV-, AAC- en AMR-audiobestanden te bewerken en beltonen, alarmen en meldingen te maken.</string>
+    <string name="about_description">Gebruik Ringdroid om MP3-, OGG-, WAV-, M4A-, FLAC-, Opus-, AAC- en AMR-audiobestanden te bewerken en beltonen, alarmen en meldingen te maken.</string>
     <string name="about_tips_title">Tips:</string>
-    <string name="about_tip_usb">Kopieer audiobestanden via USB</string>
     <string name="about_tip_play">Tik ergens op de golfvorm om af te spelen</string>
     <string name="about_tip_markers">Tik op Start/Einde tijdens het afspelen om markeringen in te stellen</string>
     <string name="about_developers_title">Ontwikkelaars:</string>

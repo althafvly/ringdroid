@@ -83,7 +83,7 @@
     <string name="play_error">Impossibile riprodurre questo file multimediale</string>
     <string name="record_error">Errore durante la registrazione audio</string>
     <string name="too_small_error">Impossibile salvare un file così piccolo, prova ad allungarlo.</string>
-    <string name="no_space_error">La tua scheda SD è piena, non c\'è spazio sufficiente per salvare questo file.</string>
+    <string name="no_space_error">Non c\'è spazio sufficiente per salvare questo file.</string>
     <string name="no_unique_filename">Impossibile trovare un nome file univoco</string>
     <string name="bad_extension_error">Spiacenti, Ringdroid non è ancora in grado di modificare file di tipo</string>
     <string name="no_extension_error">Spiacenti, Ringdroid non può modificare un file se non ha un\'estensione come .mp3 o .wav</string>
@@ -94,9 +94,8 @@
     <string name="require_contacts_permission">Si prega di abilitare il permesso dei contatti per assegnare una suoneria.</string>
 
     <string name="about_title">Informazioni su Ringdroid</string>
-    <string name="about_description">Usa Ringdroid per modificare file audio MP3, OGG, WAV, AAC e AMR e creare suonerie, sveglie e notifiche.</string>
+    <string name="about_description">Usa Ringdroid per modificare file audio MP3, OGG, WAV, M4A, FLAC, Opus, AAC e AMR e creare suonerie, sveglie e notifiche.</string>
     <string name="about_tips_title">Suggerimenti:</string>
-    <string name="about_tip_usb">Copia i file audio tramite USB</string>
     <string name="about_tip_play">Tocca un punto qualsiasi della forma d\'onda per riprodurre</string>
     <string name="about_tip_markers">Tocca Inizio/Fine durante la riproduzione per impostare i marcatori</string>
     <string name="about_developers_title">Sviluppatori:</string>

@@ -83,7 +83,7 @@
     <string name="play_error">Diese Mediendatei kann nicht abgespielt werden</string>
     <string name="record_error">Fehler bei der Audioaufnahme</string>
     <string name="too_small_error">Datei ist zu klein zum Speichern, versuchen Sie, sie zu verlängern.</string>
-    <string name="no_space_error">Ihre SD-Karte ist voll, es ist nicht genug Speicherplatz zum Speichern dieser Datei vorhanden.</string>
+    <string name="no_space_error">Es ist nicht genug Speicherplatz zum Speichern dieser Datei vorhanden.</string>
     <string name="no_unique_filename">Eindeutiger Dateiname konnte nicht gefunden werden</string>
     <string name="bad_extension_error">Entschuldigung, Ringdroid kann Dateien dieses Typs noch nicht bearbeiten</string>
     <string name="no_extension_error">Entschuldigung, Ringdroid kann eine Datei nicht bearbeiten, wenn sie keine Erweiterung wie .mp3 oder .wav hat</string>
@@ -94,9 +94,8 @@
     <string name="require_contacts_permission">Bitte aktivieren Sie die Kontaktberechtigung, um einen Klingelton zuzuweisen.</string>
 
     <string name="about_title">Über Ringdroid</string>
-    <string name="about_description">Verwenden Sie Ringdroid, um MP3-, OGG-, WAV-, AAC- und AMR-Audiodateien zu bearbeiten und Klingeltöne, Alarme und Benachrichtigungen zu erstellen.</string>
+    <string name="about_description">Verwenden Sie Ringdroid, um MP3-, OGG-, WAV-, M4A-, FLAC-, Opus-, AAC- und AMR-Audiodateien zu bearbeiten und Klingeltöne, Alarme und Benachrichtigungen zu erstellen.</string>
     <string name="about_tips_title">Tipps:</string>
-    <string name="about_tip_usb">Kopieren Sie Audiodateien über USB</string>
     <string name="about_tip_play">Tippen Sie zum Abspielen auf eine beliebige Stelle in der Wellenform</string>
     <string name="about_tip_markers">Tippen Sie während der Wiedergabe auf Start/Ende, um Markierungen zu setzen</string>
     <string name="about_developers_title">Entwickler:</string>

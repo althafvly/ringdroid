@@ -83,7 +83,7 @@
     <string name="play_error">ഈ മീഡിയ ഫയൽ പ്ലേ ചെയ്യാൻ കഴിയുന്നില്ല</string>
     <string name="record_error">ഓഡിയോ റെക്കോർഡിംഗിൽ പിശക്</string>
     <string name="too_small_error">ഇത്രയും ചെറിയ ഫയൽ സേവ് ചെയ്യാൻ കഴിയില്ല, വലുതാക്കി നോക്കുക.</string>
-    <string name="no_space_error">നിങ്ങളുടെ SD കാർഡ് നിറഞ്ഞിരിക്കുന്നു, ഈ ഫയൽ സേവ് ചെയ്യാൻ ആവശ്യത്തിന് സ്ഥലമില്ല.</string>
+    <string name="no_space_error">ഈ ഫയൽ സേവ് ചെയ്യാൻ ആവശ്യത്തിന് സ്ഥലമില്ല.</string>
     <string name="no_unique_filename">തനതായ ഫയൽ നാമം കണ്ടെത്താൻ കഴിഞ്ഞില്ല</string>
     <string name="bad_extension_error">ക്ഷമിക്കണം, Ringdroid-ന് ഈ തരം ഫയലുകൾ എഡിറ്റ് ചെയ്യാൻ ഇതുവരെ കഴിഞ്ഞിട്ടില്ല</string>
     <string name="no_extension_error">ക്ഷമിക്കണം, .mp3 അല്ലെങ്കിൽ .wav പോലുള്ള എക്സ്റ്റൻഷൻ ഇല്ലെങ്കിൽ Ringdroid-ന് ഒരു ഫയൽ എഡിറ്റ് ചെയ്യാൻ കഴിയില്ല</string>
@@ -94,9 +94,8 @@
     <string name="require_contacts_permission">ഒരു റിംഗ്‌ടോൺ നൽകുന്നതിന് കോൺടാക്റ്റ് പെർമിഷൻ (അനുമതി) പ്രവർത്തനക്ഷമമാക്കുക.</string>
 
     <string name="about_title">Ringdroid നെക്കുറിച്ച്</string>
-    <string name="about_description">MP3, OGG, WAV, AAC, AMR ഓഡിയോ ഫയലുകൾ എഡിറ്റ് ചെയ്യാനും റിംഗ്‌ടോണുകൾ, അലാറങ്ങൾ, നോട്ടിഫിക്കേഷനുകൾ എന്നിവ ഉണ്ടാക്കാനും Ringdroid ഉപയോഗിക്കുക.</string>
+    <string name="about_description">MP3, OGG, WAV, M4A, FLAC, Opus, AAC, AMR ഓഡിയോ ഫയലുകൾ എഡിറ്റ് ചെയ്യാനും റിംഗ്‌ടോണുകൾ, അലാറങ്ങൾ, നോട്ടിഫിക്കേഷനുകൾ എന്നിവ ഉണ്ടാക്കാനും Ringdroid ഉപയോഗിക്കുക.</string>
     <string name="about_tips_title">നുറുങ്ങുകൾ:</string>
-    <string name="about_tip_usb">USB ഉപയോഗിച്ച് ഓഡിയോ ഫയലുകൾ കോപ്പി ചെയ്യുക</string>
     <string name="about_tip_play">പ്ലേ ചെയ്യാൻ വേവ്‌ഫോമിൽ എവിടെയെങ്കിലും ടാപ്പുചെയ്യുക</string>
     <string name="about_tip_markers">മാർക്കറുകൾ സജ്ജമാക്കാൻ പ്ലേ ചെയ്യുമ്പോൾ Start/End ടാപ്പുചെയ്യുക</string>
     <string name="about_developers_title">ഡെവലപ്പർമാർ:</string>

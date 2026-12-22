@@ -83,7 +83,7 @@
     <string name="play_error">Bu medya dosyası oynatılamıyor</string>
     <string name="record_error">Ses kaydı hatası</string>
     <string name="too_small_error">Bu kadar küçük bir dosya kaydedilemez, daha uzun yapmayı deneyin.</string>
-    <string name="no_space_error">SD kartınız dolu, bu dosyayı kaydetmek için yeterli alan yok.</string>
+    <string name="no_space_error">Bu dosyayı kaydetmek için yeterli alan yok.</string>
     <string name="no_unique_filename">Benzersiz dosya adı bulunamadı</string>
     <string name="bad_extension_error">Üzgünüz, Ringdroid henüz bu türdeki dosyaları düzenleyemiyor</string>
     <string name="no_extension_error">Üzgünüz, Ringdroid, .mp3 veya .wav gibi bir uzantısı olmayan bir dosyayı düzenleyemez</string>
@@ -94,9 +94,8 @@
     <string name="require_contacts_permission">Bir zil sesi atamak için lütfen kişiler iznini etkinleştirin.</string>
 
     <string name="about_title">Ringdroid Hakkında</string>
-    <string name="about_description">MP3, OGG, WAV, AAC ve AMR ses dosyalarını düzenlemek ve zil sesleri, alarmlar ve bildirimler oluşturmak için Ringdroid\'i kullanın.</string>
+    <string name="about_description">MP3, OGG, WAV, M4A, FLAC, Opus, AAC ve AMR ses dosyalarını düzenlemek ve zil sesleri, alarmlar ve bildirimler oluşturmak için Ringdroid\'i kullanın.</string>
     <string name="about_tips_title">İpuçları:</string>
-    <string name="about_tip_usb">USB kullanarak ses dosyalarını kopyalayın</string>
     <string name="about_tip_play">Oynatmak için dalga formunun herhangi bir yerine dokunun</string>
     <string name="about_tip_markers">İşaretçileri ayarlamak için oynatılırken Başlangıç/Bitiş\'e dokunun</string>
     <string name="about_developers_title">Geliştiriciler:</string>

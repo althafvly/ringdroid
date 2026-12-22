@@ -83,7 +83,7 @@
     <string name="play_error">No se puede reproducir este archivo multimedia</string>
     <string name="record_error">Error al grabar audio</string>
     <string name="too_small_error">No se puede guardar un archivo tan pequeño, intente hacerlo más largo.</string>
-    <string name="no_space_error">Su tarjeta SD está llena, no hay suficiente espacio para guardar este archivo.</string>
+    <string name="no_space_error">No hay suficiente espacio para guardar este archivo.</string>
     <string name="no_unique_filename">No se puede encontrar un nombre de archivo único</string>
     <string name="bad_extension_error">Lo sentimos, Ringdroid aún no puede editar archivos del tipo</string>
     <string name="no_extension_error">Lo sentimos, Ringdroid no puede editar un archivo si no tiene una extensión como .mp3 o .wav</string>
@@ -94,9 +94,8 @@
     <string name="require_contacts_permission">Por favor, habilite el permiso de contactos para asignar un tono de llamada.</string>
 
     <string name="about_title">Acerca de Ringdroid</string>
-    <string name="about_description">Use Ringdroid para editar archivos de audio MP3, OGG, WAV, AAC y AMR y crear tonos de llamada, alarmas y notificaciones.</string>
+    <string name="about_description">Use Ringdroid para editar archivos de audio MP3, OGG, WAV, M4A, FLAC, Opus, AAC y AMR y crear tonos de llamada, alarmas y notificaciones.</string>
     <string name="about_tips_title">Consejos:</string>
-    <string name="about_tip_usb">Copie archivos de audio usando USB</string>
     <string name="about_tip_play">Toque en cualquier lugar de la forma de onda para reproducir</string>
     <string name="about_tip_markers">Toque Inicio/Fin mientras se reproduce para establecer marcadores</string>
     <string name="about_developers_title">Desarrolladores:</string>
