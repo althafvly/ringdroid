@@ -98,26 +98,15 @@
     <string name="require_contacts_permission">Por favor, habilite el permiso de contactos para asignar un tono de llamada.</string>
 
     <string name="about_title">Acerca de Ringdroid</string>
-    <string name="about_text_html">
-        <![CDATA[
-            Use Ringdroid para editar archivos de audio MP3, OGG, WAV, AAC y AMR y crear tonos de llamada, alarmas y notificaciones.<br><br>
-
-            <b>Consejos:</b><br>
-            • Copie archivos de audio usando USB<br>
-            • Toque en cualquier lugar de la forma de onda para reproducir<br>
-            • Toque Inicio/Fin mientras se reproduce para establecer marcadores<br><br>
-
-            <b>Desarrolladores:</b><br>
-            Dominic Mazzoni<br>
-            Nicolas Faralli<br>
-            althafvly<br><br>
-
-            <b>Gráficos:</b> Joseph Wain<br>
-            <b>Soporte:</b> Eugene Koh<br>
-            <b>Mejoras:</b> Dan Klufas<br><br>
-
-            Ringdroid es software libre bajo Apache 2.0.<br>
-            Código fuente: <a href="https://github.com/althafvly/ringdroid">github.com/althafvly/ringdroid</a>
-        ]]>
-    </string>
+    <string name="about_description">Use Ringdroid para editar archivos de audio MP3, OGG, WAV, AAC y AMR y crear tonos de llamada, alarmas y notificaciones.</string>
+    <string name="about_tips_title">Consejos:</string>
+    <string name="about_tip_usb">Copie archivos de audio usando USB</string>
+    <string name="about_tip_play">Toque en cualquier lugar de la forma de onda para reproducir</string>
+    <string name="about_tip_markers">Toque Inicio/Fin mientras se reproduce para establecer marcadores</string>
+    <string name="about_developers_title">Desarrolladores:</string>
+    <string name="about_graphics_title">Gráficos:</string>
+    <string name="about_support_title">Soporte:</string>
+    <string name="about_enhancements_title">Mejoras:</string>
+    <string name="about_license">Ringdroid es software libre bajo Apache 2.0.</string>
+    <string name="about_source_title">Código fuente:</string>
 </resources>

@@ -98,26 +98,15 @@
     <string name="require_contacts_permission">着信音を割り当てるには、連絡先権限を有効にしてください。</string>
 
     <string name="about_title">Ringdroidについて</string>
-    <string name="about_text_html">
-        <![CDATA[
-            Ringdroidを使用して、MP3、OGG、WAV、AAC、AMRオーディオファイルを編集し、着信音、アラーム、通知を作成します。<br><br>
-
-            <b>ヒント:</b><br>
-            • USBを使用してオーディオファイルをコピーします<br>
-            • 波形の任意の場所をタップして再生します<br>
-            • 再生中に開始/終了をタップしてマーカーを設定します<br><br>
-
-            <b>開発者:</b><br>
-            Dominic Mazzoni<br>
-            Nicolas Faralli<br>
-            althafvly<br><br>
-
-            <b>グラフィック:</b> Joseph Wain<br>
-            <b>サポート:</b> Eugene Koh<br>
-            <b>機能強化:</b> Dan Klufas<br><br>
-
-            RingdroidはApache 2.0に基づくフリーソフトウェアです。<br>
-            ソースコード: <a href="https://github.com/althafvly/ringdroid">github.com/althafvly/ringdroid</a>
-        ]]>
-    </string>
+    <string name="about_description">Ringdroidを使用して、MP3、OGG、WAV、AAC、AMRオーディオファイルを編集し、着信音、アラーム、通知を作成します。</string>
+    <string name="about_tips_title">ヒント:</string>
+    <string name="about_tip_usb">USBを使用してオーディオファイルをコピーします</string>
+    <string name="about_tip_play">波形の任意の場所をタップして再生します</string>
+    <string name="about_tip_markers">再生中に開始/終了をタップしてマーカーを設定します</string>
+    <string name="about_developers_title">開発者:</string>
+    <string name="about_graphics_title">グラフィック:</string>
+    <string name="about_support_title">サポート:</string>
+    <string name="about_enhancements_title">機能強化:</string>
+    <string name="about_license">RingdroidはApache 2.0に基づくフリーソフトウェアです。</string>
+    <string name="about_source_title">ソースコード:</string>
 </resources>

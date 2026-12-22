@@ -98,26 +98,15 @@
     <string name="require_contacts_permission">Si prega di abilitare il permesso dei contatti per assegnare una suoneria.</string>
 
     <string name="about_title">Informazioni su Ringdroid</string>
-    <string name="about_text_html">
-        <![CDATA[
-            Usa Ringdroid per modificare file audio MP3, OGG, WAV, AAC e AMR e creare suonerie, sveglie e notifiche.<br><br>
-
-            <b>Suggerimenti:</b><br>
-            • Copia i file audio tramite USB<br>
-            • Tocca un punto qualsiasi della forma d\'onda per riprodurre<br>
-            • Tocca Inizio/Fine durante la riproduzione per impostare i marcatori<br><br>
-
-            <b>Sviluppatori:</b><br>
-            Dominic Mazzoni<br>
-            Nicolas Faralli<br>
-            althafvly<br><br>
-
-            <b>Grafica:</b> Joseph Wain<br>
-            <b>Supporto:</b> Eugene Koh<br>
-            <b>Miglioramenti:</b> Dan Klufas<br><br>
-
-            Ringdroid è un software libero sotto Apache 2.0.<br>
-            Codice sorgente: <a href="https://github.com/althafvly/ringdroid">github.com/althafvly/ringdroid</a>
-        ]]>
-    </string>
+    <string name="about_description">Usa Ringdroid per modificare file audio MP3, OGG, WAV, AAC e AMR e creare suonerie, sveglie e notifiche.</string>
+    <string name="about_tips_title">Suggerimenti:</string>
+    <string name="about_tip_usb">Copia i file audio tramite USB</string>
+    <string name="about_tip_play">Tocca un punto qualsiasi della forma d\'onda per riprodurre</string>
+    <string name="about_tip_markers">Tocca Inizio/Fine durante la riproduzione per impostare i marcatori</string>
+    <string name="about_developers_title">Sviluppatori:</string>
+    <string name="about_graphics_title">Grafica:</string>
+    <string name="about_support_title">Supporto:</string>
+    <string name="about_enhancements_title">Miglioramenti:</string>
+    <string name="about_license">Ringdroid è un software libero sotto Apache 2.0.</string>
+    <string name="about_source_title">Codice sorgente:</string>
 </resources>

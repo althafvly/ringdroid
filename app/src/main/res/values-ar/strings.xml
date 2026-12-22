@@ -98,26 +98,15 @@
     <string name="require_contacts_permission">الرجاء تمكين إذن جهات الاتصال لتعيين نغمة رنين.</string>
 
     <string name="about_title">حول Ringdroid</string>
-    <string name="about_text_html">
-        <![CDATA[
-            استخدم Ringdroid لتعديل ملفات الصوت MP3 و OGG و WAV و AAC و AMR وإنشاء نغمات رنين ومنبهات وإشعارات.<br><br>
-
-            <b>نصائح:</b><br>
-            • انسخ الملفات الصوتية باستخدام USB<br>
-            • انقر في أي مكان على شكل الموجة للتشغيل<br>
-            • انقر على البداية/النهاية أثناء التشغيل لتعيين العلامات<br><br>
-
-            <b>المطورون:</b><br>
-            Dominic Mazzoni<br>
-            Nicolas Faralli<br>
-            althafvly<br><br>
-
-            <b>الرسومات:</b> Joseph Wain<br>
-            <b>الدعم:</b> Eugene Koh<br>
-            <b>التحسينات:</b> Dan Klufas<br><br>
-
-            Ringdroid هو برنامج مجاني تحت ترخيص Apache 2.0.<br>
-            كود المصدر: <a href="https://github.com/althafvly/ringdroid">github.com/althafvly/ringdroid</a>
-        ]]>
-    </string>
+    <string name="about_description">استخدم Ringdroid لتعديل ملفات الصوت MP3 و OGG و WAV و AAC و AMR وإنشاء نغمات رنين ومنبهات وإشعارات.</string>
+    <string name="about_tips_title">نصائح:</string>
+    <string name="about_tip_usb">انسخ الملفات الصوتية باستخدام USB</string>
+    <string name="about_tip_play">انقر في أي مكان على شكل الموجة للتشغيل</string>
+    <string name="about_tip_markers">انقر على البداية/النهاية أثناء التشغيل لتعيين العلامات</string>
+    <string name="about_developers_title">المطورون:</string>
+    <string name="about_graphics_title">الرسومات:</string>
+    <string name="about_support_title">الدعم:</string>
+    <string name="about_enhancements_title">التحسينات:</string>
+    <string name="about_license">Ringdroid هو برنامج مجاني تحت ترخيص Apache 2.0.</string>
+    <string name="about_source_title">كود المصدر:</string>
 </resources>

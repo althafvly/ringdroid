@@ -98,26 +98,15 @@
     <string name="require_contacts_permission">Bitte aktivieren Sie die Kontaktberechtigung, um einen Klingelton zuzuweisen.</string>
 
     <string name="about_title">Über Ringdroid</string>
-    <string name="about_text_html">
-        <![CDATA[
-            Verwenden Sie Ringdroid, um MP3-, OGG-, WAV-, AAC- und AMR-Audiodateien zu bearbeiten und Klingeltöne, Alarme und Benachrichtigungen zu erstellen.<br><br>
-
-            <b>Tipps:</b><br>
-            • Kopieren Sie Audiodateien über USB<br>
-            • Tippen Sie zum Abspielen auf eine beliebige Stelle in der Wellenform<br>
-            • Tippen Sie während der Wiedergabe auf Start/Ende, um Markierungen zu setzen<br><br>
-
-            <b>Entwickler:</b><br>
-            Dominic Mazzoni<br>
-            Nicolas Faralli<br>
-            althafvly<br><br>
-
-            <b>Grafik:</b> Joseph Wain<br>
-            <b>Support:</b> Eugene Koh<br>
-            <b>Verbesserungen:</b> Dan Klufas<br><br>
-
-            Ringdroid ist freie Software unter Apache 2.0.<br>
-            Quellcode: <a href="https://github.com/althafvly/ringdroid">github.com/althafvly/ringdroid</a>
-        ]]>
-    </string>
+    <string name="about_description">Verwenden Sie Ringdroid, um MP3-, OGG-, WAV-, AAC- und AMR-Audiodateien zu bearbeiten und Klingeltöne, Alarme und Benachrichtigungen zu erstellen.</string>
+    <string name="about_tips_title">Tipps:</string>
+    <string name="about_tip_usb">Kopieren Sie Audiodateien über USB</string>
+    <string name="about_tip_play">Tippen Sie zum Abspielen auf eine beliebige Stelle in der Wellenform</string>
+    <string name="about_tip_markers">Tippen Sie während der Wiedergabe auf Start/Ende, um Markierungen zu setzen</string>
+    <string name="about_developers_title">Entwickler:</string>
+    <string name="about_graphics_title">Grafik:</string>
+    <string name="about_support_title">Support:</string>
+    <string name="about_enhancements_title">Verbesserungen:</string>
+    <string name="about_license">Ringdroid ist freie Software unter Apache 2.0.</string>
+    <string name="about_source_title">Quellcode:</string>
 </resources>

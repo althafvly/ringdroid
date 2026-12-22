@@ -98,26 +98,15 @@
     <string name="require_contacts_permission">रिंगटोन असाइन करने के लिए कृपया संपर्क अनुमति सक्षम करें।</string>
 
     <string name="about_title">Ringdroid के बारे में</string>
-    <string name="about_text_html">
-        <![CDATA[
-            MP3, OGG, WAV, AAC, और AMR ऑडियो फ़ाइलों को संपादित करने और रिंगटोन, अलार्म और सूचनाएं बनाने के लिए Ringdroid का उपयोग करें।<br><br>
-
-            <b>टिप्स:</b><br>
-            • USB का उपयोग करके ऑडियो फ़ाइलें कॉपी करें<br>
-            • चलाने के लिए वेवफॉर्म पर कहीं भी टैप करें<br>
-            • मार्कर सेट करने के लिए चलाने के दौरान शुरुआत/समाप्ति पर टैप करें<br><br>
-
-            <b>डेवलपर्स:</b><br>
-            Dominic Mazzoni<br>
-            Nicolas Faralli<br>
-            althafvly<br><br>
-
-            <b>ग्राफिक्स:</b> Joseph Wain<br>
-            <b>समर्थन:</b> Eugene Koh<br>
-            <b>सुधार:</b> Dan Klufas<br><br>
-
-            Ringdroid Apache 2.0 के तहत एक मुफ्त सॉफ्टवेयर है।<br>
-            स्रोत कोड: <a href="https://github.com/althafvly/ringdroid">github.com/althafvly/ringdroid</a>
-        ]]>
-    </string>
+    <string name="about_description">MP3, OGG, WAV, AAC, और AMR ऑडियो फ़ाइलों को संपादित करने और रिंगटोन, अलार्म और सूचनाएं बनाने के लिए Ringdroid का उपयोग करें।</string>
+    <string name="about_tips_title">टिप्स:</string>
+    <string name="about_tip_usb">USB का उपयोग करके ऑडियो फ़ाइलें कॉपी करें</string>
+    <string name="about_tip_play">चलाने के लिए वेवफॉर्म पर कहीं भी टैप करें</string>
+    <string name="about_tip_markers">मार्कर सेट करने के लिए चलाने के दौरान शुरुआत/समाप्ति पर टैप करें</string>
+    <string name="about_developers_title">डेवलपर्स:</string>
+    <string name="about_graphics_title">ग्राफिक्स:</string>
+    <string name="about_support_title">समर्थन:</string>
+    <string name="about_enhancements_title">सुधार:</string>
+    <string name="about_license">Ringdroid Apache 2.0 के तहत एक मुफ्त सॉफ्टवेयर है।</string>
+    <string name="about_source_title">स्रोत कोड:</string>
 </resources>

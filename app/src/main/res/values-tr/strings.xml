@@ -98,26 +98,15 @@
     <string name="require_contacts_permission">Bir zil sesi atamak için lütfen kişiler iznini etkinleştirin.</string>
 
     <string name="about_title">Ringdroid Hakkında</string>
-    <string name="about_text_html">
-        <![CDATA[
-            MP3, OGG, WAV, AAC ve AMR ses dosyalarını düzenlemek ve zil sesleri, alarmlar ve bildirimler oluşturmak için Ringdroid\'i kullanın.<br><br>
-
-            <b>İpuçları:</b><br>
-            • USB kullanarak ses dosyalarını kopyalayın<br>
-            • Oynatmak için dalga formunun herhangi bir yerine dokunun<br>
-            • İşaretçileri ayarlamak için oynatılırken Başlangıç/Bitiş\'e dokunun<br><br>
-
-            <b>Geliştiriciler:</b><br>
-            Dominic Mazzoni<br>
-            Nicolas Faralli<br>
-            althafvly<br><br>
-
-            <b>Grafikler:</b> Joseph Wain<br>
-            <b>Destek:</b> Eugene Koh<br>
-            <b>Geliştirmeler:</b> Dan Klufas<br><br>
-
-            Ringdroid, Apache 2.0 lisansı altında ücretsiz bir yazılımdır.<br>
-            Kaynak kodu: <a href="https://github.com/althafvly/ringdroid">github.com/althafvly/ringdroid</a>
-        ]]>
-    </string>
+    <string name="about_description">MP3, OGG, WAV, AAC ve AMR ses dosyalarını düzenlemek ve zil sesleri, alarmlar ve bildirimler oluşturmak için Ringdroid\'i kullanın.</string>
+    <string name="about_tips_title">İpuçları:</string>
+    <string name="about_tip_usb">USB kullanarak ses dosyalarını kopyalayın</string>
+    <string name="about_tip_play">Oynatmak için dalga formunun herhangi bir yerine dokunun</string>
+    <string name="about_tip_markers">İşaretçileri ayarlamak için oynatılırken Başlangıç/Bitiş\'e dokunun</string>
+    <string name="about_developers_title">Geliştiriciler:</string>
+    <string name="about_graphics_title">Grafikler:</string>
+    <string name="about_support_title">Destek:</string>
+    <string name="about_enhancements_title">Geliştirmeler:</string>
+    <string name="about_license">Ringdroid, Apache 2.0 lisansı altında ücretsiz bir yazılımdır.</string>
+    <string name="about_source_title">Kaynak kodu:</string>
 </resources>

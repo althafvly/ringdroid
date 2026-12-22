@@ -98,26 +98,15 @@
     <string name="require_contacts_permission">벨소리를 할당하려면 연락처 권한을 활성화하세요.</string>
 
     <string name="about_title">Ringdroid 정보</string>
-    <string name="about_text_html">
-        <![CDATA[
-            Ringdroid를 사용하여 MP3, OGG, WAV, AAC 및 AMR 오디오 파일을 편집하고 벨소리, 알람 및 알림을 만드세요.<br><br>
-
-            <b>팁:</b><br>
-            • USB를 사용하여 오디오 파일을 복사합니다<br>
-            • 파형의 아무 곳이나 탭하여 재생합니다<br>
-            • 재생 중에 시작/종료를 탭하여 마커를 설정합니다<br><br>
-
-            <b>개발자:</b><br>
-            Dominic Mazzoni<br>
-            Nicolas Faralli<br>
-            althafvly<br><br>
-
-            <b>그래픽:</b> Joseph Wain<br>
-            <b>지원:</b> Eugene Koh<br>
-            <b>개선 사항:</b> Dan Klufas<br><br>
-
-            Ringdroid는 Apache 2.0 라이선스 하의 무료 소프트웨어입니다.<br>
-            소스 코드: <a href="https://github.com/althafvly/ringdroid">github.com/althafvly/ringdroid</a>
-        ]]>
-    </string>
+    <string name="about_description">Ringdroid를 사용하여 MP3, OGG, WAV, AAC 및 AMR 오디오 파일을 편집하고 벨소리, 알람 및 알림을 만드세요.</string>
+    <string name="about_tips_title">팁:</string>
+    <string name="about_tip_usb">USB를 사용하여 오디오 파일을 복사합니다</string>
+    <string name="about_tip_play">파형의 아무 곳이나 탭하여 재생합니다</string>
+    <string name="about_tip_markers">재생 중에 시작/종료를 탭하여 마커를 설정합니다</string>
+    <string name="about_developers_title">개발자:</string>
+    <string name="about_graphics_title">그래픽:</string>
+    <string name="about_support_title">지원:</string>
+    <string name="about_enhancements_title">개선 사항:</string>
+    <string name="about_license">Ringdroid는 Apache 2.0 라이선스 하의 무료 소프트웨어입니다.</string>
+    <string name="about_source_title">소스 코드:</string>
 </resources>

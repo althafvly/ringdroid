@@ -148,26 +148,20 @@
 
     <!-- About dialog -->
     <string name="about_title">About Ringdroid</string>
-    <string name="about_text_html">
-        <![CDATA[
-            Use Ringdroid to edit MP3, OGG, WAV, AAC, and AMR audio files and create ringtones, alarms, and notifications.<br><br>
-
-            <b>Tips:</b><br>
-            • Copy audio files using USB<br>
-            • Tap anywhere on the waveform to play<br>
-            • Tap Start/End while playing to set markers<br><br>
-
-            <b>Developers:</b><br>
-            Dominic Mazzoni<br>
-            Nicolas Faralli<br>
-            althafvly<br><br>
-
-            <b>Graphics:</b> Joseph Wain<br>
-            <b>Support:</b> Eugene Koh<br>
-            <b>Enhancements:</b> Dan Klufas<br><br>
-
-            Ringdroid is free software under Apache 2.0.<br>
-            Source code: <a href="https://github.com/althafvly/ringdroid">github.com/althafvly/ringdroid</a>
-        ]]>
-    </string>
+    <string name="about_description">Use Ringdroid to edit MP3, OGG, WAV, AAC, and AMR audio files and create ringtones, alarms, and notifications.</string>
+    <string name="about_tips_title">Tips:</string>
+    <string name="about_tip_usb">Copy audio files using USB</string>
+    <string name="about_tip_play">Tap anywhere on the waveform to play</string>
+    <string name="about_tip_markers">Tap Start/End while playing to set markers</string>
+    <string name="about_developers_title">Developers:</string>
+    <string name="about_developers" translatable="false">Dominic Mazzoni\nNicolas Faralli\nalthafvly</string>
+    <string name="about_graphics_title">Graphics:</string>
+    <string name="about_graphics_name" translatable="false">Joseph Wain</string>
+    <string name="about_support_title">Support:</string>
+    <string name="about_support_name" translatable="false">Eugene Koh</string>
+    <string name="about_enhancements_title">Enhancements:</string>
+    <string name="about_enhancements_name" translatable="false">Dan Klufas</string>
+    <string name="about_license">Ringdroid is free software under Apache 2.0.</string>
+    <string name="about_source_title">Source code:</string>
+    <string name="about_source_url" translatable="false">https://github.com/althafvly/ringdroid</string>
 </resources>

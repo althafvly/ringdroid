@@ -98,26 +98,15 @@
     <string name="require_contacts_permission">Veuillez activer l\'autorisation des contacts pour attribuer une sonnerie.</string>
 
     <string name="about_title">À propos de Ringdroid</string>
-    <string name="about_text_html">
-        <![CDATA[
-            Utilisez Ringdroid pour éditer des fichiers audio MP3, OGG, WAV, AAC et AMR et créer des sonneries, des alarmes et des notifications.<br><br>
-
-            <b>Conseils:</b><br>
-            • Copiez des fichiers audio par USB<br>
-            • Appuyez n\'importe où sur la forme d\'onde pour lire<br>
-            • Appuyez sur Début/Fin pendant la lecture pour définir des marqueurs<br><br>
-
-            <b>Développeurs:</b><br>
-            Dominic Mazzoni<br>
-            Nicolas Faralli<br>
-            althafvly<br><br>
-
-            <b>Graphismes:</b> Joseph Wain<br>
-            <b>Support:</b> Eugene Koh<br>
-            <b>Améliorations:</b> Dan Klufas<br><br>
-
-            Ringdroid est un logiciel libre sous Apache 2.0.<br>
-            Code source: <a href="https://github.com/althafvly/ringdroid">github.com/althafvly/ringdroid</a>
-        ]]>
-    </string>
+    <string name="about_description">Utilisez Ringdroid pour éditer des fichiers audio MP3, OGG, WAV, AAC et AMR et créer des sonneries, des alarmes et des notifications.</string>
+    <string name="about_tips_title">Conseils:</string>
+    <string name="about_tip_usb">Copiez des fichiers audio par USB</string>
+    <string name="about_tip_play">Appuyez n\'importe où sur la forme d\'onde pour lire</string>
+    <string name="about_tip_markers">Appuyez sur Début/Fin pendant la lecture pour définir des marqueurs</string>
+    <string name="about_developers_title">Développeurs:</string>
+    <string name="about_graphics_title">Graphismes:</string>
+    <string name="about_support_title">Support:</string>
+    <string name="about_enhancements_title">Améliorations:</string>
+    <string name="about_license">Ringdroid est un logiciel libre sous Apache 2.0.</string>
+    <string name="about_source_title">Code source:</string>
 </resources>

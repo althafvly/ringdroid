@@ -98,26 +98,15 @@
     <string name="require_contacts_permission">請啟用聯絡人權限以分配鈴聲。</string>
 
     <string name="about_title">關於 Ringdroid</string>
-    <string name="about_text_html">
-        <![CDATA[
-            使用 Ringdroid 編輯 MP3、OGG、WAV、AAC 和 AMR 音訊檔案，並建立鈴聲、鬧鐘和通知。<br><br>
-
-            <b>提示:</b><br>
-            • 使用 USB 複製音訊檔案<br>
-            • 輕觸波形圖上的任意位置即可播放<br>
-            • 播放時輕觸「開始/結束」設定標記<br><br>
-
-            <b>開發者:</b><br>
-            Dominic Mazzoni<br>
-            Nicolas Faralli<br>
-            althafvly<br><br>
-
-            <b>圖形:</b> Joseph Wain<br>
-            <b>支援:</b> Eugene Koh<br>
-            <b>增強功能:</b> Dan Klufas<br><br>
-
-            Ringdroid 是基於 Apache 2.0 的免費軟體。<br>
-            原始碼: <a href="https://github.com/althafvly/ringdroid">github.com/althafvly/ringdroid</a>
-        ]]>
-    </string>
+    <string name="about_description">使用 Ringdroid 編輯 MP3、OGG、WAV、AAC 和 AMR 音訊檔案，並建立鈴聲、鬧鐘和通知。</string>
+    <string name="about_tips_title">提示:</string>
+    <string name="about_tip_usb">使用 USB 複製音訊檔案</string>
+    <string name="about_tip_play">輕觸波形圖上的任意位置即可播放</string>
+    <string name="about_tip_markers">播放時輕觸「開始/結束」設定標記</string>
+    <string name="about_developers_title">開發者:</string>
+    <string name="about_graphics_title">圖形:</string>
+    <string name="about_support_title">支援:</string>
+    <string name="about_enhancements_title">增強功能:</string>
+    <string name="about_license">Ringdroid 是基於 Apache 2.0 的免費軟體。</string>
+    <string name="about_source_title">原始碼:</string>
 </resources>

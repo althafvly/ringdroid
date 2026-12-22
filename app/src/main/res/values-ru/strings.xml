@@ -98,26 +98,15 @@
     <string name="require_contacts_permission">Пожалуйста, включите разрешение контактов, чтобы назначить рингтон.</string>
 
     <string name="about_title">О Ringdroid</string>
-    <string name="about_text_html">
-        <![CDATA[
-            Используйте Ringdroid для редактирования аудиофайлов MP3, OGG, WAV, AAC и AMR и создания рингтонов, будильников и уведомлений.<br><br>
-
-            <b>Советы:</b><br>
-            • Копируйте аудиофайлы через USB<br>
-            • Нажмите в любом месте на форму волны, чтобы воспроизвести<br>
-            • Нажмите Начало/Конец во время воспроизведения, чтобы установить маркеры<br><br>
-
-            <b>Разработчики:</b><br>
-            Dominic Mazzoni<br>
-            Nicolas Faralli<br>
-            althafvly<br><br>
-
-            <b>Графика:</b> Joseph Wain<br>
-            <b>Поддержка:</b> Eugene Koh<br>
-            <b>Улучшения:</b> Dan Klufas<br><br>
-
-            Ringdroid — это бесплатное программное обеспечение под лицензией Apache 2.0.<br>
-            Исходный код: <a href="https://github.com/althafvly/ringdroid">github.com/althafvly/ringdroid</a>
-        ]]>
-    </string>
+    <string name="about_description">Используйте Ringdroid для редактирования аудиофайлов MP3, OGG, WAV, AAC и AMR и создания рингтонов, будильников и уведомлений.</string>
+    <string name="about_tips_title">Советы:</string>
+    <string name="about_tip_usb">Копируйте аудиофайлы через USB</string>
+    <string name="about_tip_play">Нажмите в любом месте на форму волны, чтобы воспроизвести</string>
+    <string name="about_tip_markers">Нажмите Начало/Конец во время воспроизведения, чтобы установить маркеры</string>
+    <string name="about_developers_title">Разработчики:</string>
+    <string name="about_graphics_title">Графика:</string>
+    <string name="about_support_title">Поддержка:</string>
+    <string name="about_enhancements_title">Улучшения:</string>
+    <string name="about_license">Ringdroid — это бесплатное программное обеспечение под лицензией Apache 2.0.</string>
+    <string name="about_source_title">Исходный код:</string>
 </resources>
