@@ -85,17 +85,6 @@ dependencies {
     androidTestImplementation(libs.androidx.test.runner)
 }
 
-kotlin {
-    compilerOptions {
-        // Skip runtime null checks on parameters and platform calls to keep the APK small.
-        freeCompilerArgs.addAll(
-            "-Xno-param-assertions",
-            "-Xno-call-assertions",
-            "-Xno-receiver-assertions",
-        )
-    }
-}
-
 configurations.configureEach {
     // Baseline profiles barely help an app this small.
     exclude(group = "androidx.profileinstaller")
