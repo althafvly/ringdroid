@@ -6,10 +6,10 @@
                 android:width="40dp"
                 android:height="22dp" />
             <corners android:radius="11dp" />
-            <solid android:color="#0F3A5D" />
+            <solid android:color="@color/accent_track" />
             <stroke
                 android:width="1dp"
-                android:color="#38BDF8" />
+                android:color="@color/accent" />
         </shape>
     </item>
     <item>
@@ -18,7 +18,7 @@
                 android:width="40dp"
                 android:height="22dp" />
             <corners android:radius="11dp" />
-            <solid android:color="#334155" />
+            <solid android:color="@color/outline" />
         </shape>
     </item>
 </selector>

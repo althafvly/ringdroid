@@ -5,7 +5,7 @@
             <size
                 android:width="20dp"
                 android:height="20dp" />
-            <solid android:color="#38BDF8" />
+            <solid android:color="@color/accent" />
         </shape>
     </item>
     <item>
@@ -13,7 +13,7 @@
             <size
                 android:width="20dp"
                 android:height="20dp" />
-            <solid android:color="#94A3B8" />
+            <solid android:color="@color/text_secondary" />
         </shape>
     </item>
 </selector>

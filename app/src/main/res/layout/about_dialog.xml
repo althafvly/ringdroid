@@ -45,7 +45,7 @@
         android:layout_marginTop="12dp"
         android:fontFamily="sans-serif-medium"
         android:text="@string/about_title"
-        android:textColor="#F8FAFC"
+        android:textColor="@color/text_primary"
         android:textSize="20sp" />
 
     <!-- Version Badge -->
@@ -60,7 +60,7 @@
         android:paddingTop="3dp"
         android:paddingEnd="12dp"
         android:paddingBottom="3dp"
-        android:textColor="#38BDF8"
+        android:textColor="@color/accent"
         android:textSize="12sp" />
 
     <!-- Scrollable content -->
@@ -80,8 +80,8 @@
             android:layout_height="wrap_content"
             android:fontFamily="sans-serif"
             android:lineSpacingExtra="4dp"
-            android:textColor="#CBD5E1"
-            android:textColorLink="#38BDF8"
+            android:textColor="@color/text_body"
+            android:textColorLink="@color/accent"
             android:textSize="14sp" />
     </ScrollView>
 

@@ -76,7 +76,7 @@
         android:fontFeatureSettings="'tnum'"
         android:gravity="center"
         android:text="@string/recording_initial_time"
-        android:textColor="#F8FAFC"
+        android:textColor="@color/text_primary"
         android:textSize="44sp" />
 
     <!-- Action Buttons (Cancel / Stop) -->

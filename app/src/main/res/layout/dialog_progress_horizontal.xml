@@ -15,11 +15,11 @@
         android:layout_width="52dp"
         android:layout_height="52dp"
         android:background="@drawable/bg_category_avatar"
-        android:backgroundTint="#1E3A5F"
+        android:backgroundTint="@color/accent_container"
         android:contentDescription="@string/progress_dialog_loading"
         android:padding="14dp"
         android:src="@drawable/baseline_music_note_24"
-        android:tint="#38BDF8" />
+        android:tint="@color/accent" />
 
     <!-- Title -->
     <TextView
@@ -28,7 +28,7 @@
         android:layout_marginTop="16dp"
         android:fontFamily="sans-serif-medium"
         android:text="@string/progress_dialog_loading"
-        android:textColor="#F8FAFC"
+        android:textColor="@color/text_primary"
         android:textSize="18sp" />
 
     <!-- File Title / Subtitle -->
@@ -40,7 +40,7 @@
         android:ellipsize="end"
         android:fontFamily="sans-serif"
         android:singleLine="true"
-        android:textColor="#94A3B8"
+        android:textColor="@color/text_secondary"
         android:textSize="13sp" />
 
     <!-- Progress Info Row -->
@@ -56,7 +56,7 @@
             android:layout_toStartOf="@id/progress_percentage_text"
             android:fontFamily="sans-serif"
             android:text="@string/decoding_audio_samples"
-            android:textColor="#64748B"
+            android:textColor="@color/text_hint"
             android:textSize="12sp" />
 
         <TextView
@@ -66,7 +66,7 @@
             android:layout_alignParentEnd="true"
             android:fontFamily="sans-serif-medium"
             android:text="@string/progress_initial_percentage"
-            android:textColor="#38BDF8"
+            android:textColor="@color/accent"
             android:textSize="13sp" />
     </RelativeLayout>
 
@@ -78,8 +78,8 @@
         android:layout_height="8dp"
         android:layout_marginTop="8dp"
         android:max="100"
-        android:progressBackgroundTint="#334155"
-        android:progressTint="#38BDF8" />
+        android:progressBackgroundTint="@color/outline"
+        android:progressTint="@color/accent" />
 
     <!-- Cancel Button -->
     <Button
@@ -92,7 +92,7 @@
         android:fontFamily="sans-serif-medium"
         android:text="@string/progress_dialog_cancel"
         android:textAllCaps="false"
-        android:textColor="#94A3B8"
+        android:textColor="@color/text_secondary"
         android:textSize="15sp" />
 
 </LinearLayout>

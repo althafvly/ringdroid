@@ -15,11 +15,11 @@
         android:layout_width="52dp"
         android:layout_height="52dp"
         android:background="@drawable/bg_category_avatar"
-        android:backgroundTint="#1E3A5F"
+        android:backgroundTint="@color/accent_container"
         android:contentDescription="@string/menu_amplify"
         android:padding="14dp"
         android:src="@drawable/baseline_volume_up_24"
-        android:tint="#38BDF8" />
+        android:tint="@color/accent" />
 
     <!-- Title -->
     <TextView
@@ -28,7 +28,7 @@
         android:layout_marginTop="16dp"
         android:fontFamily="sans-serif-medium"
         android:text="@string/menu_amplify"
-        android:textColor="#F8FAFC"
+        android:textColor="@color/text_primary"
         android:textSize="20sp" />
 
     <TextView
@@ -37,7 +37,7 @@
         android:layout_marginTop="4dp"
         android:fontFamily="sans-serif"
         android:text="@string/amplify_description"
-        android:textColor="#94A3B8"
+        android:textColor="@color/text_secondary"
         android:textSize="13sp" />
 
     <!-- Big Percentage Display Badge -->
@@ -58,7 +58,7 @@
             android:layout_height="wrap_content"
             android:fontFamily="sans-serif-bold"
             android:text="@string/amplify_default_percentage"
-            android:textColor="#38BDF8"
+            android:textColor="@color/accent"
             android:textSize="32sp" />
     </LinearLayout>
 
@@ -71,9 +71,9 @@
         android:contentDescription="@string/menu_amplify"
         android:max="400"
         android:progress="100"
-        android:progressBackgroundTint="#334155"
-        android:progressTint="#38BDF8"
-        android:thumbTint="#38BDF8" />
+        android:progressBackgroundTint="@color/outline"
+        android:progressTint="@color/accent"
+        android:thumbTint="@color/accent" />
 
     <!-- Range markers beneath seekbar -->
     <RelativeLayout
@@ -89,7 +89,7 @@
             android:layout_height="wrap_content"
             android:layout_alignParentStart="true"
             android:text="@string/amplify_min_percentage"
-            android:textColor="#64748B"
+            android:textColor="@color/text_hint"
             android:textSize="11sp" />
 
         <TextView
@@ -100,7 +100,7 @@
             android:layout_toStartOf="@id/amplify_maximum"
             android:gravity="center"
             android:text="@string/amplify_normal_percentage"
-            android:textColor="#64748B"
+            android:textColor="@color/text_hint"
             android:textSize="11sp" />
 
         <TextView
@@ -109,7 +109,7 @@
             android:layout_height="wrap_content"
             android:layout_alignParentEnd="true"
             android:text="@string/amplify_max_percentage"
-            android:textColor="#64748B"
+            android:textColor="@color/text_hint"
             android:textSize="11sp" />
     </RelativeLayout>
 
@@ -131,7 +131,7 @@
             android:fontFamily="sans-serif-medium"
             android:text="@string/delete_cancel_button"
             android:textAllCaps="false"
-            android:textColor="#94A3B8"
+            android:textColor="@color/text_secondary"
             android:textSize="15sp" />
 
         <Button
@@ -146,7 +146,7 @@
             android:fontFamily="sans-serif-medium"
             android:text="@string/alert_ok_button"
             android:textAllCaps="false"
-            android:textColor="#0F172A"
+            android:textColor="@color/bg_base"
             android:textSize="15sp" />
     </LinearLayout>
 

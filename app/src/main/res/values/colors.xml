@@ -17,42 +17,66 @@
      */
 -->
 <resources>
+    <!-- Light theme colours, the default. values-night/colors.xml has the dark ones. -->
 
-    <color name="waveform_selected">#38BDF8</color>
-    <color name="waveform_unselected">#1E3A5F</color>
-    <color name="waveform_unselected_bkgnd_overlay">#0F172A</color>
-    <color name="selection_border">#FFFFFF</color>
-    <color name="playback_indicator">#FBBF24</color>
-    <color name="grid_line">#33FFFFFF</color>
-    <color name="timecode">#E2E8F0</color>
-    <color name="timecode_shadow">#80000000</color>
+    <!-- Window and surfaces -->
+    <color name="window_background">#F8FAFC</color>
+    <color name="bg_base">#F1F5F9</color>
+    <color name="bg_surface">#FFFFFF</color>
+    <color name="surface_toolbar">#FFFFFF</color>
+    <color name="outline">#CBD5E1</color>
+    <color name="list_divider">#E2E8F0</color>
+    <color name="toolbar_divider">#E2E8F0</color>
+    <color name="disabled">#CBD5E1</color>
+    <color name="ripple">#1F0F172A</color>
 
-    <!-- Legacy category background tints (kept for backward compatibility) -->
+    <!-- Text -->
+    <color name="text_primary">#0F172A</color>
+    <color name="text_strong">#1E293B</color>
+    <color name="text_body">#334155</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="text_hint">#94A3B8</color>
 
-    <!-- Modern category avatar container & icon colors -->
-    <color name="category_container_ringtone">#164E63</color>
-    <color name="category_icon_ringtone">#22D3EE</color>
+    <!-- Toolbar -->
+    <color name="toolbar_title_text">#0F172A</color>
+    <color name="toolbar_subtitle_text">#64748B</color>
+    <color name="toolbar_icon_tint">#334155</color>
 
-    <color name="category_container_alarm">#713F12</color>
-    <color name="category_icon_alarm">#FBBF24</color>
+    <!-- Accent -->
+    <color name="accent">#0284C7</color>
+    <color name="accent_container">#E0F2FE</color>
+    <color name="accent_track">#BAE6FD</color>
 
-    <color name="category_container_notification">#581C87</color>
-    <color name="category_icon_notification">#C084FC</color>
+    <!-- Status -->
+    <color name="success">#0D9488</color>
+    <color name="success_container">#CCFBF1</color>
+    <color name="danger_text">#DC2626</color>
+    <color name="danger_container">#FEE2E2</color>
+    <color name="recording_container">#FEF2F2</color>
+    <color name="recording_border">#FECACA</color>
 
-    <color name="category_container_music">#1E3A5F</color>
-    <color name="category_icon_music">#60A5FA</color>
+    <!-- File type avatars -->
+    <color name="category_icon_ringtone">#0891B2</color>
+    <color name="category_container_ringtone">#CFFAFE</color>
+    <color name="category_icon_alarm">#D97706</color>
+    <color name="category_container_alarm">#FEF3C7</color>
+    <color name="category_icon_notification">#9333EA</color>
+    <color name="category_container_notification">#F3E8FF</color>
+    <color name="category_icon_music">#2563EB</color>
+    <color name="category_container_music">#DBEAFE</color>
+    <color name="category_icon_unsupported">#64748B</color>
+    <color name="category_container_unsupported">#E2E8F0</color>
 
-    <color name="category_container_unsupported">#334155</color>
-    <color name="category_icon_unsupported">#94A3B8</color>
+    <!-- Waveform editor -->
+    <color name="waveform_selected">#0284C7</color>
+    <color name="waveform_unselected">#CBD5E1</color>
+    <color name="waveform_unselected_bkgnd_overlay">#F1F5F9</color>
+    <color name="selection_border">#0F172A</color>
+    <color name="playback_indicator">#D97706</color>
+    <color name="grid_line">#1F0F172A</color>
+    <color name="timecode">#334155</color>
+    <color name="timecode_shadow">#00000000</color>
 
-    <color name="list_divider">#1E293B</color>
-    <color name="window_background">#0F172A</color>
-    <color name="surface_toolbar">#1E293B</color>
-    <color name="toolbar_divider">#334155</color>
-    <color name="toolbar_icon_tint">#E2E8F0</color>
-    <color name="toolbar_title_text">#F8FAFC</color>
-    <color name="toolbar_subtitle_text">#94A3B8</color>
-
+    <!-- Launcher icon -->
     <color name="ic_launcher_background">#FFFFFF</color>
-
 </resources>

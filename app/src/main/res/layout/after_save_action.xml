@@ -35,7 +35,7 @@
         android:contentDescription="@null"
         android:padding="14dp"
         android:src="@drawable/baseline_check_24"
-        android:tint="#2DD4BF" />
+        android:tint="@color/success" />
 
     <TextView
         android:id="@+id/alert_title"
@@ -44,7 +44,7 @@
         android:layout_marginTop="16dp"
         android:fontFamily="sans-serif-medium"
         android:text="@string/save_success_message"
-        android:textColor="#F8FAFC"
+        android:textColor="@color/text_primary"
         android:textSize="20sp" />
 
     <TextView
@@ -54,7 +54,7 @@
         android:fontFamily="sans-serif"
         android:gravity="center"
         android:text="@string/what_to_do_with_ringtone"
-        android:textColor="#94A3B8"
+        android:textColor="@color/text_secondary"
         android:textSize="14sp" />
 
     <Button
@@ -93,7 +93,7 @@
         android:gravity="center"
         android:text="@string/do_nothing_with_ringtone_button"
         android:textAllCaps="false"
-        android:textColor="#94A3B8"
+        android:textColor="@color/text_secondary"
         android:textSize="14sp" />
 
 </LinearLayout>

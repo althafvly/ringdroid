@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark theme colours, used when the system is in dark mode. -->
+
+    <!-- Window and surfaces -->
+    <color name="window_background">#0F172A</color>
+    <color name="bg_base">#0F172A</color>
+    <color name="bg_surface">#1E293B</color>
+    <color name="surface_toolbar">#1E293B</color>
+    <color name="outline">#334155</color>
+    <color name="list_divider">#1E293B</color>
+    <color name="toolbar_divider">#334155</color>
+    <color name="disabled">#475569</color>
+    <color name="ripple">#33FFFFFF</color>
+
+    <!-- Text -->
+    <color name="text_primary">#F8FAFC</color>
+    <color name="text_strong">#E2E8F0</color>
+    <color name="text_body">#CBD5E1</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="text_hint">#64748B</color>
+
+    <!-- Toolbar -->
+    <color name="toolbar_title_text">#F8FAFC</color>
+    <color name="toolbar_subtitle_text">#94A3B8</color>
+    <color name="toolbar_icon_tint">#E2E8F0</color>
+
+    <!-- Accent -->
+    <color name="accent">#38BDF8</color>
+    <color name="accent_container">#1E3A5F</color>
+    <color name="accent_track">#0F3A5D</color>
+
+    <!-- Status -->
+    <color name="success">#2DD4BF</color>
+    <color name="success_container">#134E4A</color>
+    <color name="danger_text">#F87171</color>
+    <color name="danger_container">#450A0A</color>
+    <color name="recording_container">#2A1215</color>
+    <color name="recording_border">#7F1D1D</color>
+
+    <!-- File type avatars -->
+    <color name="category_icon_ringtone">#22D3EE</color>
+    <color name="category_container_ringtone">#164E63</color>
+    <color name="category_icon_alarm">#FBBF24</color>
+    <color name="category_container_alarm">#713F12</color>
+    <color name="category_icon_notification">#C084FC</color>
+    <color name="category_container_notification">#581C87</color>
+    <color name="category_icon_music">#60A5FA</color>
+    <color name="category_container_music">#1E3A5F</color>
+    <color name="category_icon_unsupported">#94A3B8</color>
+    <color name="category_container_unsupported">#334155</color>
+
+    <!-- Waveform editor -->
+    <color name="waveform_selected">#38BDF8</color>
+    <color name="waveform_unselected">#1E3A5F</color>
+    <color name="waveform_unselected_bkgnd_overlay">#0F172A</color>
+    <color name="selection_border">#FFFFFF</color>
+    <color name="playback_indicator">#FBBF24</color>
+    <color name="grid_line">#33FFFFFF</color>
+    <color name="timecode">#E2E8F0</color>
+    <color name="timecode_shadow">#80000000</color>
+
+    <!-- Launcher icon -->
+    <color name="ic_launcher_background">#1E293B</color>
+</resources>

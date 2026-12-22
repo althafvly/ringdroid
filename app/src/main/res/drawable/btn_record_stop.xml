@@ -12,7 +12,7 @@
             <item android:state_enabled="false">
                 <shape android:shape="rectangle">
                     <corners android:radius="14dp" />
-                    <solid android:color="#475569" />
+                    <solid android:color="@color/disabled" />
                 </shape>
             </item>
             <item>

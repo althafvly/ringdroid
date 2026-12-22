@@ -15,11 +15,11 @@
         android:layout_width="52dp"
         android:layout_height="52dp"
         android:background="@drawable/bg_category_avatar"
-        android:backgroundTint="#164E63"
+        android:backgroundTint="@color/category_container_ringtone"
         android:contentDescription="@string/progress_dialog_saving"
         android:padding="14dp"
         android:src="@drawable/baseline_save_24"
-        android:tint="#22D3EE" />
+        android:tint="@color/category_icon_ringtone" />
 
     <!-- Title -->
     <TextView
@@ -28,7 +28,7 @@
         android:layout_marginTop="16dp"
         android:fontFamily="sans-serif-medium"
         android:text="@string/progress_dialog_saving"
-        android:textColor="#F8FAFC"
+        android:textColor="@color/text_primary"
         android:textSize="18sp" />
 
     <!-- Subtitle -->
@@ -38,7 +38,7 @@
         android:layout_marginTop="4dp"
         android:fontFamily="sans-serif"
         android:text="@string/saving_audio_file"
-        android:textColor="#94A3B8"
+        android:textColor="@color/text_secondary"
         android:textSize="13sp" />
 
     <!-- Spinner -->
@@ -47,6 +47,6 @@
         android:layout_height="40dp"
         android:layout_marginTop="20dp"
         android:indeterminate="true"
-        android:indeterminateTint="#38BDF8" />
+        android:indeterminateTint="@color/accent" />
 
 </LinearLayout>

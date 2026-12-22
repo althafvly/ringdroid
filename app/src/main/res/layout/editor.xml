@@ -65,7 +65,7 @@
         android:paddingTop="10dp"
         android:paddingEnd="16dp"
         android:paddingBottom="10dp"
-        android:textColor="#94A3B8"
+        android:textColor="@color/text_secondary"
         android:textSize="12sp" />
 
     <!-- Controls Container -->
@@ -113,7 +113,7 @@
                 <View
                     android:layout_width="1dp"
                     android:layout_height="20dp"
-                    android:background="#334155" />
+                    android:background="@color/outline" />
 
                 <EditText
                     android:id="@+id/starttext"
@@ -128,8 +128,8 @@
                     android:inputType="number|numberDecimal"
                     android:paddingStart="4dp"
                     android:paddingEnd="6dp"
-                    android:textColor="#F8FAFC"
-                    android:textColorHint="#64748B"
+                    android:textColor="@color/text_primary"
+                    android:textColorHint="@color/text_hint"
                     android:textSize="14sp" />
 
             </LinearLayout>
@@ -161,7 +161,7 @@
                 <View
                     android:layout_width="1dp"
                     android:layout_height="20dp"
-                    android:background="#334155" />
+                    android:background="@color/outline" />
 
                 <EditText
                     android:id="@+id/endtext"
@@ -176,8 +176,8 @@
                     android:inputType="number|numberDecimal"
                     android:paddingStart="4dp"
                     android:paddingEnd="6dp"
-                    android:textColor="#F8FAFC"
-                    android:textColorHint="#64748B"
+                    android:textColor="@color/text_primary"
+                    android:textColorHint="@color/text_hint"
                     android:textSize="14sp" />
 
             </LinearLayout>
@@ -201,7 +201,7 @@
                 android:contentDescription="@string/zoom_out"
                 android:padding="10dp"
                 android:src="@drawable/baseline_zoom_out_24"
-                android:tint="#94A3B8" />
+                android:tint="@color/text_secondary" />
 
             <ImageButton
                 android:id="@+id/rew"
@@ -212,7 +212,7 @@
                 android:contentDescription="@string/rewind"
                 android:padding="12dp"
                 android:src="@drawable/baseline_fast_rewind_24"
-                android:tint="#F8FAFC" />
+                android:tint="@color/text_primary" />
 
             <ImageButton
                 android:id="@+id/play"
@@ -225,7 +225,7 @@
                 android:elevation="4dp"
                 android:padding="14dp"
                 android:src="@drawable/baseline_play_arrow_24"
-                android:tint="#0F172A" />
+                android:tint="@color/bg_base" />
 
             <ImageButton
                 android:id="@+id/ffwd"
@@ -236,7 +236,7 @@
                 android:contentDescription="@string/ffwd"
                 android:padding="12dp"
                 android:src="@drawable/baseline_fast_forward_24"
-                android:tint="#F8FAFC" />
+                android:tint="@color/text_primary" />
 
             <ImageButton
                 android:id="@+id/zoom_in"
@@ -246,7 +246,7 @@
                 android:contentDescription="@string/zoom_in"
                 android:padding="10dp"
                 android:src="@drawable/baseline_zoom_in_24"
-                android:tint="#94A3B8" />
+                android:tint="@color/text_secondary" />
 
         </LinearLayout>
 

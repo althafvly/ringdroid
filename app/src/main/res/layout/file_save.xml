@@ -32,7 +32,7 @@
         android:layout_height="wrap_content"
         android:fontFamily="sans-serif-medium"
         android:text="@string/file_save_title"
-        android:textColor="#F8FAFC"
+        android:textColor="@color/text_primary"
         android:textSize="20sp" />
 
     <!-- Type Section -->
@@ -42,7 +42,7 @@
         android:layout_marginTop="20dp"
         android:fontFamily="sans-serif-medium"
         android:text="@string/ringtone_type_label"
-        android:textColor="#94A3B8"
+        android:textColor="@color/text_secondary"
         android:textSize="12sp" />
 
     <FrameLayout
@@ -66,7 +66,7 @@
             android:layout_marginEnd="14dp"
             android:contentDescription="@null"
             android:src="@drawable/baseline_arrow_drop_down_24"
-            android:tint="#94A3B8" />
+            android:tint="@color/text_secondary" />
 
     </FrameLayout>
 
@@ -78,7 +78,7 @@
         android:fontFamily="sans-serif-medium"
         android:labelFor="@+id/filename"
         android:text="@string/ringtone_name_label"
-        android:textColor="#94A3B8"
+        android:textColor="@color/text_secondary"
         android:textSize="12sp" />
 
     <FrameLayout
@@ -98,8 +98,8 @@
             android:inputType="text"
             android:paddingStart="14dp"
             android:paddingEnd="14dp"
-            android:textColor="#F8FAFC"
-            android:textColorHint="#64748B"
+            android:textColor="@color/text_primary"
+            android:textColorHint="@color/text_hint"
             android:textSize="15sp" />
 
     </FrameLayout>

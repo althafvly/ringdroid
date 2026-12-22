@@ -15,11 +15,11 @@
         android:layout_width="52dp"
         android:layout_height="52dp"
         android:background="@drawable/bg_category_avatar"
-        android:backgroundTint="#450A0A"
+        android:backgroundTint="@color/danger_container"
         android:contentDescription="@string/delete_audio"
         android:padding="14dp"
         android:src="@drawable/baseline_delete_24"
-        android:tint="#F87171" />
+        android:tint="@color/danger_text" />
 
     <!-- Title -->
     <TextView
@@ -28,7 +28,7 @@
         android:layout_marginTop="16dp"
         android:fontFamily="sans-serif-medium"
         android:text="@string/delete_audio"
-        android:textColor="#F8FAFC"
+        android:textColor="@color/text_primary"
         android:textSize="20sp" />
 
     <!-- Track title / message -->
@@ -40,7 +40,7 @@
         android:fontFamily="sans-serif"
         android:gravity="center"
         android:text="@string/confirm_delete_ringdroid"
-        android:textColor="#94A3B8"
+        android:textColor="@color/text_secondary"
         android:textSize="14sp" />
 
     <!-- Actions -->
@@ -60,7 +60,7 @@
             android:fontFamily="sans-serif-medium"
             android:text="@string/delete_cancel_button"
             android:textAllCaps="false"
-            android:textColor="#94A3B8"
+            android:textColor="@color/text_secondary"
             android:textSize="15sp" />
 
         <Button

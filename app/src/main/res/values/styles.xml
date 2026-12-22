@@ -18,7 +18,11 @@
 -->
 <resources>
 
-    <style name="AppTheme" parent="@android:style/Theme.Material">
+    <style name="Base.AppTheme" parent="@android:style/Theme.Material.Light">
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <style name="AppTheme" parent="Base.AppTheme">
         <item name="android:windowBackground">@color/window_background</item>
         <item name="android:colorPrimary">@color/surface_toolbar</item>
         <item name="android:colorPrimaryDark">@color/window_background</item>
@@ -30,6 +34,7 @@
         <item name="android:windowActionBar">false</item>
         <item name="android:windowNoTitle">true</item>
         <item name="android:statusBarColor">@color/surface_toolbar</item>
+        <item name="android:navigationBarColor">@color/window_background</item>
     </style>
 
     <style name="AudioFileInfoOverlayText">
@@ -37,7 +42,7 @@
         <item name="android:paddingRight">8dp</item>
         <item name="android:paddingTop">4dp</item>
         <item name="android:paddingBottom">4dp</item>
-        <item name="android:textColor">#E2E8F0</item>
+        <item name="android:textColor">@color/text_strong</item>
         <item name="android:textSize">12sp</item>
         <item name="android:focusable">false</item>
     </style>

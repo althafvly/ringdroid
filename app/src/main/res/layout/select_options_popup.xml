@@ -45,7 +45,7 @@
                 android:layout_height="wrap_content"
                 android:fontFamily="sans-serif-medium"
                 android:text="@string/menu_show_all_audio"
-                android:textColor="#F8FAFC"
+                android:textColor="@color/text_primary"
                 android:textSize="14sp" />
 
             <TextView
@@ -53,7 +53,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="2dp"
                 android:text="@string/menu_show_all_audio_subtitle"
-                android:textColor="#94A3B8"
+                android:textColor="@color/text_secondary"
                 android:textSize="11sp" />
         </LinearLayout>
 
@@ -108,7 +108,7 @@
                 android:layout_height="wrap_content"
                 android:fontFamily="sans-serif-medium"
                 android:text="@string/menu_sort_by"
-                android:textColor="#F8FAFC"
+                android:textColor="@color/text_primary"
                 android:textSize="14sp" />
 
             <TextView
@@ -116,7 +116,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="2dp"
-                android:textColor="#94A3B8"
+                android:textColor="@color/text_secondary"
                 android:textSize="11sp" />
         </LinearLayout>
 
@@ -125,7 +125,7 @@
             android:layout_height="20dp"
             android:contentDescription="@null"
             android:src="@drawable/baseline_chevron_right_24"
-            android:tint="#64748B" />
+            android:tint="@color/text_hint" />
     </LinearLayout>
 
     <!-- Divider -->
@@ -177,7 +177,7 @@
                 android:layout_height="wrap_content"
                 android:fontFamily="sans-serif-medium"
                 android:text="@string/menu_about"
-                android:textColor="#F8FAFC"
+                android:textColor="@color/text_primary"
                 android:textSize="14sp" />
 
             <TextView
@@ -185,7 +185,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="2dp"
-                android:textColor="#94A3B8"
+                android:textColor="@color/text_secondary"
                 android:textSize="11sp" />
         </LinearLayout>
 
@@ -194,7 +194,7 @@
             android:layout_height="20dp"
             android:contentDescription="@null"
             android:src="@drawable/baseline_chevron_right_24"
-            android:tint="#64748B" />
+            android:tint="@color/text_hint" />
     </LinearLayout>
 
 </LinearLayout>
