@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:background="@drawable/bg_dialog"
@@ -57,7 +58,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:fontFamily="sans-serif-bold"
-            android:text="@string/amplify_default_percentage"
+            tools:text="100%"
             android:textColor="@color/accent"
             android:textSize="32sp" />
     </LinearLayout>
@@ -88,7 +89,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_alignParentStart="true"
-            android:text="@string/amplify_min_percentage"
+            tools:text="10%"
             android:textColor="@color/text_hint"
             android:textSize="11sp" />
 
@@ -108,7 +109,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_alignParentEnd="true"
-            android:text="@string/amplify_max_percentage"
+            tools:text="400%"
             android:textColor="@color/text_hint"
             android:textSize="11sp" />
     </RelativeLayout>
@@ -127,9 +128,9 @@
             android:layout_height="48dp"
             android:layout_weight="1"
             android:background="@drawable/btn_secondary"
-            android:contentDescription="@string/delete_cancel_button"
+            android:contentDescription="@string/progress_dialog_cancel"
             android:fontFamily="sans-serif-medium"
-            android:text="@string/delete_cancel_button"
+            android:text="@string/progress_dialog_cancel"
             android:textAllCaps="false"
             android:textColor="@color/text_secondary"
             android:textSize="15sp" />

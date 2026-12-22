@@ -19,8 +19,6 @@
 <resources>
     <!-- App -->
     <string name="ringdroid_app_name" translatable="false">Ringdroid</string>
-    <string name="main_activity_label" translatable="false">@string/ringdroid_app_name</string>
-    <string name="artist_name" translatable="false">@string/ringdroid_app_name</string>
     <string name="version_label" translatable="false">v%1$s</string>
 
     <!-- Audio list screen -->
@@ -42,7 +40,6 @@
     <string name="menu_about">About</string>
 
     <!-- Row options (menu on each audio file) -->
-    <string name="context_menu_edit" translatable="false">@string/edit_intent</string>
     <string name="context_menu_default_ringtone">Set as Default Ringtone</string>
     <string name="context_menu_default_notification">Set as Default Notification</string>
     <string name="context_menu_contact">Assign to Contact</string>
@@ -52,8 +49,6 @@
     <string name="delete_audio">Delete Audio</string>
     <string name="confirm_delete_ringdroid">Are you sure?</string>
     <string name="confirm_delete_message">Delete this audio file?\n\n“%1$s”</string>
-    <string name="delete_ok_button" translatable="false">@string/context_menu_delete</string>
-    <string name="delete_cancel_button" translatable="false">@string/progress_dialog_cancel</string>
     <string name="delete_failed">Unable to delete file</string>
 
     <!-- Editor: toolbar, markers and playback controls -->
@@ -65,7 +60,6 @@
     <string name="end_marker">End marker</string>
     <string name="rewind">Rewind</string>
     <string name="play">Play</string>
-    <string name="stop" translatable="false">@string/progress_dialog_stop</string>
     <string name="ffwd">Fast forward</string>
     <string name="zoom_in">Zoom in</string>
     <string name="zoom_out">Zoom out</string>
@@ -76,10 +70,7 @@
 
     <!-- Amplify dialog -->
     <string name="amplify_description">Adjust audio volume gain</string>
-    <string name="amplify_default_percentage" translatable="false">100%%</string>
-    <string name="amplify_min_percentage" translatable="false">10%%</string>
     <string name="amplify_normal_percentage">100%% (Normal)</string>
-    <string name="amplify_max_percentage" translatable="false">400%%</string>
 
     <!-- Loading, recording and saving progress -->
     <string name="progress_dialog_loading">Loading…</string>
@@ -89,9 +80,7 @@
     <string name="progress_dialog_stop">Stop</string>
     <string name="decoding_audio_samples">Decoding audio samples…</string>
     <string name="saving_audio_file">Writing audio file…</string>
-    <string name="progress_percentage" translatable="false">%1$d%%</string>
-    <string name="progress_initial_percentage" translatable="false">0%%</string>
-    <string name="recording_initial_time" translatable="false">0:00.00</string>
+    <string name="percentage" translatable="false">%1$d%%</string>
     <string name="recording_time" translatable="false">%1$d:%2$05.2f</string>
 
     <!-- Save dialog -->
@@ -102,16 +91,12 @@
     <string name="type_notification">Notification</string>
     <string name="type_ringtone">Ringtone</string>
     <string name="ringtone_name_label">Name:</string>
-    <string name="file_save_button_save" translatable="false">@string/save_button</string>
-    <string name="file_save_button_cancel" translatable="false">@string/progress_dialog_cancel</string>
-    <string name="filename_with_suffix" translatable="false">%1$s %2$s</string>
 
     <!-- After saving: default sound and contact assignment -->
     <string name="save_success_message">Saved!</string>
     <string name="what_to_do_with_ringtone">Saved!  Make this your default ringtone or assign it to a contact?</string>
     <string name="set_default_notification">Saved!  Make this your default notification?</string>
     <string name="make_default_ringtone_button">Make Default</string>
-    <string name="choose_contact_ringtone_button" translatable="false">@string/context_menu_contact</string>
     <string name="do_nothing_with_ringtone_button">Close</string>
     <string name="default_ringtone_success_message">Changed default ringtone</string>
     <string name="default_notification_success_message">Changed default notification sound</string>

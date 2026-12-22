@@ -74,26 +74,12 @@ class FileSaveDialog(
 
     private fun nameFor(kind: Int): String {
         val suffix = typeNames[kind]
-        return if (baseName.isEmpty()) {
-            suffix
-        } else {
-            context.getString(
-                R.string.filename_with_suffix,
-                baseName,
-                suffix,
-            )
-        }
+        return if (baseName.isEmpty()) suffix else "$baseName $suffix"
     }
 
     // Keeps the name in sync with the chosen kind unless the user edited it.
     private fun updateFilename(onlyIfNotEdited: Boolean) {
-        val expected =
-            if (baseName.isEmpty()) {
-                typeNames[previousSelection]
-            } else {
-                baseName + " " +
-                    typeNames[previousSelection]
-            }
+        val expected = nameFor(previousSelection)
         if (onlyIfNotEdited && !expected.contentEquals(binding.filename.text)) {
             return
         }

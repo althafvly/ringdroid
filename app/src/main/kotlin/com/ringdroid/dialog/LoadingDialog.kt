@@ -16,6 +16,7 @@ internal class LoadingDialog(context: Context, onCancel: () -> Unit) {
     init {
         binding.progressBar.max = PROGRESS_MAX
         binding.loadingSubtitle.isVisible = false
+        setProgress(0.0)
         dialog =
             createDialog(context, binding.root).apply { setOnCancelListener { onCancel() } }
         dialog.setCanceledOnTouchOutside(false)
@@ -43,7 +44,7 @@ internal class LoadingDialog(context: Context, onCancel: () -> Unit) {
         val progress = (fraction * PROGRESS_MAX).toInt()
         binding.progressBar.progress = progress
         binding.progressPercentageText.text =
-            binding.root.context.getString(R.string.progress_percentage, progress)
+            binding.root.context.getString(R.string.percentage, progress)
     }
 
     private companion object {

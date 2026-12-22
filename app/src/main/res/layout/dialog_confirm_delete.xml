@@ -58,7 +58,7 @@
             android:layout_weight="1"
             android:background="@drawable/btn_secondary"
             android:fontFamily="sans-serif-medium"
-            android:text="@string/delete_cancel_button"
+            android:text="@string/progress_dialog_cancel"
             android:textAllCaps="false"
             android:textColor="@color/text_secondary"
             android:textSize="15sp" />
@@ -72,7 +72,7 @@
             android:layout_weight="1"
             android:background="@drawable/btn_danger"
             android:fontFamily="sans-serif-medium"
-            android:text="@string/delete_ok_button"
+            android:text="@string/context_menu_delete"
             android:textAllCaps="false"
             android:textColor="#FFFFFF"
             android:textSize="15sp" />

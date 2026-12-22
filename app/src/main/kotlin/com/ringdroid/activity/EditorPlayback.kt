@@ -133,7 +133,9 @@ internal class EditorPlayback(
             if (isPlaying) R.drawable.baseline_pause_24 else R.drawable.baseline_play_arrow_24,
         )
         binding.play.contentDescription =
-            binding.root.context.getText(if (isPlaying) R.string.stop else R.string.play)
+            binding.root.context.getText(
+                if (isPlaying) R.string.progress_dialog_stop else R.string.play,
+            )
     }
 
     private companion object {

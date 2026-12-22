@@ -153,7 +153,7 @@ internal class RingtoneSaver(
                 put(MediaStore.MediaColumns.SIZE, file.length())
                 put(MediaStore.MediaColumns.MIME_TYPE, mimeType(wav))
                 put(MediaStore.Audio.Media.TITLE, title.toString())
-                put(MediaStore.Audio.Media.ARTIST, context.getString(R.string.artist_name))
+                put(MediaStore.Audio.Media.ARTIST, context.getString(R.string.ringdroid_app_name))
                 put(MediaStore.Audio.Media.DURATION, durationMs)
             }
         return context.contentResolver.insert(RingdroidUtils.externalAudioCollectionUri, values)

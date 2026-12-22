@@ -15,6 +15,7 @@ internal class RecordingDialog(context: Context, onStop: () -> Unit, onCancel: (
     private val dialog: AlertDialog
 
     init {
+        setElapsedSeconds(0.0)
         dialog =
             createDialog(context, binding.root).apply { setOnCancelListener { onCancel() } }
         val pulse = ObjectAnimator.ofFloat(binding.recordingDot, "alpha", 1.0f, PULSE_MIN_ALPHA)

@@ -60,8 +60,7 @@
         <!-- Main activity that's launched when the user opens Ringdroid. -->
         <activity
             android:name=".activity.RingdroidSelectActivity"
-            android:exported="true"
-            android:label="@string/main_activity_label">
+            android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.GET_CONTENT" />
                 <action android:name="android.intent.action.VIEW" />

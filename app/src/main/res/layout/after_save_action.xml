@@ -78,7 +78,7 @@
         android:background="@drawable/btn_secondary"
         android:fontFamily="sans-serif-medium"
         android:gravity="center"
-        android:text="@string/choose_contact_ringtone_button"
+        android:text="@string/context_menu_contact"
         android:textAllCaps="false"
         android:textColor="?android:attr/colorAccent"
         android:textSize="15sp" />

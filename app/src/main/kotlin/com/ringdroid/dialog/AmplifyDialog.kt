@@ -3,9 +3,9 @@ package com.ringdroid.dialog
 import android.content.Context
 import android.view.LayoutInflater
 import android.widget.SeekBar
+import com.ringdroid.R
 import com.ringdroid.databinding.DialogAmplifyBinding
 import com.ringdroid.util.createDialog
-import java.util.Locale
 
 /** Lets the user pick an output volume between 10% and the seek bar maximum. */
 internal object AmplifyDialog {
@@ -16,7 +16,9 @@ internal object AmplifyDialog {
         val binding = DialogAmplifyBinding.inflate(LayoutInflater.from(context))
         val current = maxOf(MIN_PERCENT, (currentFactor * PERCENT).toInt())
         binding.amplifySeekbar.progress = current
-        binding.amplifyPercentageText.text = formatPercent(current)
+        binding.amplifyPercentageText.text = formatPercent(context, current)
+        binding.amplifyMinimum.text = formatPercent(context, MIN_PERCENT)
+        binding.amplifyMaximum.text = formatPercent(context, binding.amplifySeekbar.max)
 
         val dialog =
             createDialog(context, binding.root)
@@ -30,7 +32,8 @@ internal object AmplifyDialog {
                     if (progress < MIN_PERCENT) {
                         seekBar.progress = MIN_PERCENT
                     }
-                    binding.amplifyPercentageText.text = formatPercent(maxOf(progress, MIN_PERCENT))
+                    binding.amplifyPercentageText.text =
+                        formatPercent(context, maxOf(progress, MIN_PERCENT))
                 }
 
                 override fun onStartTrackingTouch(seekBar: SeekBar) = Unit
@@ -46,5 +49,6 @@ internal object AmplifyDialog {
         dialog.show()
     }
 
-    private fun formatPercent(percent: Int) = "%d%%".format(Locale.getDefault(), percent)
+    private fun formatPercent(context: Context, percent: Int) =
+        context.getString(R.string.percentage, percent)
 }

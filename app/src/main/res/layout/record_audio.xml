@@ -75,7 +75,7 @@
         android:fontFamily="sans-serif-medium"
         android:fontFeatureSettings="'tnum'"
         android:gravity="center"
-        android:text="@string/recording_initial_time"
+        tools:text="0:00.00"
         android:textColor="@color/text_primary"
         android:textSize="44sp" />
 
