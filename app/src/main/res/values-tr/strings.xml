@@ -2,7 +2,7 @@
 <resources>
     <string name="button_start_record_activity">Yeni Kaydet</string>
     <string name="button_options">Seçenekler</string>
-    <string name="list_is_empty">Ses dosyası bulunamadı. Sistem ses dosyalarını görmek için üç nokta menüsünden “Tüm sesleri göster” seçeneğini etkinleştirin.</string>
+    <string name="list_is_empty">Ses dosyası bulunamadı. Menüden “Tüm Sesleri Göster” seçeneğini deneyin.</string>
 
     <string name="menu_show_all_audio">Tüm Sesleri Göster</string>
     <string name="menu_show_all_audio_subtitle">Sistem ve gizli sesleri dahil et</string>
@@ -52,39 +52,39 @@
     <string name="ringtone_name_label">Ad:</string>
 
     <string name="save_success_message">Kaydedildi!</string>
-    <string name="what_to_do_with_ringtone">Bunu varsayılan zil sesiniz yapın veya bir kişiye atayın?</string>
-    <string name="set_default_notification">Bunu varsayılan bildiriminiz yapın?</string>
+    <string name="what_to_do_with_ringtone">Varsayılan zil sesi yapılsın mı, yoksa bir kişiye mi atansın?</string>
+    <string name="set_default_notification">Varsayılan bildirim yapılsın mı?</string>
     <string name="make_default_ringtone_button">Varsayılan Yap</string>
     <string name="do_nothing_with_ringtone_button">Kapat</string>
     <string name="default_ringtone_success_message">Varsayılan zil sesi değiştirildi</string>
-    <string name="default_notification_success_message">Varsayılan bildirim sesi değiştirildi</string>
-    <string name="success_contact_ringtone">Zil sesi başarıyla atandı:</string>
-    <string name="assign_contact_failed">Zil sesi bu kişiye atanamadı.</string>
+    <string name="default_notification_success_message">Varsayılan bildirim değiştirildi</string>
+    <string name="success_contact_ringtone">Zil sesi atandı:</string>
+    <string name="assign_contact_failed">Zil sesi atanamadı.</string>
     <string name="no_contacts_app">Kişiler uygulaması bulunamadı.</string>
 
     <string name="alert_title_failure">Hata</string>
 
     <string name="read_error">Dosya okuma hatası</string>
     <string name="write_error">Dosya yazma hatası</string>
-    <string name="play_error">Bu medya dosyası oynatılamıyor</string>
+    <string name="play_error">Bu dosya oynatılamıyor</string>
     <string name="record_error">Ses kaydı hatası</string>
-    <string name="too_small_error">Bu kadar küçük bir dosya kaydedilemez, daha uzun yapmayı deneyin.</string>
-    <string name="no_space_error">Bu dosyayı kaydetmek için yeterli alan yok.</string>
-    <string name="bad_extension_error">Üzgünüz, Ringdroid henüz bu türdeki dosyaları düzenleyemiyor</string>
+    <string name="too_small_error">Kaydetmek için çok kısa. Uzatın.</string>
+    <string name="no_space_error">Yeterli depolama alanı yok.</string>
+    <string name="bad_extension_error">Desteklenmeyen dosya türü:</string>
 
-    <string name="required_storage_permission">Ses dosyalarını listelemek için depolama izni gereklidir</string>
-    <string name="required_mic_permission">Ses kaydetmek için mikrofon izni gereklidir</string>
-    <string name="required_system_modify_permission">Zil sesini ayarlamak için sistem ayarlarını değiştirme izni gereklidir</string>
-    <string name="require_contacts_permission">Bir zil sesi atamak için lütfen kişiler iznini etkinleştirin.</string>
+    <string name="required_storage_permission">Sesleri listelemek için depolama izni gerekli</string>
+    <string name="required_mic_permission">Kayıt için mikrofon izni gerekli</string>
+    <string name="required_system_modify_permission">Zil sesi ayarlamak için ayar izni gerekli</string>
+    <string name="require_contacts_permission">Zil sesi atamak için kişiler izni gerekli</string>
 
-    <string name="about_description">MP3, OGG, WAV, M4A, FLAC, Opus, AAC ve AMR ses dosyalarını düzenlemek ve zil sesleri, alarmlar ve bildirimler oluşturmak için Ringdroid\'i kullanın.</string>
+    <string name="about_description">Ses dosyalarını keserek zil sesleri, alarmlar ve bildirimler oluşturun.</string>
     <string name="about_tips_title">İpuçları:</string>
-    <string name="about_tip_play">Oynatmak için dalga formunun herhangi bir yerine dokunun</string>
+    <string name="about_tip_play">Oynatmak için dalga formuna dokunun</string>
     <string name="about_tip_markers">İşaretçileri ayarlamak için oynatılırken Başlangıç/Bitiş\'e dokunun</string>
     <string name="about_developers_title">Geliştiriciler:</string>
     <string name="about_graphics_title">Grafikler:</string>
     <string name="about_support_title">Destek:</string>
     <string name="about_enhancements_title">Geliştirmeler:</string>
-    <string name="about_license">Ringdroid, Apache 2.0 lisansı altında ücretsiz bir yazılımdır.</string>
+    <string name="about_license">Apache 2.0 lisanslı özgür yazılım.</string>
     <string name="about_source_title">Kaynak kodu:</string>
 </resources>

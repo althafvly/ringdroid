@@ -2,7 +2,7 @@
 <resources>
     <string name="button_start_record_activity">Nieuwe opname</string>
     <string name="button_options">Opties</string>
-    <string name="list_is_empty">Geen audiobestanden gevonden. Schakel ‘Alle audio tonen’ in via het menu met drie puntjes om systeemaudiobestanden te bekijken.</string>
+    <string name="list_is_empty">Geen audiobestanden gevonden. Probeer ‘Toon alle audio’ in het menu.</string>
 
     <string name="menu_show_all_audio">Toon alle audio</string>
     <string name="menu_show_all_audio_subtitle">Systeem- en verborgen audio opnemen</string>
@@ -52,39 +52,39 @@
     <string name="ringtone_name_label">Naam:</string>
 
     <string name="save_success_message">Opgeslagen!</string>
-    <string name="what_to_do_with_ringtone">Dit uw standaardbeltoon maken of toewijzen aan een contactpersoon?</string>
-    <string name="set_default_notification">Dit uw standaardmelding maken?</string>
+    <string name="what_to_do_with_ringtone">Instellen als standaardbeltoon of toewijzen aan een contact?</string>
+    <string name="set_default_notification">Instellen als standaardmelding?</string>
     <string name="make_default_ringtone_button">Maak Standaard</string>
     <string name="do_nothing_with_ringtone_button">Sluiten</string>
     <string name="default_ringtone_success_message">Standaardbeltoon gewijzigd</string>
-    <string name="default_notification_success_message">Standaardmeldingsgeluid gewijzigd</string>
-    <string name="success_contact_ringtone">Beltoon succesvol toegewezen aan:</string>
-    <string name="assign_contact_failed">Kan de beltoon niet aan dit contact toewijzen.</string>
+    <string name="default_notification_success_message">Standaardmelding gewijzigd</string>
+    <string name="success_contact_ringtone">Beltoon toegewezen aan:</string>
+    <string name="assign_contact_failed">Kan de beltoon niet toewijzen.</string>
     <string name="no_contacts_app">Geen contacten-app gevonden.</string>
 
     <string name="alert_title_failure">Fout</string>
 
     <string name="read_error">Fout bij het lezen van het bestand</string>
     <string name="write_error">Fout bij het schrijven van het bestand</string>
-    <string name="play_error">Kan dit mediabestand niet afspelen</string>
+    <string name="play_error">Kan dit bestand niet afspelen</string>
     <string name="record_error">Fout bij het opnemen van audio</string>
-    <string name="too_small_error">Kan zo\'n klein bestand niet opslaan, probeer het langer te maken.</string>
-    <string name="no_space_error">Er is niet genoeg ruimte om dit bestand op te slaan.</string>
-    <string name="bad_extension_error">Sorry, Ringdroid is nog niet in staat om bestanden van het type</string>
+    <string name="too_small_error">Te kort om op te slaan. Maak het langer.</string>
+    <string name="no_space_error">Onvoldoende opslagruimte.</string>
+    <string name="bad_extension_error">Niet-ondersteund bestandstype:</string>
 
-    <string name="required_storage_permission">Opslagtoestemming vereist om audiobestanden weer te geven</string>
-    <string name="required_mic_permission">Microfoon toestemming vereist om audio op te nemen</string>
-    <string name="required_system_modify_permission">Toestemming om systeeminstellingen te wijzigen is vereist om de beltoon in te stellen</string>
-    <string name="require_contacts_permission">Schakel de contacten toestemming in om een beltoon toe te wijzen.</string>
+    <string name="required_storage_permission">Opslagtoestemming nodig om audio te tonen</string>
+    <string name="required_mic_permission">Microfoontoestemming nodig om op te nemen</string>
+    <string name="required_system_modify_permission">Instellingentoestemming nodig om beltonen in te stellen</string>
+    <string name="require_contacts_permission">Contacttoestemming nodig om beltonen toe te wijzen</string>
 
-    <string name="about_description">Gebruik Ringdroid om MP3-, OGG-, WAV-, M4A-, FLAC-, Opus-, AAC- en AMR-audiobestanden te bewerken en beltonen, alarmen en meldingen te maken.</string>
+    <string name="about_description">Knip audiobestanden tot beltonen, alarmen en meldingen.</string>
     <string name="about_tips_title">Tips:</string>
-    <string name="about_tip_play">Tik ergens op de golfvorm om af te spelen</string>
+    <string name="about_tip_play">Tik op de golfvorm om af te spelen</string>
     <string name="about_tip_markers">Tik op Start/Einde tijdens het afspelen om markeringen in te stellen</string>
     <string name="about_developers_title">Ontwikkelaars:</string>
     <string name="about_graphics_title">Grafisch:</string>
     <string name="about_support_title">Ondersteuning:</string>
     <string name="about_enhancements_title">Verbeteringen:</string>
-    <string name="about_license">Ringdroid is gratis software onder Apache 2.0.</string>
+    <string name="about_license">Vrije software onder Apache 2.0.</string>
     <string name="about_source_title">Broncode:</string>
 </resources>

@@ -2,7 +2,7 @@
 <resources>
     <string name="button_start_record_activity">Neu aufnehmen</string>
     <string name="button_options">Optionen</string>
-    <string name="list_is_empty">Keine Audiodateien gefunden. Aktivieren Sie „Alle Audiodateien anzeigen“ über das Drei-Punkte-Menü, um Systemaudiodateien anzuzeigen.</string>
+    <string name="list_is_empty">Keine Audiodateien gefunden. Versuchen Sie „Alle Audiodateien anzeigen“ im Menü.</string>
 
     <string name="menu_show_all_audio">Alle Audiodateien anzeigen</string>
     <string name="menu_show_all_audio_subtitle">System- und versteckte Audiodateien einbeziehen</string>
@@ -57,34 +57,34 @@
     <string name="make_default_ringtone_button">Als Standard festlegen</string>
     <string name="do_nothing_with_ringtone_button">Schließen</string>
     <string name="default_ringtone_success_message">Standard-Klingelton geändert</string>
-    <string name="default_notification_success_message">Standard-Benachrichtigungston geändert</string>
-    <string name="success_contact_ringtone">Klingelton erfolgreich zugewiesen an:</string>
-    <string name="assign_contact_failed">Klingelton konnte diesem Kontakt nicht zugewiesen werden.</string>
+    <string name="default_notification_success_message">Standard-Benachrichtigung geändert</string>
+    <string name="success_contact_ringtone">Klingelton zugewiesen an:</string>
+    <string name="assign_contact_failed">Klingelton konnte nicht zugewiesen werden.</string>
     <string name="no_contacts_app">Keine Kontakte-App gefunden.</string>
 
     <string name="alert_title_failure">Fehler</string>
 
     <string name="read_error">Fehler beim Lesen der Datei</string>
     <string name="write_error">Fehler beim Schreiben der Datei</string>
-    <string name="play_error">Diese Mediendatei kann nicht abgespielt werden</string>
+    <string name="play_error">Datei kann nicht abgespielt werden</string>
     <string name="record_error">Fehler bei der Audioaufnahme</string>
-    <string name="too_small_error">Datei ist zu klein zum Speichern, versuchen Sie, sie zu verlängern.</string>
-    <string name="no_space_error">Es ist nicht genug Speicherplatz zum Speichern dieser Datei vorhanden.</string>
-    <string name="bad_extension_error">Entschuldigung, Ringdroid kann Dateien dieses Typs noch nicht bearbeiten</string>
+    <string name="too_small_error">Zu kurz zum Speichern. Bitte verlängern.</string>
+    <string name="no_space_error">Nicht genug Speicherplatz.</string>
+    <string name="bad_extension_error">Nicht unterstützter Dateityp:</string>
 
-    <string name="required_storage_permission">Speicherberechtigung erforderlich, um Audiodateien aufzulisten</string>
-    <string name="required_mic_permission">Mikrofonberechtigung zur Audioaufnahme erforderlich</string>
-    <string name="required_system_modify_permission">Berechtigung zum Ändern der Systemeinstellungen ist erforderlich, um den Klingelton festzulegen</string>
-    <string name="require_contacts_permission">Bitte aktivieren Sie die Kontaktberechtigung, um einen Klingelton zuzuweisen.</string>
+    <string name="required_storage_permission">Speicherberechtigung zum Auflisten von Audio nötig</string>
+    <string name="required_mic_permission">Mikrofonberechtigung zum Aufnehmen nötig</string>
+    <string name="required_system_modify_permission">Einstellungsberechtigung zum Festlegen von Klingeltönen nötig</string>
+    <string name="require_contacts_permission">Kontaktberechtigung zum Zuweisen von Klingeltönen nötig</string>
 
-    <string name="about_description">Verwenden Sie Ringdroid, um MP3-, OGG-, WAV-, M4A-, FLAC-, Opus-, AAC- und AMR-Audiodateien zu bearbeiten und Klingeltöne, Alarme und Benachrichtigungen zu erstellen.</string>
+    <string name="about_description">Audiodateien zu Klingeltönen, Weckern und Benachrichtigungen schneiden.</string>
     <string name="about_tips_title">Tipps:</string>
-    <string name="about_tip_play">Tippen Sie zum Abspielen auf eine beliebige Stelle in der Wellenform</string>
+    <string name="about_tip_play">Zum Abspielen auf die Wellenform tippen</string>
     <string name="about_tip_markers">Tippen Sie während der Wiedergabe auf Start/Ende, um Markierungen zu setzen</string>
     <string name="about_developers_title">Entwickler:</string>
     <string name="about_graphics_title">Grafik:</string>
     <string name="about_support_title">Support:</string>
     <string name="about_enhancements_title">Verbesserungen:</string>
-    <string name="about_license">Ringdroid ist freie Software unter Apache 2.0.</string>
+    <string name="about_license">Freie Software unter Apache 2.0.</string>
     <string name="about_source_title">Quellcode:</string>
 </resources>

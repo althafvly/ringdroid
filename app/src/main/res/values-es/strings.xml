@@ -2,7 +2,7 @@
 <resources>
     <string name="button_start_record_activity">Grabar Nuevo</string>
     <string name="button_options">Opciones</string>
-    <string name="list_is_empty">No se encontraron archivos de audio. Habilita “Mostrar todo el audio” desde el menú de tres puntos para ver los archivos de audio del sistema.</string>
+    <string name="list_is_empty">No se encontraron archivos de audio. Prueba “Mostrar todo el audio” en el menú.</string>
 
     <string name="menu_show_all_audio">Mostrar todo el audio</string>
     <string name="menu_show_all_audio_subtitle">Incluir audios del sistema y ocultos</string>
@@ -52,39 +52,39 @@
     <string name="ringtone_name_label">Nombre:</string>
 
     <string name="save_success_message">¡Guardado!</string>
-    <string name="what_to_do_with_ringtone">¿Establecerlo como su tono de llamada predeterminado o asignarlo a un contacto?</string>
-    <string name="set_default_notification">¿Establecerlo como su notificación predeterminada?</string>
+    <string name="what_to_do_with_ringtone">¿Establecer como tono predeterminado o asignar a un contacto?</string>
+    <string name="set_default_notification">¿Establecer como notificación predeterminada?</string>
     <string name="make_default_ringtone_button">Establecer Predeterminado</string>
     <string name="do_nothing_with_ringtone_button">Cerrar</string>
     <string name="default_ringtone_success_message">Tono de llamada predeterminado cambiado</string>
-    <string name="default_notification_success_message">Sonido de notificación predeterminado cambiado</string>
-    <string name="success_contact_ringtone">Tono de llamada asignado exitosamente a:</string>
-    <string name="assign_contact_failed">No se pudo asignar el tono a este contacto.</string>
+    <string name="default_notification_success_message">Notificación predeterminada cambiada</string>
+    <string name="success_contact_ringtone">Tono asignado a:</string>
+    <string name="assign_contact_failed">No se pudo asignar el tono.</string>
     <string name="no_contacts_app">No se encontró ninguna aplicación de contactos.</string>
 
     <string name="alert_title_failure">Error</string>
 
     <string name="read_error">Error al leer el archivo</string>
     <string name="write_error">Error al escribir el archivo</string>
-    <string name="play_error">No se puede reproducir este archivo multimedia</string>
+    <string name="play_error">No se puede reproducir este archivo</string>
     <string name="record_error">Error al grabar audio</string>
-    <string name="too_small_error">No se puede guardar un archivo tan pequeño, intente hacerlo más largo.</string>
-    <string name="no_space_error">No hay suficiente espacio para guardar este archivo.</string>
-    <string name="bad_extension_error">Lo sentimos, Ringdroid aún no puede editar archivos del tipo</string>
+    <string name="too_small_error">Demasiado corto para guardar. Hazlo más largo.</string>
+    <string name="no_space_error">No hay suficiente espacio.</string>
+    <string name="bad_extension_error">Tipo de archivo no compatible:</string>
 
-    <string name="required_storage_permission">Se requiere permiso de almacenamiento para listar archivos de audio</string>
-    <string name="required_mic_permission">Se requiere permiso de micrófono para grabar audio</string>
-    <string name="required_system_modify_permission">Se requiere el permiso de modificar la configuración del sistema para establecer el tono de llamada</string>
-    <string name="require_contacts_permission">Por favor, habilite el permiso de contactos para asignar un tono de llamada.</string>
+    <string name="required_storage_permission">Se necesita permiso de almacenamiento para listar audio</string>
+    <string name="required_mic_permission">Se necesita permiso de micrófono para grabar</string>
+    <string name="required_system_modify_permission">Se necesita permiso de ajustes para establecer tonos</string>
+    <string name="require_contacts_permission">Se necesita permiso de contactos para asignar tonos</string>
 
-    <string name="about_description">Use Ringdroid para editar archivos de audio MP3, OGG, WAV, M4A, FLAC, Opus, AAC y AMR y crear tonos de llamada, alarmas y notificaciones.</string>
+    <string name="about_description">Corta archivos de audio para crear tonos, alarmas y notificaciones.</string>
     <string name="about_tips_title">Consejos:</string>
-    <string name="about_tip_play">Toque en cualquier lugar de la forma de onda para reproducir</string>
+    <string name="about_tip_play">Toca la forma de onda para reproducir</string>
     <string name="about_tip_markers">Toque Inicio/Fin mientras se reproduce para establecer marcadores</string>
     <string name="about_developers_title">Desarrolladores:</string>
     <string name="about_graphics_title">Gráficos:</string>
     <string name="about_support_title">Soporte:</string>
     <string name="about_enhancements_title">Mejoras:</string>
-    <string name="about_license">Ringdroid es software libre bajo Apache 2.0.</string>
+    <string name="about_license">Software libre bajo Apache 2.0.</string>
     <string name="about_source_title">Código fuente:</string>
 </resources>

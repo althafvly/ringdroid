@@ -2,7 +2,7 @@
 <resources>
     <string name="button_start_record_activity">Записать новый</string>
     <string name="button_options">Настройки</string>
-    <string name="list_is_empty">Аудиофайлы не найдены. Включите «Показать все аудио» в меню с тремя точками, чтобы просмотреть системные аудиофайлы.</string>
+    <string name="list_is_empty">Аудиофайлы не найдены. Попробуйте «Показать все аудио» в меню.</string>
 
     <string name="menu_show_all_audio">Показать все аудио</string>
     <string name="menu_show_all_audio_subtitle">Включить системные и скрытые аудио</string>
@@ -52,39 +52,39 @@
     <string name="ringtone_name_label">Имя:</string>
 
     <string name="save_success_message">Сохранено!</string>
-    <string name="what_to_do_with_ringtone">Сделать это стандартным рингтоном или назначить контакту?</string>
-    <string name="set_default_notification">Сделать это стандартным уведомлением?</string>
+    <string name="what_to_do_with_ringtone">Сделать стандартным рингтоном или назначить контакту?</string>
+    <string name="set_default_notification">Сделать стандартным уведомлением?</string>
     <string name="make_default_ringtone_button">Сделать стандартным</string>
     <string name="do_nothing_with_ringtone_button">Закрыть</string>
     <string name="default_ringtone_success_message">Стандартный рингтон изменен</string>
-    <string name="default_notification_success_message">Стандартный звук уведомления изменен</string>
-    <string name="success_contact_ringtone">Рингтон успешно назначен контакту:</string>
-    <string name="assign_contact_failed">Не удалось назначить мелодию этому контакту.</string>
+    <string name="default_notification_success_message">Стандартное уведомление изменено</string>
+    <string name="success_contact_ringtone">Рингтон назначен:</string>
+    <string name="assign_contact_failed">Не удалось назначить рингтон.</string>
     <string name="no_contacts_app">Приложение «Контакты» не найдено.</string>
 
     <string name="alert_title_failure">Ошибка</string>
 
     <string name="read_error">Ошибка чтения файла</string>
     <string name="write_error">Ошибка записи файла</string>
-    <string name="play_error">Не удалось воспроизвести этот медиафайл</string>
+    <string name="play_error">Не удаётся воспроизвести файл</string>
     <string name="record_error">Ошибка записи аудио</string>
-    <string name="too_small_error">Невозможно сохранить такой маленький файл, попробуйте сделать его длиннее.</string>
-    <string name="no_space_error">Недостаточно места для сохранения этого файла.</string>
-    <string name="bad_extension_error">К сожалению, Ringdroid еще не может редактировать файлы типа</string>
+    <string name="too_small_error">Слишком коротко для сохранения. Сделайте длиннее.</string>
+    <string name="no_space_error">Недостаточно места в хранилище.</string>
+    <string name="bad_extension_error">Неподдерживаемый тип файла:</string>
 
-    <string name="required_storage_permission">Требуется разрешение на хранение для отображения списка аудиофайлов</string>
-    <string name="required_mic_permission">Требуется разрешение микрофона для записи аудио</string>
-    <string name="required_system_modify_permission">Требуется разрешение на изменение системных настроек для установки рингтона</string>
-    <string name="require_contacts_permission">Пожалуйста, включите разрешение контактов, чтобы назначить рингтон.</string>
+    <string name="required_storage_permission">Нужно разрешение на хранилище для списка аудио</string>
+    <string name="required_mic_permission">Нужно разрешение на микрофон для записи</string>
+    <string name="required_system_modify_permission">Нужно разрешение на изменение настроек для установки рингтонов</string>
+    <string name="require_contacts_permission">Нужно разрешение на контакты для назначения рингтонов</string>
 
-    <string name="about_description">Используйте Ringdroid для редактирования аудиофайлов MP3, OGG, WAV, M4A, FLAC, Opus, AAC и AMR и создания рингтонов, будильников и уведомлений.</string>
+    <string name="about_description">Обрезайте аудиофайлы, создавая рингтоны, будильники и уведомления.</string>
     <string name="about_tips_title">Советы:</string>
-    <string name="about_tip_play">Нажмите в любом месте на форму волны, чтобы воспроизвести</string>
+    <string name="about_tip_play">Нажмите на волну для воспроизведения</string>
     <string name="about_tip_markers">Нажмите Начало/Конец во время воспроизведения, чтобы установить маркеры</string>
     <string name="about_developers_title">Разработчики:</string>
     <string name="about_graphics_title">Графика:</string>
     <string name="about_support_title">Поддержка:</string>
     <string name="about_enhancements_title">Улучшения:</string>
-    <string name="about_license">Ringdroid — это бесплатное программное обеспечение под лицензией Apache 2.0.</string>
+    <string name="about_license">Свободное ПО под лицензией Apache 2.0.</string>
     <string name="about_source_title">Исходный код:</string>
 </resources>

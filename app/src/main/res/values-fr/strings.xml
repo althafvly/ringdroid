@@ -2,7 +2,7 @@
 <resources>
     <string name="button_start_record_activity">Enregistrer Nouveau</string>
     <string name="button_options">Options</string>
-    <string name="list_is_empty">Aucun fichier audio trouvé. Activez « Afficher tous les fichiers audio » depuis le menu à trois points pour voir les fichiers audio du système.</string>
+    <string name="list_is_empty">Aucun fichier audio trouvé. Essayez « Afficher tous les fichiers audio » dans le menu.</string>
 
     <string name="menu_show_all_audio">Afficher tous les fichiers audio</string>
     <string name="menu_show_all_audio_subtitle">Inclure les fichiers audio système et masqués</string>
@@ -52,39 +52,39 @@
     <string name="ringtone_name_label">Nom:</string>
 
     <string name="save_success_message">Enregistré!</string>
-    <string name="what_to_do_with_ringtone">Voulez-vous en faire votre sonnerie par défaut ou l\'attribuer à un contact?</string>
-    <string name="set_default_notification">Voulez-vous en faire votre notification par défaut?</string>
+    <string name="what_to_do_with_ringtone">Définir comme sonnerie par défaut ou attribuer à un contact?</string>
+    <string name="set_default_notification">Définir comme notification par défaut?</string>
     <string name="make_default_ringtone_button">Définir par Défaut</string>
     <string name="do_nothing_with_ringtone_button">Fermer</string>
     <string name="default_ringtone_success_message">Sonnerie par défaut changée</string>
-    <string name="default_notification_success_message">Son de notification par défaut changé</string>
-    <string name="success_contact_ringtone">Sonnerie attribuée avec succès à:</string>
-    <string name="assign_contact_failed">Impossible d\'attribuer la sonnerie à ce contact.</string>
+    <string name="default_notification_success_message">Notification par défaut modifiée</string>
+    <string name="success_contact_ringtone">Sonnerie attribuée à:</string>
+    <string name="assign_contact_failed">Impossible d\'attribuer la sonnerie.</string>
     <string name="no_contacts_app">Aucune application de contacts trouvée.</string>
 
     <string name="alert_title_failure">Erreur</string>
 
     <string name="read_error">Erreur de lecture du fichier</string>
     <string name="write_error">Erreur d\'écriture du fichier</string>
-    <string name="play_error">Impossible de lire ce fichier multimédia</string>
+    <string name="play_error">Impossible de lire ce fichier</string>
     <string name="record_error">Erreur lors de l\'enregistrement audio</string>
-    <string name="too_small_error">Impossible d\'enregistrer un fichier aussi petit, essayez de le rendre plus long.</string>
-    <string name="no_space_error">Il n\'y a pas assez d\'espace pour enregistrer ce fichier.</string>
-    <string name="bad_extension_error">Désolé, Ringdroid n\'est pas encore capable de modifier les fichiers de type</string>
+    <string name="too_small_error">Trop court pour être enregistré. Allongez-le.</string>
+    <string name="no_space_error">Espace de stockage insuffisant.</string>
+    <string name="bad_extension_error">Type de fichier non pris en charge:</string>
 
-    <string name="required_storage_permission">Autorisation de stockage requise pour lister les fichiers audio</string>
-    <string name="required_mic_permission">Autorisation du microphone requise pour enregistrer l\'audio</string>
-    <string name="required_system_modify_permission">L\'autorisation de modification des paramètres système est requise pour définir la sonnerie</string>
-    <string name="require_contacts_permission">Veuillez activer l\'autorisation des contacts pour attribuer une sonnerie.</string>
+    <string name="required_storage_permission">Autorisation de stockage requise pour lister l\'audio</string>
+    <string name="required_mic_permission">Autorisation du micro requise pour enregistrer</string>
+    <string name="required_system_modify_permission">Autorisation des paramètres requise pour définir les sonneries</string>
+    <string name="require_contacts_permission">Autorisation des contacts requise pour attribuer les sonneries</string>
 
-    <string name="about_description">Utilisez Ringdroid pour éditer des fichiers audio MP3, OGG, WAV, M4A, FLAC, Opus, AAC et AMR et créer des sonneries, des alarmes et des notifications.</string>
+    <string name="about_description">Découpez des fichiers audio en sonneries, alarmes et notifications.</string>
     <string name="about_tips_title">Conseils:</string>
-    <string name="about_tip_play">Appuyez n\'importe où sur la forme d\'onde pour lire</string>
+    <string name="about_tip_play">Touchez la forme d\'onde pour lire</string>
     <string name="about_tip_markers">Appuyez sur Début/Fin pendant la lecture pour définir des marqueurs</string>
     <string name="about_developers_title">Développeurs:</string>
     <string name="about_graphics_title">Graphismes:</string>
     <string name="about_support_title">Support:</string>
     <string name="about_enhancements_title">Améliorations:</string>
-    <string name="about_license">Ringdroid est un logiciel libre sous Apache 2.0.</string>
+    <string name="about_license">Logiciel libre sous Apache 2.0.</string>
     <string name="about_source_title">Code source:</string>
 </resources>

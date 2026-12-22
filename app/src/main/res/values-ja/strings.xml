@@ -2,7 +2,7 @@
 <resources>
     <string name="button_start_record_activity">新しく録音</string>
     <string name="button_options">オプション</string>
-    <string name="list_is_empty">オーディオファイルが見つかりません。システムのオーディオファイルを表示するには、三点メニューから「すべてのオーディオを表示」を有効にしてください。</string>
+    <string name="list_is_empty">オーディオファイルが見つかりません。メニューの「すべてのオーディオを表示」をお試しください。</string>
 
     <string name="menu_show_all_audio">すべてのオーディオを表示</string>
     <string name="menu_show_all_audio_subtitle">システムと非表示の音声を含める</string>
@@ -52,39 +52,39 @@
     <string name="ringtone_name_label">名前:</string>
 
     <string name="save_success_message">保存しました！</string>
-    <string name="what_to_do_with_ringtone">これをデフォルトの着信音にしますか、それとも連絡先に割り当てますか？</string>
-    <string name="set_default_notification">これをデフォルトの通知にしますか？</string>
+    <string name="what_to_do_with_ringtone">デフォルトの着信音にするか、連絡先に割り当てますか？</string>
+    <string name="set_default_notification">デフォルトの通知にしますか？</string>
     <string name="make_default_ringtone_button">デフォルトにする</string>
     <string name="do_nothing_with_ringtone_button">閉じる</string>
     <string name="default_ringtone_success_message">デフォルトの着信音が変更されました</string>
-    <string name="default_notification_success_message">デフォルトの通知音が変更されました</string>
-    <string name="success_contact_ringtone">着信音が正常に割り当てられました:</string>
-    <string name="assign_contact_failed">この連絡先に着信音を設定できませんでした。</string>
+    <string name="default_notification_success_message">デフォルトの通知を変更しました</string>
+    <string name="success_contact_ringtone">着信音を割り当てました:</string>
+    <string name="assign_contact_failed">着信音を割り当てられませんでした。</string>
     <string name="no_contacts_app">連絡先アプリが見つかりません。</string>
 
     <string name="alert_title_failure">エラー</string>
 
     <string name="read_error">ファイル読み取りエラー</string>
     <string name="write_error">ファイル書き込みエラー</string>
-    <string name="play_error">このメディアファイルを再生できません</string>
+    <string name="play_error">このファイルを再生できません</string>
     <string name="record_error">オーディオ録音エラー</string>
-    <string name="too_small_error">ファイルが小さすぎて保存できません。もっと長くしてみてください。</string>
-    <string name="no_space_error">このファイルを保存するのに十分なスペースがありません。</string>
-    <string name="bad_extension_error">申し訳ありませんが、Ringdroidはまだこの種類のファイルを編集できません</string>
+    <string name="too_small_error">短すぎて保存できません。長くしてください。</string>
+    <string name="no_space_error">ストレージの空き容量が不足しています。</string>
+    <string name="bad_extension_error">未対応のファイル形式:</string>
 
-    <string name="required_storage_permission">オーディオファイルを一覧表示するにはストレージ権限が必要です</string>
-    <string name="required_mic_permission">オーディオを録音するにはマイク権限が必要です</string>
-    <string name="required_system_modify_permission">着信音を設定するには、システム設定の変更権限が必要です</string>
-    <string name="require_contacts_permission">着信音を割り当てるには、連絡先権限を有効にしてください。</string>
+    <string name="required_storage_permission">オーディオの一覧表示にはストレージの権限が必要です</string>
+    <string name="required_mic_permission">録音にはマイクの権限が必要です</string>
+    <string name="required_system_modify_permission">着信音の設定には設定変更の権限が必要です</string>
+    <string name="require_contacts_permission">着信音の割り当てには連絡先の権限が必要です</string>
 
-    <string name="about_description">Ringdroidを使用して、MP3、OGG、WAV、M4A、FLAC、Opus、AAC、AMRオーディオファイルを編集し、着信音、アラーム、通知を作成します。</string>
+    <string name="about_description">音声ファイルをカットして着信音、アラーム、通知を作成します。</string>
     <string name="about_tips_title">ヒント:</string>
-    <string name="about_tip_play">波形の任意の場所をタップして再生します</string>
+    <string name="about_tip_play">波形をタップして再生</string>
     <string name="about_tip_markers">再生中に開始/終了をタップしてマーカーを設定します</string>
     <string name="about_developers_title">開発者:</string>
     <string name="about_graphics_title">グラフィック:</string>
     <string name="about_support_title">サポート:</string>
     <string name="about_enhancements_title">機能強化:</string>
-    <string name="about_license">RingdroidはApache 2.0に基づくフリーソフトウェアです。</string>
+    <string name="about_license">Apache 2.0 のフリーソフトウェアです。</string>
     <string name="about_source_title">ソースコード:</string>
 </resources>

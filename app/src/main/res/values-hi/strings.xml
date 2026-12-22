@@ -2,7 +2,7 @@
 <resources>
     <string name="button_start_record_activity">नया रिकॉर्ड करें</string>
     <string name="button_options">विकल्प</string>
-    <string name="list_is_empty">कोई ऑडियो फ़ाइल नहीं मिली। सिस्टम की ऑडियो फ़ाइलें देखने के लिए तीन-डॉट मेनू से “सभी ऑडियो दिखाएँ” सक्षम करें।</string>
+    <string name="list_is_empty">कोई ऑडियो फ़ाइल नहीं मिली। मेनू में “सभी ऑडियो दिखाएँ” आज़माएं।</string>
 
     <string name="menu_show_all_audio">सभी ऑडियो दिखाएँ</string>
     <string name="menu_show_all_audio_subtitle">सिस्टम और छिपे हुए ऑडियो शामिल करें</string>
@@ -52,39 +52,39 @@
     <string name="ringtone_name_label">नाम:</string>
 
     <string name="save_success_message">सहेज लिया गया!</string>
-    <string name="what_to_do_with_ringtone">क्या इसे अपना डिफ़ॉल्ट रिंगटोन बनाना है या किसी संपर्क को असाइन करना है?</string>
-    <string name="set_default_notification">क्या इसे अपनी डिफ़ॉल्ट अधिसूचना बनाना है?</string>
+    <string name="what_to_do_with_ringtone">डिफ़ॉल्ट रिंगटोन बनाएं या किसी संपर्क को असाइन करें?</string>
+    <string name="set_default_notification">डिफ़ॉल्ट अधिसूचना बनाएं?</string>
     <string name="make_default_ringtone_button">डिफ़ॉल्ट बनाएं</string>
     <string name="do_nothing_with_ringtone_button">बंद करें</string>
     <string name="default_ringtone_success_message">डिफ़ॉल्ट रिंगटोन बदल दिया गया</string>
-    <string name="default_notification_success_message">डिफ़ॉल्ट अधिसूचना ध्वनि बदल दी गई</string>
-    <string name="success_contact_ringtone">रिंगटोन सफलतापूर्वक असाइन किया गया:</string>
-    <string name="assign_contact_failed">इस संपर्क को रिंगटोन असाइन नहीं की जा सकी।</string>
+    <string name="default_notification_success_message">डिफ़ॉल्ट अधिसूचना बदली गई</string>
+    <string name="success_contact_ringtone">रिंगटोन असाइन की गई:</string>
+    <string name="assign_contact_failed">रिंगटोन असाइन नहीं हो सकी।</string>
     <string name="no_contacts_app">कोई संपर्क ऐप नहीं मिला।</string>
 
     <string name="alert_title_failure">त्रुटि</string>
 
     <string name="read_error">फ़ाइल पढ़ने में त्रुटि</string>
     <string name="write_error">फ़ाइल लिखने में त्रुटि</string>
-    <string name="play_error">इस मीडिया फ़ाइल को चलाने में असमर्थ</string>
+    <string name="play_error">यह फ़ाइल नहीं चल सकती</string>
     <string name="record_error">ऑडियो रिकॉर्ड करने में त्रुटि</string>
-    <string name="too_small_error">इतनी छोटी फ़ाइल को सहेजा नहीं जा सकता, इसे लंबा करने का प्रयास करें।</string>
-    <string name="no_space_error">इस फ़ाइल को सहेजने के लिए पर्याप्त जगह नहीं है।</string>
-    <string name="bad_extension_error">क्षमा करें, Ringdroid अभी इस प्रकार की फ़ाइलों को संपादित करने में सक्षम नहीं है</string>
+    <string name="too_small_error">सहेजने के लिए बहुत छोटा है। इसे लंबा करें।</string>
+    <string name="no_space_error">पर्याप्त स्टोरेज नहीं है।</string>
+    <string name="bad_extension_error">असमर्थित फ़ाइल प्रकार:</string>
 
-    <string name="required_storage_permission">ऑडियो फ़ाइलों को सूचीबद्ध करने के लिए भंडारण अनुमति आवश्यक है</string>
-    <string name="required_mic_permission">ऑडियो रिकॉर्ड करने के लिए माइक्रोफ़ोन अनुमति आवश्यक है</string>
-    <string name="required_system_modify_permission">रिंगटोन सेट करने के लिए सिस्टम सेटिंग्स को संशोधित करने की अनुमति आवश्यक है</string>
-    <string name="require_contacts_permission">रिंगटोन असाइन करने के लिए कृपया संपर्क अनुमति सक्षम करें।</string>
+    <string name="required_storage_permission">ऑडियो सूची के लिए स्टोरेज अनुमति आवश्यक है</string>
+    <string name="required_mic_permission">रिकॉर्ड करने के लिए माइक्रोफ़ोन अनुमति आवश्यक है</string>
+    <string name="required_system_modify_permission">रिंगटोन सेट करने के लिए सेटिंग्स अनुमति आवश्यक है</string>
+    <string name="require_contacts_permission">रिंगटोन असाइन करने के लिए संपर्क अनुमति आवश्यक है</string>
 
-    <string name="about_description">MP3, OGG, WAV, M4A, FLAC, Opus, AAC, और AMR ऑडियो फ़ाइलों को संपादित करने और रिंगटोन, अलार्म और सूचनाएं बनाने के लिए Ringdroid का उपयोग करें।</string>
+    <string name="about_description">ऑडियो फ़ाइलों को काटकर रिंगटोन, अलार्म और सूचनाएं बनाएं।</string>
     <string name="about_tips_title">टिप्स:</string>
-    <string name="about_tip_play">चलाने के लिए वेवफॉर्म पर कहीं भी टैप करें</string>
+    <string name="about_tip_play">चलाने के लिए वेवफ़ॉर्म पर टैप करें</string>
     <string name="about_tip_markers">मार्कर सेट करने के लिए चलाने के दौरान शुरुआत/समाप्ति पर टैप करें</string>
     <string name="about_developers_title">डेवलपर्स:</string>
     <string name="about_graphics_title">ग्राफिक्स:</string>
     <string name="about_support_title">समर्थन:</string>
     <string name="about_enhancements_title">सुधार:</string>
-    <string name="about_license">Ringdroid Apache 2.0 के तहत एक मुफ्त सॉफ्टवेयर है।</string>
+    <string name="about_license">Apache 2.0 के तहत मुफ़्त सॉफ़्टवेयर।</string>
     <string name="about_source_title">स्रोत कोड:</string>
 </resources>

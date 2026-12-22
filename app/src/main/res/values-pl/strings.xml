@@ -2,7 +2,7 @@
 <resources>
     <string name="button_start_record_activity">Nagraj nowy</string>
     <string name="button_options">Opcje</string>
-    <string name="list_is_empty">Nie znaleziono plików audio. Włącz „Pokaż wszystkie pliki audio” z menu trzech kropek, aby wyświetlić systemowe pliki audio.</string>
+    <string name="list_is_empty">Nie znaleziono plików audio. Spróbuj „Pokaż wszystkie pliki audio” w menu.</string>
 
     <string name="menu_show_all_audio">Pokaż wszystkie pliki audio</string>
     <string name="menu_show_all_audio_subtitle">Uwzględnij dźwięki systemowe i ukryte</string>
@@ -57,34 +57,34 @@
     <string name="make_default_ringtone_button">Ustaw domyślny</string>
     <string name="do_nothing_with_ringtone_button">Zamknij</string>
     <string name="default_ringtone_success_message">Zmieniono domyślny dzwonek</string>
-    <string name="default_notification_success_message">Zmieniono domyślny dźwięk powiadomienia</string>
-    <string name="success_contact_ringtone">Dzwonek pomyślnie przypisany do:</string>
-    <string name="assign_contact_failed">Nie udało się przypisać dzwonka do tego kontaktu.</string>
+    <string name="default_notification_success_message">Zmieniono domyślne powiadomienie</string>
+    <string name="success_contact_ringtone">Dzwonek przypisany do:</string>
+    <string name="assign_contact_failed">Nie udało się przypisać dzwonka.</string>
     <string name="no_contacts_app">Nie znaleziono aplikacji kontaktów.</string>
 
     <string name="alert_title_failure">Błąd</string>
 
     <string name="read_error">Błąd odczytu pliku</string>
     <string name="write_error">Błąd zapisu pliku</string>
-    <string name="play_error">Nie można odtworzyć tego pliku multimedialnego</string>
+    <string name="play_error">Nie można odtworzyć tego pliku</string>
     <string name="record_error">Błąd nagrywania audio</string>
-    <string name="too_small_error">Nie można zapisać tak małego pliku, spróbuj go wydłużyć.</string>
-    <string name="no_space_error">Nie ma wystarczająco dużo miejsca, aby zapisać ten plik.</string>
-    <string name="bad_extension_error">Przepraszamy, Ringdroid nie jest jeszcze w stanie edytować plików typu</string>
+    <string name="too_small_error">Za krótki, aby zapisać. Wydłuż go.</string>
+    <string name="no_space_error">Za mało miejsca w pamięci.</string>
+    <string name="bad_extension_error">Nieobsługiwany typ pliku:</string>
 
-    <string name="required_storage_permission">Wymagane uprawnienie do pamięci, aby wyświetlić listę plików audio</string>
-    <string name="required_mic_permission">Wymagane uprawnienie mikrofonu do nagrywania dźwięku</string>
-    <string name="required_system_modify_permission">Wymagane jest uprawnienie do modyfikacji ustawień systemowych, aby ustawić dzwonek</string>
-    <string name="require_contacts_permission">Proszę włączyć uprawnienie do kontaktów, aby przypisać dzwonek.</string>
+    <string name="required_storage_permission">Wymagane uprawnienie do pamięci, aby wyświetlić audio</string>
+    <string name="required_mic_permission">Wymagane uprawnienie do mikrofonu, aby nagrywać</string>
+    <string name="required_system_modify_permission">Wymagane uprawnienie do ustawień, aby ustawiać dzwonki</string>
+    <string name="require_contacts_permission">Wymagane uprawnienie do kontaktów, aby przypisywać dzwonki</string>
 
-    <string name="about_description">Użyj Ringdroid do edycji plików audio MP3, OGG, WAV, M4A, FLAC, Opus, AAC i AMR oraz tworzenia dzwonków, alarmów i powiadomień.</string>
+    <string name="about_description">Przycinaj pliki audio na dzwonki, alarmy i powiadomienia.</string>
     <string name="about_tips_title">Wskazówki:</string>
-    <string name="about_tip_play">Dotknij w dowolnym miejscu na wykresie fali, aby odtworzyć</string>
+    <string name="about_tip_play">Dotknij przebiegu fali, aby odtworzyć</string>
     <string name="about_tip_markers">Dotknij Start/Koniec podczas odtwarzania, aby ustawić znaczniki</string>
     <string name="about_developers_title">Deweloperzy:</string>
     <string name="about_graphics_title">Grafika:</string>
     <string name="about_support_title">Wsparcie:</string>
     <string name="about_enhancements_title">Ulepszenia:</string>
-    <string name="about_license">Ringdroid to darmowe oprogramowanie na licencji Apache 2.0.</string>
+    <string name="about_license">Wolne oprogramowanie na licencji Apache 2.0.</string>
     <string name="about_source_title">Kod źródłowy:</string>
 </resources>

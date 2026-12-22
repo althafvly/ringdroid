@@ -2,7 +2,7 @@
 <resources>
     <string name="button_start_record_activity">تسجيل جديد</string>
     <string name="button_options">خيارات</string>
-    <string name="list_is_empty">لا توجد ملفات صوتية. فعّل خيار "إظهار كل الصوتيات" من قائمة النقاط الثلاث لعرض ملفات النظام الصوتية.</string>
+    <string name="list_is_empty">لا توجد ملفات صوتية. جرّب \"عرض كل الملفات الصوتية\" من القائمة.</string>
 
     <string name="menu_show_all_audio">عرض كل الملفات الصوتية</string>
     <string name="menu_show_all_audio_subtitle">تضمين ملفات الصوت المخفية والنظام</string>
@@ -52,39 +52,39 @@
     <string name="ringtone_name_label">الاسم:</string>
 
     <string name="save_success_message">تم الحفظ!</string>
-    <string name="what_to_do_with_ringtone">هل تريد تعيين هذا كنغمة رنين افتراضية أو تعيينه لجهة اتصال؟</string>
-    <string name="set_default_notification">هل تريد تعيين هذا كإشعار افتراضي؟</string>
+    <string name="what_to_do_with_ringtone">تعيين كنغمة رنين افتراضية أو لجهة اتصال؟</string>
+    <string name="set_default_notification">تعيين كإشعار افتراضي؟</string>
     <string name="make_default_ringtone_button">جعله افتراضياً</string>
     <string name="do_nothing_with_ringtone_button">إغلاق</string>
     <string name="default_ringtone_success_message">تم تغيير نغمة الرنين الافتراضية</string>
-    <string name="default_notification_success_message">تم تغيير صوت الإشعار الافتراضي</string>
-    <string name="success_contact_ringtone">تم تعيين نغمة الرنين بنجاح لـ:</string>
-    <string name="assign_contact_failed">تعذّر تعيين نغمة الرنين لجهة الاتصال هذه.</string>
+    <string name="default_notification_success_message">تم تغيير الإشعار الافتراضي</string>
+    <string name="success_contact_ringtone">تم تعيين نغمة الرنين لـ:</string>
+    <string name="assign_contact_failed">تعذّر تعيين نغمة الرنين.</string>
     <string name="no_contacts_app">لم يتم العثور على تطبيق جهات اتصال.</string>
 
     <string name="alert_title_failure">خطأ</string>
 
     <string name="read_error">خطأ في قراءة الملف</string>
     <string name="write_error">خطأ في كتابة الملف</string>
-    <string name="play_error">تعذر تشغيل ملف الوسائط هذا</string>
+    <string name="play_error">تعذر تشغيل هذا الملف</string>
     <string name="record_error">خطأ في تسجيل الصوت</string>
-    <string name="too_small_error">لا يمكن حفظ ملف بهذا الحجم، حاول جعله أطول.</string>
-    <string name="no_space_error">لا توجد مساحة كافية لحفظ هذا الملف.</string>
-    <string name="bad_extension_error">عذراً، Ringdroid غير قادر بعد على تعديل ملفات من نوع</string>
+    <string name="too_small_error">قصير جداً للحفظ. اجعله أطول.</string>
+    <string name="no_space_error">لا توجد مساحة تخزين كافية.</string>
+    <string name="bad_extension_error">نوع ملف غير مدعوم:</string>
 
-    <string name="required_storage_permission">إذن التخزين مطلوب لعرض ملفات الصوت</string>
-    <string name="required_mic_permission">إذن الميكروفون مطلوب لتسجيل الصوت</string>
-    <string name="required_system_modify_permission">إذن تعديل إعدادات النظام مطلوب لتعيين نغمة الرنين</string>
-    <string name="require_contacts_permission">الرجاء تمكين إذن جهات الاتصال لتعيين نغمة رنين.</string>
+    <string name="required_storage_permission">يلزم إذن التخزين لعرض الملفات الصوتية</string>
+    <string name="required_mic_permission">يلزم إذن الميكروفون للتسجيل</string>
+    <string name="required_system_modify_permission">يلزم إذن الإعدادات لتعيين النغمات</string>
+    <string name="require_contacts_permission">يلزم إذن جهات الاتصال لتعيين النغمات</string>
 
-    <string name="about_description">استخدم Ringdroid لتعديل ملفات الصوت MP3 و OGG و WAV و M4A و FLAC و Opus و AAC و AMR وإنشاء نغمات رنين ومنبهات وإشعارات.</string>
+    <string name="about_description">قص الملفات الصوتية لإنشاء نغمات رنين ومنبهات وإشعارات.</string>
     <string name="about_tips_title">نصائح:</string>
-    <string name="about_tip_play">انقر في أي مكان على شكل الموجة للتشغيل</string>
+    <string name="about_tip_play">انقر على شكل الموجة للتشغيل</string>
     <string name="about_tip_markers">انقر على البداية/النهاية أثناء التشغيل لتعيين العلامات</string>
     <string name="about_developers_title">المطورون:</string>
     <string name="about_graphics_title">الرسومات:</string>
     <string name="about_support_title">الدعم:</string>
     <string name="about_enhancements_title">التحسينات:</string>
-    <string name="about_license">Ringdroid هو برنامج مجاني تحت ترخيص Apache 2.0.</string>
+    <string name="about_license">برنامج مجاني بترخيص Apache 2.0.</string>
     <string name="about_source_title">كود المصدر:</string>
 </resources>

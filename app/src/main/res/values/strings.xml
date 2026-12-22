@@ -24,7 +24,7 @@
     <!-- Audio list screen -->
     <string name="button_start_record_activity">Record New</string>
     <string name="button_options">Options</string>
-    <string name="list_is_empty">No audio files found. Enable ‘Show all audio’ from the three-dot menu to view system audio files</string>
+    <string name="list_is_empty">No audio files found. Try ‘Show All Audio’ in the menu.</string>
 
     <!-- Options menu (three-dot menu on the list screen) -->
     <string name="menu_show_all_audio">Show All Audio</string>
@@ -84,14 +84,14 @@
 
     <!-- After saving: default sound and contact assignment -->
     <string name="save_success_message">Saved!</string>
-    <string name="what_to_do_with_ringtone">Make this your default ringtone or assign it to a contact?</string>
-    <string name="set_default_notification">Make this your default notification?</string>
+    <string name="what_to_do_with_ringtone">Set as default ringtone or assign to a contact?</string>
+    <string name="set_default_notification">Set as default notification?</string>
     <string name="make_default_ringtone_button">Make Default</string>
     <string name="do_nothing_with_ringtone_button">Close</string>
-    <string name="default_ringtone_success_message">Changed default ringtone</string>
-    <string name="default_notification_success_message">Changed default notification sound</string>
-    <string name="success_contact_ringtone">Successfully assigned ringtone to:</string>
-    <string name="assign_contact_failed">Couldn’t assign the ringtone to this contact.</string>
+    <string name="default_ringtone_success_message">Default ringtone changed</string>
+    <string name="default_notification_success_message">Default notification changed</string>
+    <string name="success_contact_ringtone">Ringtone assigned to:</string>
+    <string name="assign_contact_failed">Couldn’t assign the ringtone.</string>
     <string name="no_contacts_app">No contacts app found.</string>
 
     <!-- Alert dialogs -->
@@ -100,22 +100,22 @@
     <!-- Errors -->
     <string name="read_error">Error reading file</string>
     <string name="write_error">Error writing file</string>
-    <string name="play_error">Unable to play this media file</string>
+    <string name="play_error">Can’t play this file</string>
     <string name="record_error">Error recording audio</string>
-    <string name="too_small_error">Can’t save a file that small, try making it longer.</string>
-    <string name="no_space_error">There isn’t enough space to save this file.</string>
-    <string name="bad_extension_error">Sorry, Ringdroid is not yet able to edit files of type</string>
+    <string name="too_small_error">Too short to save. Make it longer.</string>
+    <string name="no_space_error">Not enough storage space.</string>
+    <string name="bad_extension_error">Unsupported file type:</string>
 
     <!-- Permissions -->
-    <string name="required_storage_permission">Storage permission required to list audio files</string>
-    <string name="required_mic_permission">Microphone permission required to record audio</string>
-    <string name="required_system_modify_permission">Modify system settings permission is required to set ringtone</string>
-    <string name="require_contacts_permission">Please enable contacts permission to assign a ringtone.</string>
+    <string name="required_storage_permission">Storage permission needed to list audio</string>
+    <string name="required_mic_permission">Microphone permission needed to record</string>
+    <string name="required_system_modify_permission">Settings permission needed to set ringtones</string>
+    <string name="require_contacts_permission">Contacts permission needed to assign ringtones</string>
 
     <!-- About dialog -->
-    <string name="about_description">Use Ringdroid to edit MP3, OGG, WAV, M4A, FLAC, Opus, AAC, and AMR audio files and create ringtones, alarms, and notifications.</string>
+    <string name="about_description">Cut audio files into ringtones, alarms and notifications.</string>
     <string name="about_tips_title">Tips:</string>
-    <string name="about_tip_play">Tap anywhere on the waveform to play</string>
+    <string name="about_tip_play">Tap the waveform to play</string>
     <string name="about_tip_markers">Tap Start/End while playing to set markers</string>
     <string name="about_developers_title">Developers:</string>
     <string name="about_developers" translatable="false">Dominic Mazzoni\nNicolas Faralli\nalthafvly</string>
@@ -125,7 +125,7 @@
     <string name="about_support_name" translatable="false">Eugene Koh</string>
     <string name="about_enhancements_title">Enhancements:</string>
     <string name="about_enhancements_name" translatable="false">Dan Klufas</string>
-    <string name="about_license">Ringdroid is free software under Apache 2.0.</string>
+    <string name="about_license">Free software under Apache 2.0.</string>
     <string name="about_source_title">Source code:</string>
     <string name="about_source_url" translatable="false">https://github.com/althafvly/ringdroid</string>
 </resources>

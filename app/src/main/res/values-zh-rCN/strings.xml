@@ -2,7 +2,7 @@
 <resources>
     <string name="button_start_record_activity">录制新内容</string>
     <string name="button_options">选项</string>
-    <string name="list_is_empty">未找到音频文件。请在右上角三点菜单中启用“显示所有音频”以查看系统音频文件。</string>
+    <string name="list_is_empty">未找到音频文件。请尝试菜单中的“显示所有音频”。</string>
 
     <string name="menu_show_all_audio">显示所有音频</string>
     <string name="menu_show_all_audio_subtitle">包含系统和隐藏音频</string>
@@ -52,39 +52,39 @@
     <string name="ringtone_name_label">名称:</string>
 
     <string name="save_success_message">已保存!</string>
-    <string name="what_to_do_with_ringtone">将此设为您的默认铃声或分配给联系人？</string>
-    <string name="set_default_notification">将此设为您的默认通知？</string>
+    <string name="what_to_do_with_ringtone">设为默认铃声还是分配给联系人？</string>
+    <string name="set_default_notification">设为默认通知？</string>
     <string name="make_default_ringtone_button">设为默认</string>
     <string name="do_nothing_with_ringtone_button">关闭</string>
     <string name="default_ringtone_success_message">默认铃声已更改</string>
-    <string name="default_notification_success_message">默认通知声音已更改</string>
-    <string name="success_contact_ringtone">成功将铃声分配给:</string>
-    <string name="assign_contact_failed">无法为此联系人设置铃声。</string>
+    <string name="default_notification_success_message">已更改默认通知</string>
+    <string name="success_contact_ringtone">已将铃声分配给:</string>
+    <string name="assign_contact_failed">无法分配铃声。</string>
     <string name="no_contacts_app">未找到通讯录应用。</string>
 
     <string name="alert_title_failure">错误</string>
 
     <string name="read_error">读取文件时出错</string>
     <string name="write_error">写入文件时出错</string>
-    <string name="play_error">无法播放此媒体文件</string>
+    <string name="play_error">无法播放此文件</string>
     <string name="record_error">录制音频时出错</string>
-    <string name="too_small_error">无法保存这么小的文件，请尝试将其加长。</string>
-    <string name="no_space_error">没有足够的空间保存此文件。</string>
-    <string name="bad_extension_error">抱歉，Ringdroid 尚不能编辑此类型文件</string>
+    <string name="too_small_error">太短，无法保存。请加长。</string>
+    <string name="no_space_error">存储空间不足。</string>
+    <string name="bad_extension_error">不支持的文件类型:</string>
 
-    <string name="required_storage_permission">列出音频文件需要存储权限</string>
-    <string name="required_mic_permission">录制音频需要麦克风权限</string>
-    <string name="required_system_modify_permission">设置铃声需要修改系统设置权限</string>
-    <string name="require_contacts_permission">请启用联系人权限以分配铃声。</string>
+    <string name="required_storage_permission">需要存储权限才能列出音频</string>
+    <string name="required_mic_permission">需要麦克风权限才能录音</string>
+    <string name="required_system_modify_permission">需要设置权限才能设置铃声</string>
+    <string name="require_contacts_permission">需要联系人权限才能分配铃声</string>
 
-    <string name="about_description">使用 Ringdroid 编辑 MP3, OGG, WAV, M4A, FLAC, Opus, AAC 和 AMR 音频文件，并创建铃声、闹钟和通知。</string>
+    <string name="about_description">剪辑音频文件，制作铃声、闹钟和通知音。</string>
     <string name="about_tips_title">提示:</string>
-    <string name="about_tip_play">轻触波形图上的任意位置即可播放</string>
+    <string name="about_tip_play">点按波形即可播放</string>
     <string name="about_tip_markers">播放时轻触“开始/结束”设置标记</string>
     <string name="about_developers_title">开发者:</string>
     <string name="about_graphics_title">图形:</string>
     <string name="about_support_title">支持:</string>
     <string name="about_enhancements_title">增强功能:</string>
-    <string name="about_license">Ringdroid 是基于 Apache 2.0 的免费软件。</string>
+    <string name="about_license">基于 Apache 2.0 的自由软件。</string>
     <string name="about_source_title">源代码:</string>
 </resources>

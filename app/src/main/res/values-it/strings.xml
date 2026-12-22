@@ -2,7 +2,7 @@
 <resources>
     <string name="button_start_record_activity">Registra Nuovo</string>
     <string name="button_options">Opzioni</string>
-    <string name="list_is_empty">Nessun file audio trovato. Abilita “Mostra tutti gli audio” dal menu con i tre punti per visualizzare i file audio di sistema.</string>
+    <string name="list_is_empty">Nessun file audio trovato. Prova “Mostra tutti gli audio” nel menu.</string>
 
     <string name="menu_show_all_audio">Mostra tutti gli audio</string>
     <string name="menu_show_all_audio_subtitle">Includi audio di sistema e nascosti</string>
@@ -52,39 +52,39 @@
     <string name="ringtone_name_label">Nome:</string>
 
     <string name="save_success_message">Salvato!</string>
-    <string name="what_to_do_with_ringtone">Vuoi impostarlo come suoneria predefinita o assegnarlo a un contatto?</string>
-    <string name="set_default_notification">Vuoi impostarlo come notifica predefinita?</string>
+    <string name="what_to_do_with_ringtone">Impostare come suoneria predefinita o assegnare a un contatto?</string>
+    <string name="set_default_notification">Impostare come notifica predefinita?</string>
     <string name="make_default_ringtone_button">Imposta come predefinito</string>
     <string name="do_nothing_with_ringtone_button">Chiudi</string>
     <string name="default_ringtone_success_message">Suoneria predefinita cambiata</string>
-    <string name="default_notification_success_message">Suono di notifica predefinito cambiato</string>
-    <string name="success_contact_ringtone">Suoneria assegnata con successo a:</string>
-    <string name="assign_contact_failed">Impossibile assegnare la suoneria a questo contatto.</string>
+    <string name="default_notification_success_message">Notifica predefinita modificata</string>
+    <string name="success_contact_ringtone">Suoneria assegnata a:</string>
+    <string name="assign_contact_failed">Impossibile assegnare la suoneria.</string>
     <string name="no_contacts_app">Nessuna app Contatti trovata.</string>
 
     <string name="alert_title_failure">Errore</string>
 
     <string name="read_error">Errore di lettura del file</string>
     <string name="write_error">Errore di scrittura del file</string>
-    <string name="play_error">Impossibile riprodurre questo file multimediale</string>
+    <string name="play_error">Impossibile riprodurre questo file</string>
     <string name="record_error">Errore durante la registrazione audio</string>
-    <string name="too_small_error">Impossibile salvare un file così piccolo, prova ad allungarlo.</string>
-    <string name="no_space_error">Non c\'è spazio sufficiente per salvare questo file.</string>
-    <string name="bad_extension_error">Spiacenti, Ringdroid non è ancora in grado di modificare file di tipo</string>
+    <string name="too_small_error">Troppo corto per salvarlo. Allungalo.</string>
+    <string name="no_space_error">Spazio di archiviazione insufficiente.</string>
+    <string name="bad_extension_error">Tipo di file non supportato:</string>
 
-    <string name="required_storage_permission">Permesso di archiviazione richiesto per elencare i file audio</string>
-    <string name="required_mic_permission">Permesso microfono richiesto per registrare l\'audio</string>
-    <string name="required_system_modify_permission">Il permesso di modifica delle impostazioni di sistema è richiesto per impostare la suoneria</string>
-    <string name="require_contacts_permission">Si prega di abilitare il permesso dei contatti per assegnare una suoneria.</string>
+    <string name="required_storage_permission">Permesso di archiviazione necessario per elencare l\'audio</string>
+    <string name="required_mic_permission">Permesso del microfono necessario per registrare</string>
+    <string name="required_system_modify_permission">Permesso delle impostazioni necessario per impostare le suonerie</string>
+    <string name="require_contacts_permission">Permesso dei contatti necessario per assegnare le suonerie</string>
 
-    <string name="about_description">Usa Ringdroid per modificare file audio MP3, OGG, WAV, M4A, FLAC, Opus, AAC e AMR e creare suonerie, sveglie e notifiche.</string>
+    <string name="about_description">Taglia file audio per creare suonerie, sveglie e notifiche.</string>
     <string name="about_tips_title">Suggerimenti:</string>
-    <string name="about_tip_play">Tocca un punto qualsiasi della forma d\'onda per riprodurre</string>
+    <string name="about_tip_play">Tocca la forma d\'onda per riprodurre</string>
     <string name="about_tip_markers">Tocca Inizio/Fine durante la riproduzione per impostare i marcatori</string>
     <string name="about_developers_title">Sviluppatori:</string>
     <string name="about_graphics_title">Grafica:</string>
     <string name="about_support_title">Supporto:</string>
     <string name="about_enhancements_title">Miglioramenti:</string>
-    <string name="about_license">Ringdroid è un software libero sotto Apache 2.0.</string>
+    <string name="about_license">Software libero con licenza Apache 2.0.</string>
     <string name="about_source_title">Codice sorgente:</string>
 </resources>
