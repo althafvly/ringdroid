@@ -167,8 +167,7 @@ class RingdroidEditActivity : ComponentActivity() {
         labels.invalidate()
         val seconds = "%.2f".format(Locale.US, sound.numSamples.toDouble() / sound.sampleRate)
         val caption =
-            "${sound.filetype}, ${sound.sampleRate} Hz, ${sound.avgBitrateKbps} kbps, $seconds " +
-                getString(R.string.time_seconds)
+            "${sound.filetype}, ${sound.sampleRate} Hz, ${sound.avgBitrateKbps} kbps, $seconds s"
         binding.info.text = caption
     }
 

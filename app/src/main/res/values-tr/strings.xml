@@ -20,14 +20,12 @@
     <string name="context_menu_delete">Sil</string>
 
     <string name="delete_audio">Sesi Sil</string>
-    <string name="confirm_delete_ringdroid">Emin misiniz?</string>
     <string name="confirm_delete_message">Bu ses dosyası silinsin mi?\n\n“%1$s”</string>
     <string name="delete_failed">Dosya silinemedi</string>
 
     <string name="edit_intent">Düzenle</string>
     <string name="start_label">Başlangıç:</string>
     <string name="end_label">Bitiş:</string>
-    <string name="time_seconds">saniye</string>
     <string name="start_marker">Başlangıç işareti</string>
     <string name="end_marker">Bitiş işareti</string>
     <string name="rewind">Geri sar</string>
@@ -40,17 +38,12 @@
     <string name="menu_reset">Sıfırla</string>
     <string name="menu_amplify">Yükselt</string>
 
-    <string name="amplify_description">Ses düzeyini ayarla</string>
-    <string name="amplify_normal_percentage">100% (Normal)</string>
 
     <string name="progress_dialog_loading">Yükleniyor…</string>
     <string name="progress_dialog_recording">Kaydediliyor…</string>
     <string name="progress_dialog_saving">Kaydediliyor…</string>
     <string name="progress_dialog_stop">Durdur</string>
-    <string name="decoding_audio_samples">Ses örnekleri çözümleniyor…</string>
-    <string name="saving_audio_file">Ses dosyası yazılıyor…</string>
 
-    <string name="file_save_title">Farklı Kaydet:</string>
     <string name="ringtone_type_label">Tür:</string>
     <string name="type_music">Müzik</string>
     <string name="type_alarm">Alarm</string>
@@ -78,14 +71,12 @@
     <string name="too_small_error">Bu kadar küçük bir dosya kaydedilemez, daha uzun yapmayı deneyin.</string>
     <string name="no_space_error">Bu dosyayı kaydetmek için yeterli alan yok.</string>
     <string name="bad_extension_error">Üzgünüz, Ringdroid henüz bu türdeki dosyaları düzenleyemiyor</string>
-    <string name="no_extension_error">Üzgünüz, Ringdroid, .mp3 veya .wav gibi bir uzantısı olmayan bir dosyayı düzenleyemez</string>
 
     <string name="required_storage_permission">Ses dosyalarını listelemek için depolama izni gereklidir</string>
     <string name="required_mic_permission">Ses kaydetmek için mikrofon izni gereklidir</string>
     <string name="required_system_modify_permission">Zil sesini ayarlamak için sistem ayarlarını değiştirme izni gereklidir</string>
     <string name="require_contacts_permission">Bir zil sesi atamak için lütfen kişiler iznini etkinleştirin.</string>
 
-    <string name="about_title">Ringdroid Hakkında</string>
     <string name="about_description">MP3, OGG, WAV, M4A, FLAC, Opus, AAC ve AMR ses dosyalarını düzenlemek ve zil sesleri, alarmlar ve bildirimler oluşturmak için Ringdroid\'i kullanın.</string>
     <string name="about_tips_title">İpuçları:</string>
     <string name="about_tip_play">Oynatmak için dalga formunun herhangi bir yerine dokunun</string>

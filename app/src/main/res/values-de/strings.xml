@@ -20,14 +20,12 @@
     <string name="context_menu_delete">Löschen</string>
 
     <string name="delete_audio">Audio löschen</string>
-    <string name="confirm_delete_ringdroid">Sind Sie sicher?</string>
     <string name="confirm_delete_message">Diese Audiodatei löschen?\n\n„%1$s“</string>
     <string name="delete_failed">Datei konnte nicht gelöscht werden</string>
 
     <string name="edit_intent">Bearbeiten</string>
     <string name="start_label">Start:</string>
     <string name="end_label">Ende:</string>
-    <string name="time_seconds">Sekunden</string>
     <string name="start_marker">Startmarkierung</string>
     <string name="end_marker">Endmarkierung</string>
     <string name="rewind">Zurückspulen</string>
@@ -40,17 +38,12 @@
     <string name="menu_reset">Zurücksetzen</string>
     <string name="menu_amplify">Verstärken</string>
 
-    <string name="amplify_description">Audiolautstärke anpassen</string>
-    <string name="amplify_normal_percentage">100% (Normal)</string>
 
     <string name="progress_dialog_loading">Laden…</string>
     <string name="progress_dialog_recording">Aufnahme…</string>
     <string name="progress_dialog_saving">Speichern…</string>
     <string name="progress_dialog_stop">Stoppen</string>
-    <string name="decoding_audio_samples">Audioproben werden dekodiert…</string>
-    <string name="saving_audio_file">Audiodatei wird geschrieben…</string>
 
-    <string name="file_save_title">Speichern als:</string>
     <string name="ringtone_type_label">Typ:</string>
     <string name="type_music">Musik</string>
     <string name="type_alarm">Alarm</string>
@@ -78,14 +71,12 @@
     <string name="too_small_error">Datei ist zu klein zum Speichern, versuchen Sie, sie zu verlängern.</string>
     <string name="no_space_error">Es ist nicht genug Speicherplatz zum Speichern dieser Datei vorhanden.</string>
     <string name="bad_extension_error">Entschuldigung, Ringdroid kann Dateien dieses Typs noch nicht bearbeiten</string>
-    <string name="no_extension_error">Entschuldigung, Ringdroid kann eine Datei nicht bearbeiten, wenn sie keine Erweiterung wie .mp3 oder .wav hat</string>
 
     <string name="required_storage_permission">Speicherberechtigung erforderlich, um Audiodateien aufzulisten</string>
     <string name="required_mic_permission">Mikrofonberechtigung zur Audioaufnahme erforderlich</string>
     <string name="required_system_modify_permission">Berechtigung zum Ändern der Systemeinstellungen ist erforderlich, um den Klingelton festzulegen</string>
     <string name="require_contacts_permission">Bitte aktivieren Sie die Kontaktberechtigung, um einen Klingelton zuzuweisen.</string>
 
-    <string name="about_title">Über Ringdroid</string>
     <string name="about_description">Verwenden Sie Ringdroid, um MP3-, OGG-, WAV-, M4A-, FLAC-, Opus-, AAC- und AMR-Audiodateien zu bearbeiten und Klingeltöne, Alarme und Benachrichtigungen zu erstellen.</string>
     <string name="about_tips_title">Tipps:</string>
     <string name="about_tip_play">Tippen Sie zum Abspielen auf eine beliebige Stelle in der Wellenform</string>

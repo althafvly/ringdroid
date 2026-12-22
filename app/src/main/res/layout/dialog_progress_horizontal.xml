@@ -50,15 +50,6 @@
         android:layout_height="wrap_content"
         android:layout_marginTop="20dp">
 
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_alignParentStart="true"
-            android:layout_toStartOf="@id/progress_percentage_text"
-            android:fontFamily="sans-serif"
-            android:text="@string/decoding_audio_samples"
-            android:textColor="@color/text_hint"
-            android:textSize="12sp" />
 
         <TextView
             android:id="@+id/progress_percentage_text"

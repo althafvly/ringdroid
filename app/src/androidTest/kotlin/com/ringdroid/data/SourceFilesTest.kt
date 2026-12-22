@@ -75,7 +75,7 @@ class SourceFilesTest {
     @Test
     fun unsupportedFilesExplainWhy() {
         assertEquals(
-            context.getString(R.string.no_extension_error),
+            context.getString(R.string.read_error),
             SourceFiles.unsupportedMessage(context, File("tone")),
         )
         assertEquals(

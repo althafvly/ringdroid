@@ -20,14 +20,12 @@
     <string name="context_menu_delete">Verwijderen</string>
 
     <string name="delete_audio">Audio verwijderen</string>
-    <string name="confirm_delete_ringdroid">Weet u het zeker?</string>
     <string name="confirm_delete_message">Dit audiobestand verwijderen?\n\n“%1$s”</string>
     <string name="delete_failed">Kan bestand niet verwijderen</string>
 
     <string name="edit_intent">Bewerken</string>
     <string name="start_label">Start:</string>
     <string name="end_label">Einde:</string>
-    <string name="time_seconds">seconden</string>
     <string name="start_marker">Startmarkering</string>
     <string name="end_marker">Eindmarkering</string>
     <string name="rewind">Terugspoelen</string>
@@ -40,17 +38,12 @@
     <string name="menu_reset">Herstellen</string>
     <string name="menu_amplify">Versterken</string>
 
-    <string name="amplify_description">Audiovolume aanpassen</string>
-    <string name="amplify_normal_percentage">100% (Normaal)</string>
 
     <string name="progress_dialog_loading">Laden…</string>
     <string name="progress_dialog_recording">Opnemen…</string>
     <string name="progress_dialog_saving">Opslaan…</string>
     <string name="progress_dialog_stop">Stop</string>
-    <string name="decoding_audio_samples">Audiosamples worden gedecodeerd…</string>
-    <string name="saving_audio_file">Audiobestand wordt geschreven…</string>
 
-    <string name="file_save_title">Opslaan als:</string>
     <string name="ringtone_type_label">Type:</string>
     <string name="type_music">Muziek</string>
     <string name="type_alarm">Alarm</string>
@@ -78,14 +71,12 @@
     <string name="too_small_error">Kan zo\'n klein bestand niet opslaan, probeer het langer te maken.</string>
     <string name="no_space_error">Er is niet genoeg ruimte om dit bestand op te slaan.</string>
     <string name="bad_extension_error">Sorry, Ringdroid is nog niet in staat om bestanden van het type</string>
-    <string name="no_extension_error">Sorry, Ringdroid kan een bestand niet bewerken als het geen extensie heeft zoals .mp3 of .wav</string>
 
     <string name="required_storage_permission">Opslagtoestemming vereist om audiobestanden weer te geven</string>
     <string name="required_mic_permission">Microfoon toestemming vereist om audio op te nemen</string>
     <string name="required_system_modify_permission">Toestemming om systeeminstellingen te wijzigen is vereist om de beltoon in te stellen</string>
     <string name="require_contacts_permission">Schakel de contacten toestemming in om een beltoon toe te wijzen.</string>
 
-    <string name="about_title">Over Ringdroid</string>
     <string name="about_description">Gebruik Ringdroid om MP3-, OGG-, WAV-, M4A-, FLAC-, Opus-, AAC- en AMR-audiobestanden te bewerken en beltonen, alarmen en meldingen te maken.</string>
     <string name="about_tips_title">Tips:</string>
     <string name="about_tip_play">Tik ergens op de golfvorm om af te spelen</string>

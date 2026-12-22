@@ -20,14 +20,12 @@
     <string name="context_menu_delete">Удалить</string>
 
     <string name="delete_audio">Удалить аудио</string>
-    <string name="confirm_delete_ringdroid">Вы уверены?</string>
     <string name="confirm_delete_message">Удалить этот аудиофайл?\n\n«%1$s»</string>
     <string name="delete_failed">Не удалось удалить файл</string>
 
     <string name="edit_intent">Изменить</string>
     <string name="start_label">Начало:</string>
     <string name="end_label">Конец:</string>
-    <string name="time_seconds">секунды</string>
     <string name="start_marker">Маркер начала</string>
     <string name="end_marker">Маркер конца</string>
     <string name="rewind">Перемотать назад</string>
@@ -40,17 +38,12 @@
     <string name="menu_reset">Сбросить</string>
     <string name="menu_amplify">Усилить</string>
 
-    <string name="amplify_description">Настроить громкость аудио</string>
-    <string name="amplify_normal_percentage">100% (Обычный)</string>
 
     <string name="progress_dialog_loading">Загрузка…</string>
     <string name="progress_dialog_recording">Запись…</string>
     <string name="progress_dialog_saving">Сохранение…</string>
     <string name="progress_dialog_stop">Стоп</string>
-    <string name="decoding_audio_samples">Декодирование аудиосэмплов…</string>
-    <string name="saving_audio_file">Запись аудиофайла…</string>
 
-    <string name="file_save_title">Сохранить как:</string>
     <string name="ringtone_type_label">Тип:</string>
     <string name="type_music">Музыка</string>
     <string name="type_alarm">Будильник</string>
@@ -78,14 +71,12 @@
     <string name="too_small_error">Невозможно сохранить такой маленький файл, попробуйте сделать его длиннее.</string>
     <string name="no_space_error">Недостаточно места для сохранения этого файла.</string>
     <string name="bad_extension_error">К сожалению, Ringdroid еще не может редактировать файлы типа</string>
-    <string name="no_extension_error">К сожалению, Ringdroid не может редактировать файл, если у него нет расширения, например .mp3 или .wav</string>
 
     <string name="required_storage_permission">Требуется разрешение на хранение для отображения списка аудиофайлов</string>
     <string name="required_mic_permission">Требуется разрешение микрофона для записи аудио</string>
     <string name="required_system_modify_permission">Требуется разрешение на изменение системных настроек для установки рингтона</string>
     <string name="require_contacts_permission">Пожалуйста, включите разрешение контактов, чтобы назначить рингтон.</string>
 
-    <string name="about_title">О Ringdroid</string>
     <string name="about_description">Используйте Ringdroid для редактирования аудиофайлов MP3, OGG, WAV, M4A, FLAC, Opus, AAC и AMR и создания рингтонов, будильников и уведомлений.</string>
     <string name="about_tips_title">Советы:</string>
     <string name="about_tip_play">Нажмите в любом месте на форму волны, чтобы воспроизвести</string>

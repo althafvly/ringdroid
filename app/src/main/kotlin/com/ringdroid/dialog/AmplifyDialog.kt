@@ -18,6 +18,7 @@ internal object AmplifyDialog {
         binding.amplifySeekbar.progress = current
         binding.amplifyPercentageText.text = formatPercent(context, current)
         binding.amplifyMinimum.text = formatPercent(context, MIN_PERCENT)
+        binding.amplifyNormal.text = formatPercent(context, PERCENT.toInt())
         binding.amplifyMaximum.text = formatPercent(context, binding.amplifySeekbar.max)
 
         val dialog =

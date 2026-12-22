@@ -20,14 +20,12 @@
     <string name="context_menu_delete">حذف</string>
 
     <string name="delete_audio">حذف الملف الصوتي</string>
-    <string name="confirm_delete_ringdroid">هل أنت متأكد؟</string>
     <string name="confirm_delete_message">هل تريد حذف هذا الملف الصوتي؟\n\n“%1$s”</string>
     <string name="delete_failed">تعذر حذف الملف</string>
 
     <string name="edit_intent">تعديل</string>
     <string name="start_label">البداية:</string>
     <string name="end_label">النهاية:</string>
-    <string name="time_seconds">ثواني</string>
     <string name="start_marker">علامة البداية</string>
     <string name="end_marker">علامة النهاية</string>
     <string name="rewind">ترجيع</string>
@@ -40,17 +38,12 @@
     <string name="menu_reset">إعادة ضبط</string>
     <string name="menu_amplify">تضخيم</string>
 
-    <string name="amplify_description">اضبط مستوى صوت الملف</string>
-    <string name="amplify_normal_percentage">100% (عادي)</string>
 
     <string name="progress_dialog_loading">جارٍ التحميل…</string>
     <string name="progress_dialog_recording">جارٍ التسجيل…</string>
     <string name="progress_dialog_saving">جارٍ الحفظ…</string>
     <string name="progress_dialog_stop">إيقاف</string>
-    <string name="decoding_audio_samples">جارٍ فك ترميز عينات الصوت…</string>
-    <string name="saving_audio_file">جارٍ كتابة الملف الصوتي…</string>
 
-    <string name="file_save_title">حفظ باسم:</string>
     <string name="ringtone_type_label">النوع:</string>
     <string name="type_music">موسيقى</string>
     <string name="type_alarm">منبه</string>
@@ -78,14 +71,12 @@
     <string name="too_small_error">لا يمكن حفظ ملف بهذا الحجم، حاول جعله أطول.</string>
     <string name="no_space_error">لا توجد مساحة كافية لحفظ هذا الملف.</string>
     <string name="bad_extension_error">عذراً، Ringdroid غير قادر بعد على تعديل ملفات من نوع</string>
-    <string name="no_extension_error">عذراً، لا يمكن لـ Ringdroid تعديل ملف إذا لم يكن له امتداد مثل .mp3 أو .wav</string>
 
     <string name="required_storage_permission">إذن التخزين مطلوب لعرض ملفات الصوت</string>
     <string name="required_mic_permission">إذن الميكروفون مطلوب لتسجيل الصوت</string>
     <string name="required_system_modify_permission">إذن تعديل إعدادات النظام مطلوب لتعيين نغمة الرنين</string>
     <string name="require_contacts_permission">الرجاء تمكين إذن جهات الاتصال لتعيين نغمة رنين.</string>
 
-    <string name="about_title">حول Ringdroid</string>
     <string name="about_description">استخدم Ringdroid لتعديل ملفات الصوت MP3 و OGG و WAV و M4A و FLAC و Opus و AAC و AMR وإنشاء نغمات رنين ومنبهات وإشعارات.</string>
     <string name="about_tips_title">نصائح:</string>
     <string name="about_tip_play">انقر في أي مكان على شكل الموجة للتشغيل</string>

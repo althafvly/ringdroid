@@ -20,14 +20,12 @@
     <string name="context_menu_delete">삭제</string>
 
     <string name="delete_audio">오디오 삭제</string>
-    <string name="confirm_delete_ringdroid">확실합니까?</string>
     <string name="confirm_delete_message">이 오디오 파일을 삭제할까요?\n\n“%1$s”</string>
     <string name="delete_failed">파일을 삭제할 수 없습니다</string>
 
     <string name="edit_intent">편집</string>
     <string name="start_label">시작:</string>
     <string name="end_label">종료:</string>
-    <string name="time_seconds">초</string>
     <string name="start_marker">시작 마커</string>
     <string name="end_marker">종료 마커</string>
     <string name="rewind">되감기</string>
@@ -40,17 +38,12 @@
     <string name="menu_reset">재설정</string>
     <string name="menu_amplify">증폭</string>
 
-    <string name="amplify_description">오디오 볼륨 조절</string>
-    <string name="amplify_normal_percentage">100% (보통)</string>
 
     <string name="progress_dialog_loading">로드 중…</string>
     <string name="progress_dialog_recording">녹음 중…</string>
     <string name="progress_dialog_saving">저장 중…</string>
     <string name="progress_dialog_stop">정지</string>
-    <string name="decoding_audio_samples">오디오 샘플을 디코딩하는 중…</string>
-    <string name="saving_audio_file">오디오 파일을 쓰는 중…</string>
 
-    <string name="file_save_title">다른 이름으로 저장:</string>
     <string name="ringtone_type_label">유형:</string>
     <string name="type_music">음악</string>
     <string name="type_alarm">알람</string>
@@ -78,14 +71,12 @@
     <string name="too_small_error">파일이 너무 작아 저장할 수 없습니다. 더 길게 만들어보세요.</string>
     <string name="no_space_error">이 파일을 저장할 공간이 충분하지 않습니다.</string>
     <string name="bad_extension_error">죄송합니다. Ringdroid는 아직 이 유형의 파일을 편집할 수 없습니다</string>
-    <string name="no_extension_error">죄송합니다. 파일에 .mp3 또는 .wav와 같은 확장자가 없으면 Ringdroid는 편집할 수 없습니다</string>
 
     <string name="required_storage_permission">오디오 파일을 나열하려면 저장소 권한이 필요합니다</string>
     <string name="required_mic_permission">오디오 녹음을 위해서는 마이크 권한이 필요합니다</string>
     <string name="required_system_modify_permission">벨소리를 설정하려면 시스템 설정 수정 권한이 필요합니다</string>
     <string name="require_contacts_permission">벨소리를 할당하려면 연락처 권한을 활성화하세요.</string>
 
-    <string name="about_title">Ringdroid 정보</string>
     <string name="about_description">Ringdroid를 사용하여 MP3, OGG, WAV, M4A, FLAC, Opus, AAC 및 AMR 오디오 파일을 편집하고 벨소리, 알람 및 알림을 만드세요.</string>
     <string name="about_tips_title">팁:</string>
     <string name="about_tip_play">파형의 아무 곳이나 탭하여 재생합니다</string>

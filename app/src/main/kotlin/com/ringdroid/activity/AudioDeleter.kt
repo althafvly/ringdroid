@@ -56,9 +56,8 @@ internal class AudioDeleter(
         }
 
         val binding = DialogConfirmDeleteBinding.inflate(activity.layoutInflater)
-        if (!title.isNullOrEmpty()) {
-            binding.deleteMessage.text = activity.getString(R.string.confirm_delete_message, title)
-        }
+        val name = title?.takeIf { it.isNotEmpty() } ?: filePath?.substringAfterLast('/').orEmpty()
+        binding.deleteMessage.text = activity.getString(R.string.confirm_delete_message, name)
         val dialog =
             createDialog(activity, binding.root)
         binding.btnCancel.setOnClickListener { dialog.dismiss() }

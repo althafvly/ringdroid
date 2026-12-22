@@ -32,14 +32,6 @@
         android:textColor="@color/text_primary"
         android:textSize="20sp" />
 
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="4dp"
-        android:fontFamily="sans-serif"
-        android:text="@string/amplify_description"
-        android:textColor="@color/text_secondary"
-        android:textSize="13sp" />
 
     <!-- Big Percentage Display Badge -->
     <LinearLayout
@@ -94,13 +86,14 @@
             android:textSize="11sp" />
 
         <TextView
+            android:id="@+id/amplify_normal"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_centerHorizontal="true"
             android:layout_toEndOf="@id/amplify_minimum"
             android:layout_toStartOf="@id/amplify_maximum"
             android:gravity="center"
-            android:text="@string/amplify_normal_percentage"
+            tools:text="100%"
             android:textColor="@color/text_hint"
             android:textSize="11sp" />
 

@@ -20,14 +20,12 @@
     <string name="context_menu_delete">削除</string>
 
     <string name="delete_audio">オーディオを削除</string>
-    <string name="confirm_delete_ringdroid">よろしいですか？</string>
     <string name="confirm_delete_message">この音声ファイルを削除しますか？\n\n「%1$s」</string>
     <string name="delete_failed">ファイルを削除できません</string>
 
     <string name="edit_intent">編集</string>
     <string name="start_label">開始:</string>
     <string name="end_label">終了:</string>
-    <string name="time_seconds">秒</string>
     <string name="start_marker">開始マーカー</string>
     <string name="end_marker">終了マーカー</string>
     <string name="rewind">巻き戻し</string>
@@ -40,17 +38,12 @@
     <string name="menu_reset">リセット</string>
     <string name="menu_amplify">増幅</string>
 
-    <string name="amplify_description">音量を調整</string>
-    <string name="amplify_normal_percentage">100%（標準）</string>
 
     <string name="progress_dialog_loading">読み込み中…</string>
     <string name="progress_dialog_recording">録音中…</string>
     <string name="progress_dialog_saving">保存中…</string>
     <string name="progress_dialog_stop">停止</string>
-    <string name="decoding_audio_samples">音声サンプルをデコード中…</string>
-    <string name="saving_audio_file">音声ファイルを書き込み中…</string>
 
-    <string name="file_save_title">名前を付けて保存:</string>
     <string name="ringtone_type_label">タイプ:</string>
     <string name="type_music">音楽</string>
     <string name="type_alarm">アラーム</string>
@@ -78,14 +71,12 @@
     <string name="too_small_error">ファイルが小さすぎて保存できません。もっと長くしてみてください。</string>
     <string name="no_space_error">このファイルを保存するのに十分なスペースがありません。</string>
     <string name="bad_extension_error">申し訳ありませんが、Ringdroidはまだこの種類のファイルを編集できません</string>
-    <string name="no_extension_error">申し訳ありませんが、ファイルに.mp3や.wavなどの拡張子がない場合、Ringdroidは編集できません</string>
 
     <string name="required_storage_permission">オーディオファイルを一覧表示するにはストレージ権限が必要です</string>
     <string name="required_mic_permission">オーディオを録音するにはマイク権限が必要です</string>
     <string name="required_system_modify_permission">着信音を設定するには、システム設定の変更権限が必要です</string>
     <string name="require_contacts_permission">着信音を割り当てるには、連絡先権限を有効にしてください。</string>
 
-    <string name="about_title">Ringdroidについて</string>
     <string name="about_description">Ringdroidを使用して、MP3、OGG、WAV、M4A、FLAC、Opus、AAC、AMRオーディオファイルを編集し、着信音、アラーム、通知を作成します。</string>
     <string name="about_tips_title">ヒント:</string>
     <string name="about_tip_play">波形の任意の場所をタップして再生します</string>

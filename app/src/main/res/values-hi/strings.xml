@@ -20,14 +20,12 @@
     <string name="context_menu_delete">हटाएँ</string>
 
     <string name="delete_audio">ऑडियो हटाएँ</string>
-    <string name="confirm_delete_ringdroid">क्या आप सुनिश्चित हैं?</string>
     <string name="confirm_delete_message">क्या यह ऑडियो फ़ाइल हटानी है?\n\n“%1$s”</string>
     <string name="delete_failed">फ़ाइल हटाने में असमर्थ</string>
 
     <string name="edit_intent">संपादित करें</string>
     <string name="start_label">शुरुआत:</string>
     <string name="end_label">समाप्ति:</string>
-    <string name="time_seconds">सेकंड</string>
     <string name="start_marker">शुरुआत मार्कर</string>
     <string name="end_marker">समाप्ति मार्कर</string>
     <string name="rewind">पीछे करें</string>
@@ -40,17 +38,12 @@
     <string name="menu_reset">रीसेट करें</string>
     <string name="menu_amplify">एम्प्लीफाई</string>
 
-    <string name="amplify_description">ऑडियो की आवाज़ समायोजित करें</string>
-    <string name="amplify_normal_percentage">100% (सामान्य)</string>
 
     <string name="progress_dialog_loading">लोड हो रहा है…</string>
     <string name="progress_dialog_recording">रिकॉर्ड हो रहा है…</string>
     <string name="progress_dialog_saving">सहेजा जा रहा है…</string>
     <string name="progress_dialog_stop">रोकें</string>
-    <string name="decoding_audio_samples">ऑडियो नमूने डिकोड किए जा रहे हैं…</string>
-    <string name="saving_audio_file">ऑडियो फ़ाइल लिखी जा रही है…</string>
 
-    <string name="file_save_title">इस रूप में सहेजें:</string>
     <string name="ringtone_type_label">प्रकार:</string>
     <string name="type_music">संगीत</string>
     <string name="type_alarm">अलार्म</string>
@@ -78,14 +71,12 @@
     <string name="too_small_error">इतनी छोटी फ़ाइल को सहेजा नहीं जा सकता, इसे लंबा करने का प्रयास करें।</string>
     <string name="no_space_error">इस फ़ाइल को सहेजने के लिए पर्याप्त जगह नहीं है।</string>
     <string name="bad_extension_error">क्षमा करें, Ringdroid अभी इस प्रकार की फ़ाइलों को संपादित करने में सक्षम नहीं है</string>
-    <string name="no_extension_error">क्षमा करें, यदि किसी फ़ाइल में .mp3 या .wav जैसा कोई एक्सटेंशन नहीं है तो Ringdroid उसे संपादित नहीं कर सकता</string>
 
     <string name="required_storage_permission">ऑडियो फ़ाइलों को सूचीबद्ध करने के लिए भंडारण अनुमति आवश्यक है</string>
     <string name="required_mic_permission">ऑडियो रिकॉर्ड करने के लिए माइक्रोफ़ोन अनुमति आवश्यक है</string>
     <string name="required_system_modify_permission">रिंगटोन सेट करने के लिए सिस्टम सेटिंग्स को संशोधित करने की अनुमति आवश्यक है</string>
     <string name="require_contacts_permission">रिंगटोन असाइन करने के लिए कृपया संपर्क अनुमति सक्षम करें।</string>
 
-    <string name="about_title">Ringdroid के बारे में</string>
     <string name="about_description">MP3, OGG, WAV, M4A, FLAC, Opus, AAC, और AMR ऑडियो फ़ाइलों को संपादित करने और रिंगटोन, अलार्म और सूचनाएं बनाने के लिए Ringdroid का उपयोग करें।</string>
     <string name="about_tips_title">टिप्स:</string>
     <string name="about_tip_play">चलाने के लिए वेवफॉर्म पर कहीं भी टैप करें</string>

@@ -45,7 +45,6 @@
 
     <!-- Delete confirmation -->
     <string name="delete_audio">Delete Audio</string>
-    <string name="confirm_delete_ringdroid">Are you sure?</string>
     <string name="confirm_delete_message">Delete this audio file?\n\n“%1$s”</string>
     <string name="delete_failed">Unable to delete file</string>
 
@@ -53,7 +52,6 @@
     <string name="edit_intent">Edit</string>
     <string name="start_label">Start:</string>
     <string name="end_label">End:</string>
-    <string name="time_seconds">seconds</string>
     <string name="start_marker">Start marker</string>
     <string name="end_marker">End marker</string>
     <string name="rewind">Rewind</string>
@@ -67,21 +65,16 @@
     <string name="menu_amplify">Amplify</string>
 
     <!-- Amplify dialog -->
-    <string name="amplify_description">Adjust audio volume gain</string>
-    <string name="amplify_normal_percentage">100% (Normal)</string>
 
     <!-- Loading, recording and saving progress -->
     <string name="progress_dialog_loading">Loading…</string>
     <string name="progress_dialog_recording">Recording…</string>
     <string name="progress_dialog_saving">Saving…</string>
     <string name="progress_dialog_stop">Stop</string>
-    <string name="decoding_audio_samples">Decoding audio samples…</string>
-    <string name="saving_audio_file">Writing audio file…</string>
     <string name="percentage" translatable="false">%1$d%%</string>
     <string name="recording_time" translatable="false">%1$d:%2$05.2f</string>
 
     <!-- Save dialog -->
-    <string name="file_save_title">Save As:</string>
     <string name="ringtone_type_label">Type:</string>
     <string name="type_music">Music</string>
     <string name="type_alarm">Alarm</string>
@@ -112,7 +105,6 @@
     <string name="too_small_error">Can’t save a file that small, try making it longer.</string>
     <string name="no_space_error">There isn’t enough space to save this file.</string>
     <string name="bad_extension_error">Sorry, Ringdroid is not yet able to edit files of type</string>
-    <string name="no_extension_error">Sorry, Ringdroid can’t edit a file if it doesn’t have an extension like .mp3 or .wav</string>
 
     <!-- Permissions -->
     <string name="required_storage_permission">Storage permission required to list audio files</string>
@@ -121,7 +113,6 @@
     <string name="require_contacts_permission">Please enable contacts permission to assign a ringtone.</string>
 
     <!-- About dialog -->
-    <string name="about_title">About Ringdroid</string>
     <string name="about_description">Use Ringdroid to edit MP3, OGG, WAV, M4A, FLAC, Opus, AAC, and AMR audio files and create ringtones, alarms, and notifications.</string>
     <string name="about_tips_title">Tips:</string>
     <string name="about_tip_play">Tap anywhere on the waveform to play</string>

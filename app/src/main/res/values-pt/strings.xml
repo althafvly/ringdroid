@@ -20,14 +20,12 @@
     <string name="context_menu_delete">Excluir</string>
 
     <string name="delete_audio">Excluir Áudio</string>
-    <string name="confirm_delete_ringdroid">Você tem certeza?</string>
     <string name="confirm_delete_message">Excluir este arquivo de áudio?\n\n“%1$s”</string>
     <string name="delete_failed">Não foi possível excluir o arquivo</string>
 
     <string name="edit_intent">Editar</string>
     <string name="start_label">Início:</string>
     <string name="end_label">Fim:</string>
-    <string name="time_seconds">segundos</string>
     <string name="start_marker">Marcador de início</string>
     <string name="end_marker">Marcador de fim</string>
     <string name="rewind">Rebobinar</string>
@@ -40,17 +38,12 @@
     <string name="menu_reset">Redefinir</string>
     <string name="menu_amplify">Amplificar</string>
 
-    <string name="amplify_description">Ajustar o volume do áudio</string>
-    <string name="amplify_normal_percentage">100% (Normal)</string>
 
     <string name="progress_dialog_loading">Carregando…</string>
     <string name="progress_dialog_recording">Gravando…</string>
     <string name="progress_dialog_saving">Salvando…</string>
     <string name="progress_dialog_stop">Parar</string>
-    <string name="decoding_audio_samples">Decodificando amostras de áudio…</string>
-    <string name="saving_audio_file">Gravando arquivo de áudio…</string>
 
-    <string name="file_save_title">Salvar como:</string>
     <string name="ringtone_type_label">Tipo:</string>
     <string name="type_music">Música</string>
     <string name="type_alarm">Alarme</string>
@@ -78,14 +71,12 @@
     <string name="too_small_error">Não é possível salvar um arquivo tão pequeno, tente torná-lo mais longo.</string>
     <string name="no_space_error">Não há espaço suficiente para salvar este arquivo.</string>
     <string name="bad_extension_error">Desculpe, o Ringdroid ainda não é capaz de editar arquivos do tipo</string>
-    <string name="no_extension_error">Desculpe, o Ringdroid não pode editar um arquivo se ele não tiver uma extensão como .mp3 ou .wav</string>
 
     <string name="required_storage_permission">Permissão de armazenamento necessária para listar arquivos de áudio</string>
     <string name="required_mic_permission">Permissão de microfone necessária para gravar áudio</string>
     <string name="required_system_modify_permission">A permissão para modificar as configurações do sistema é necessária para definir o toque</string>
     <string name="require_contacts_permission">Por favor, ative a permissão de contatos para atribuir um toque.</string>
 
-    <string name="about_title">Sobre o Ringdroid</string>
     <string name="about_description">Use o Ringdroid para editar arquivos de áudio MP3, OGG, WAV, M4A, FLAC, Opus, AAC e AMR e criar toques, alarmes e notificações.</string>
     <string name="about_tips_title">Dicas:</string>
     <string name="about_tip_play">Toque em qualquer lugar na forma de onda para reproduzir</string>

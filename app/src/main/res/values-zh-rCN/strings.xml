@@ -20,14 +20,12 @@
     <string name="context_menu_delete">删除</string>
 
     <string name="delete_audio">删除音频</string>
-    <string name="confirm_delete_ringdroid">您确定吗?</string>
     <string name="confirm_delete_message">要删除此音频文件吗？\n\n“%1$s”</string>
     <string name="delete_failed">无法删除文件</string>
 
     <string name="edit_intent">编辑</string>
     <string name="start_label">开始:</string>
     <string name="end_label">结束:</string>
-    <string name="time_seconds">秒</string>
     <string name="start_marker">开始标记</string>
     <string name="end_marker">结束标记</string>
     <string name="rewind">倒带</string>
@@ -40,17 +38,12 @@
     <string name="menu_reset">重置</string>
     <string name="menu_amplify">放大</string>
 
-    <string name="amplify_description">调整音频音量</string>
-    <string name="amplify_normal_percentage">100%（正常）</string>
 
     <string name="progress_dialog_loading">正在加载…</string>
     <string name="progress_dialog_recording">正在录制…</string>
     <string name="progress_dialog_saving">正在保存…</string>
     <string name="progress_dialog_stop">停止</string>
-    <string name="decoding_audio_samples">正在解码音频采样…</string>
-    <string name="saving_audio_file">正在写入音频文件…</string>
 
-    <string name="file_save_title">另存为:</string>
     <string name="ringtone_type_label">类型:</string>
     <string name="type_music">音乐</string>
     <string name="type_alarm">闹钟</string>
@@ -78,14 +71,12 @@
     <string name="too_small_error">无法保存这么小的文件，请尝试将其加长。</string>
     <string name="no_space_error">没有足够的空间保存此文件。</string>
     <string name="bad_extension_error">抱歉，Ringdroid 尚不能编辑此类型文件</string>
-    <string name="no_extension_error">抱歉，如果文件没有 .mp3 或 .wav 等扩展名，Ringdroid 无法编辑它</string>
 
     <string name="required_storage_permission">列出音频文件需要存储权限</string>
     <string name="required_mic_permission">录制音频需要麦克风权限</string>
     <string name="required_system_modify_permission">设置铃声需要修改系统设置权限</string>
     <string name="require_contacts_permission">请启用联系人权限以分配铃声。</string>
 
-    <string name="about_title">关于 Ringdroid</string>
     <string name="about_description">使用 Ringdroid 编辑 MP3, OGG, WAV, M4A, FLAC, Opus, AAC 和 AMR 音频文件，并创建铃声、闹钟和通知。</string>
     <string name="about_tips_title">提示:</string>
     <string name="about_tip_play">轻触波形图上的任意位置即可播放</string>

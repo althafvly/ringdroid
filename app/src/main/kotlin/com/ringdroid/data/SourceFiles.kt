@@ -39,7 +39,7 @@ internal object SourceFiles {
     fun unsupportedMessage(context: Context, file: File?): String {
         val name = file?.name.orEmpty().lowercase(Locale.ROOT)
         return if (!name.contains('.')) {
-            context.getString(R.string.no_extension_error)
+            context.getString(R.string.read_error)
         } else {
             context.getString(R.string.bad_extension_error) + " " + name.substringAfterLast('.')
         }

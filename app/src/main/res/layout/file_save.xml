@@ -31,7 +31,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:fontFamily="sans-serif-medium"
-        android:text="@string/file_save_title"
+        android:text="@string/save_button"
         android:textColor="@color/text_primary"
         android:textSize="20sp" />
 
