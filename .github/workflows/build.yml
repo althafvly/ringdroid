@@ -44,6 +44,6 @@ jobs:
       - name: Android Lint Report
         uses: yutailang0119/action-android-lint@v6
         with:
-          report-path: app/build/reports/lint-results-fdroidDebug.xml
+          report-path: app/build/reports/lint-results-debug.xml
         continue-on-error: false
 

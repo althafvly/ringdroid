@@ -32,18 +32,6 @@ android {
         }
     }
 
-    flavorDimensions += "distribution"
-
-    productFlavors {
-        create("fdroid") {
-            dimension = "distribution"
-        }
-
-        create("play") {
-            dimension = "distribution"
-        }
-    }
-
     buildFeatures {
         buildConfig = true
         viewBinding = true
