@@ -17,6 +17,7 @@
     <string name="context_menu_default_ringtone">Définir comme Sonnerie par Défaut</string>
     <string name="context_menu_default_notification">Définir comme Notification par Défaut</string>
     <string name="context_menu_contact">Attribuer à un Contact</string>
+    <string name="context_menu_share">Partager</string>
     <string name="context_menu_delete">Supprimer</string>
 
     <string name="delete_audio">Supprimer l\'Audio</string>

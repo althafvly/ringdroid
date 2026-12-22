@@ -41,6 +41,7 @@
     <string name="context_menu_default_ringtone">Set as Default Ringtone</string>
     <string name="context_menu_default_notification">Set as Default Notification</string>
     <string name="context_menu_contact">Assign to Contact</string>
+    <string name="context_menu_share">Share</string>
     <string name="context_menu_delete">Delete</string>
 
     <!-- Delete confirmation -->

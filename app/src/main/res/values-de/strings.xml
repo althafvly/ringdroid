@@ -17,6 +17,7 @@
     <string name="context_menu_default_ringtone">Als Standard-Klingelton festlegen</string>
     <string name="context_menu_default_notification">Als Standard-Benachrichtigung festlegen</string>
     <string name="context_menu_contact">Kontakt zuweisen</string>
+    <string name="context_menu_share">Teilen</string>
     <string name="context_menu_delete">Löschen</string>
 
     <string name="delete_audio">Audio löschen</string>

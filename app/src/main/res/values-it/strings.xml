@@ -17,6 +17,7 @@
     <string name="context_menu_default_ringtone">Imposta come suoneria predefinita</string>
     <string name="context_menu_default_notification">Imposta come notifica predefinita</string>
     <string name="context_menu_contact">Assegna a contatto</string>
+    <string name="context_menu_share">Condividi</string>
     <string name="context_menu_delete">Elimina</string>
 
     <string name="delete_audio">Elimina Audio</string>

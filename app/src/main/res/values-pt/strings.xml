@@ -17,6 +17,7 @@
     <string name="context_menu_default_ringtone">Definir como Toque Padrão</string>
     <string name="context_menu_default_notification">Definir como Notificação Padrão</string>
     <string name="context_menu_contact">Atribuir a Contato</string>
+    <string name="context_menu_share">Compartilhar</string>
     <string name="context_menu_delete">Excluir</string>
 
     <string name="delete_audio">Excluir Áudio</string>

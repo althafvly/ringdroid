@@ -17,6 +17,7 @@
     <string name="context_menu_default_ringtone">기본 벨소리로 설정</string>
     <string name="context_menu_default_notification">기본 알림으로 설정</string>
     <string name="context_menu_contact">연락처에 할당</string>
+    <string name="context_menu_share">공유</string>
     <string name="context_menu_delete">삭제</string>
 
     <string name="delete_audio">오디오 삭제</string>

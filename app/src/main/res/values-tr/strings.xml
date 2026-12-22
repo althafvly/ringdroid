@@ -17,6 +17,7 @@
     <string name="context_menu_default_ringtone">Varsayılan Zil Sesi Olarak Ayarla</string>
     <string name="context_menu_default_notification">Varsayılan Bildirim Olarak Ayarla</string>
     <string name="context_menu_contact">Kişiye Ata</string>
+    <string name="context_menu_share">Paylaş</string>
     <string name="context_menu_delete">Sil</string>
 
     <string name="delete_audio">Sesi Sil</string>

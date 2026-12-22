@@ -20,6 +20,8 @@ internal object RowOptionsPopup {
 
         fun onAssignContact()
 
+        fun onShare()
+
         fun onDelete()
     }
 
@@ -42,6 +44,7 @@ internal object RowOptionsPopup {
         }
 
         bind(binding.menuItemContact, isRingtone, popup, actions::onAssignContact)
+        bind(binding.menuItemShare, true, popup, actions::onShare)
         bind(binding.menuItemDelete, canDelete, popup, actions::onDelete)
         binding.deleteDivider.isVisible = canDelete
 

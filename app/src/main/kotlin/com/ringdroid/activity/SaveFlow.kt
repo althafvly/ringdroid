@@ -5,7 +5,6 @@ import android.app.AlertDialog
 import android.content.Intent
 import android.media.RingtoneManager
 import android.net.Uri
-import android.widget.Toast
 import androidx.activity.ComponentActivity
 import com.ringdroid.R
 import com.ringdroid.data.Clip
@@ -16,7 +15,7 @@ import com.ringdroid.soundfile.SoundFile
 import com.ringdroid.util.ContactRingtonePicker
 import com.ringdroid.util.DefaultSoundSetter
 import com.ringdroid.util.createDialog
-import com.ringdroid.util.dismissOnDestroy
+import com.ringdroid.util.shareAudio
 import com.ringdroid.util.showErrorAlert
 import com.ringdroid.viewmodel.SaveViewModel
 
@@ -94,50 +93,46 @@ internal class SaveFlow(
             activity.finish()
             return
         }
-        when (viewModel.fileKind) {
-            FileSaveDialog.FILE_KIND_MUSIC, FileSaveDialog.FILE_KIND_ALARM -> {
-                Toast.makeText(activity, R.string.save_success_message, Toast.LENGTH_SHORT).show()
-                activity.finish()
+        val isRingtone = viewModel.fileKind == FileSaveDialog.FILE_KIND_RINGTONE
+        val isNotification = viewModel.fileKind == FileSaveDialog.FILE_KIND_NOTIFICATION
+        val message =
+            when {
+                isRingtone -> R.string.what_to_do_with_ringtone
+                isNotification -> R.string.set_default_notification
+                else -> null
             }
+        AfterSaveActionDialog(
+            activity,
+            message,
+            isRingtone || isNotification,
+            isRingtone,
+        ) { action ->
+            onFollowUpChosen()
+            when (action) {
+                AfterSaveActionDialog.ACTION_MAKE_DEFAULT -> {
+                    val type =
+                        if (isRingtone) {
+                            RingtoneManager.TYPE_RINGTONE
+                        } else {
+                            RingtoneManager.TYPE_NOTIFICATION
+                        }
+                    defaultSoundSetter.set(type, uri)
+                }
 
-            FileSaveDialog.FILE_KIND_NOTIFICATION -> {
-                AlertDialog
-                    .Builder(activity)
-                    .setTitle(R.string.save_success_message)
-                    .setMessage(R.string.set_default_notification)
-                    .setPositiveButton(R.string.make_default_ringtone_button) { _, _ ->
-                        onFollowUpChosen()
-                        defaultSoundSetter.set(RingtoneManager.TYPE_NOTIFICATION, uri)
-                    }.setNegativeButton(R.string.do_nothing_with_ringtone_button) { _, _ ->
-                        activity.finish()
-                    }
-                    .setCancelable(false)
-                    .show()
-                    .dismissOnDestroy()
+                AfterSaveActionDialog.ACTION_CHOOSE_CONTACT -> {
+                    contactPicker.pick(uri)
+                }
+
+                AfterSaveActionDialog.ACTION_SHARE -> {
+                    shareAudio(activity, uri)
+                    activity.finish()
+                }
+
+                else -> {
+                    activity.finish()
+                }
             }
-
-            else -> {
-                AfterSaveActionDialog(activity) { action ->
-                    onFollowUpChosen()
-                    when (action) {
-                        AfterSaveActionDialog.ACTION_MAKE_DEFAULT -> {
-                            defaultSoundSetter.set(
-                                RingtoneManager.TYPE_RINGTONE,
-                                uri,
-                            )
-                        }
-
-                        AfterSaveActionDialog.ACTION_CHOOSE_CONTACT -> {
-                            contactPicker.pick(uri)
-                        }
-
-                        else -> {
-                            activity.finish()
-                        }
-                    }
-                }.show()
-            }
-        }
+        }.show()
     }
 
     // A recreated editor shouldn't offer the follow-up again once one was chosen.

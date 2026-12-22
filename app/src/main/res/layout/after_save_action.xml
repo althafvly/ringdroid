@@ -17,6 +17,7 @@
      */
 -->
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:background="@drawable/bg_dialog"
@@ -48,12 +49,13 @@
         android:textSize="20sp" />
 
     <TextView
+        android:id="@+id/after_save_message"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="8dp"
         android:fontFamily="sans-serif"
         android:gravity="center"
-        android:text="@string/what_to_do_with_ringtone"
+        tools:text="@string/what_to_do_with_ringtone"
         android:textColor="@color/text_secondary"
         android:textSize="14sp" />
 
@@ -79,6 +81,19 @@
         android:fontFamily="sans-serif-medium"
         android:gravity="center"
         android:text="@string/context_menu_contact"
+        android:textAllCaps="false"
+        android:textColor="?android:attr/colorAccent"
+        android:textSize="15sp" />
+
+    <Button
+        android:id="@+id/button_share"
+        android:layout_width="match_parent"
+        android:layout_height="46dp"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/btn_secondary"
+        android:fontFamily="sans-serif-medium"
+        android:gravity="center"
+        android:text="@string/context_menu_share"
         android:textAllCaps="false"
         android:textColor="?android:attr/colorAccent"
         android:textSize="15sp" />

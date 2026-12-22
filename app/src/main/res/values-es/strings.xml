@@ -17,6 +17,7 @@
     <string name="context_menu_default_ringtone">Establecer como Tono de Llamada Predeterminado</string>
     <string name="context_menu_default_notification">Establecer como Notificación Predeterminada</string>
     <string name="context_menu_contact">Asignar a Contacto</string>
+    <string name="context_menu_share">Compartir</string>
     <string name="context_menu_delete">Eliminar</string>
 
     <string name="delete_audio">Eliminar Audio</string>

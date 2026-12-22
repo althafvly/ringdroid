@@ -17,6 +17,7 @@
     <string name="context_menu_default_ringtone">Установить как рингтон по умолчанию</string>
     <string name="context_menu_default_notification">Установить как уведомление по умолчанию</string>
     <string name="context_menu_contact">Назначить контакту</string>
+    <string name="context_menu_share">Поделиться</string>
     <string name="context_menu_delete">Удалить</string>
 
     <string name="delete_audio">Удалить аудио</string>

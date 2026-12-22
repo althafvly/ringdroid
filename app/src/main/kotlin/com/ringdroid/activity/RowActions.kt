@@ -7,13 +7,14 @@ import com.ringdroid.data.AudioRow
 import com.ringdroid.dialog.RowOptionsPopup
 import com.ringdroid.util.ContactRingtonePicker
 import com.ringdroid.util.DefaultSoundSetter
+import com.ringdroid.util.shareAudio
 
 /**
- * The options menu of a list row: edit, set as default, assign to a contact and delete. Must be
+ * The options menu of a list row: edit, set as default, assign to a contact, share and delete. Must be
  * created while the activity is being initialized.
  */
 internal class RowActions(
-    activity: ComponentActivity,
+    private val activity: ComponentActivity,
     private val editorLauncher: EditorLauncher,
     private val rowAt: (position: Int) -> AudioRow?,
     onDeleted: () -> Unit,
@@ -44,6 +45,10 @@ internal class RowActions(
 
                 override fun onAssignContact() {
                     contactPicker.pick(row.uri)
+                }
+
+                override fun onShare() {
+                    shareAudio(activity, row.uri)
                 }
 
                 override fun onDelete() {

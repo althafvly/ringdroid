@@ -17,6 +17,7 @@
     <string name="context_menu_default_ringtone">デフォルトの着信音に設定</string>
     <string name="context_menu_default_notification">デフォルトの通知に設定</string>
     <string name="context_menu_contact">連絡先に割り当てる</string>
+    <string name="context_menu_share">共有</string>
     <string name="context_menu_delete">削除</string>
 
     <string name="delete_audio">オーディオを削除</string>

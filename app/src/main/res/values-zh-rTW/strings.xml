@@ -17,6 +17,7 @@
     <string name="context_menu_default_ringtone">設為預設鈴聲</string>
     <string name="context_menu_default_notification">設為預設通知</string>
     <string name="context_menu_contact">分配給聯絡人</string>
+    <string name="context_menu_share">分享</string>
     <string name="context_menu_delete">刪除</string>
 
     <string name="delete_audio">刪除音訊</string>

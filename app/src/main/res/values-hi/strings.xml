@@ -17,6 +17,7 @@
     <string name="context_menu_default_ringtone">डिफ़ॉल्ट रिंगटोन के रूप में सेट करें</string>
     <string name="context_menu_default_notification">डिफ़ॉल्ट अधिसूचना के रूप में सेट करें</string>
     <string name="context_menu_contact">संपर्क को असाइन करें</string>
+    <string name="context_menu_share">साझा करें</string>
     <string name="context_menu_delete">हटाएँ</string>
 
     <string name="delete_audio">ऑडियो हटाएँ</string>

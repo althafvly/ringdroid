@@ -17,6 +17,7 @@
     <string name="context_menu_default_ringtone">تعيين كنغمة رنين افتراضية</string>
     <string name="context_menu_default_notification">تعيين كإشعار افتراضي</string>
     <string name="context_menu_contact">تعيين لجهة اتصال</string>
+    <string name="context_menu_share">مشاركة</string>
     <string name="context_menu_delete">حذف</string>
 
     <string name="delete_audio">حذف الملف الصوتي</string>
