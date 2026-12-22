@@ -24,28 +24,3 @@ spotless {
         ktlint().editorConfigOverride(ktlintOverrides)
     }
 }
-
-subprojects {
-    project.tasks.register("createPreCommitHook") {
-        description = "Creates the .git/hooks/pre-commit file with predefined content."
-
-        doLast {
-            val gitHooksDir = File(project.rootDir, ".git/hooks")
-            if (!gitHooksDir.exists()) {
-                gitHooksDir.mkdirs()
-            }
-
-            val preCommitFile = File(gitHooksDir, "pre-commit")
-            if (preCommitFile.exists()) return@doLast
-            val content =
-                """
-                #!/usr/bin/env bash
-
-                [ -f ./hooks/pre-commit.sh ] && ./hooks/pre-commit.sh
-                """.trimIndent()
-
-            preCommitFile.writeText(content)
-            preCommitFile.setExecutable(true)
-        }
-    }
-}
