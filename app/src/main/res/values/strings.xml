@@ -70,7 +70,7 @@
 
     <!-- Amplify dialog -->
     <string name="amplify_description">Adjust audio volume gain</string>
-    <string name="amplify_normal_percentage">100%% (Normal)</string>
+    <string name="amplify_normal_percentage">100% (Normal)</string>
 
     <!-- Loading, recording and saving progress -->
     <string name="progress_dialog_loading">Loading…</string>

@@ -43,7 +43,7 @@
     <string name="menu_amplify">Wzmocnij</string>
 
     <string name="amplify_description">Dostosuj głośność dźwięku</string>
-    <string name="amplify_normal_percentage">100%% (Normalnie)</string>
+    <string name="amplify_normal_percentage">100% (Normalnie)</string>
 
     <string name="progress_dialog_loading">Ładowanie…</string>
     <string name="progress_dialog_recording">Nagrywanie…</string>

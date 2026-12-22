@@ -43,7 +43,7 @@
     <string name="menu_amplify">ശബ്ദം കൂട്ടുക</string>
 
     <string name="amplify_description">ഓഡിയോ ശബ്ദം ക്രമീകരിക്കുക</string>
-    <string name="amplify_normal_percentage">100%% (സാധാരണം)</string>
+    <string name="amplify_normal_percentage">100% (സാധാരണം)</string>
 
     <string name="progress_dialog_loading">ലോഡ് ചെയ്യുന്നു…</string>
     <string name="progress_dialog_recording">റെക്കോർഡ് ചെയ്യുന്നു…</string>

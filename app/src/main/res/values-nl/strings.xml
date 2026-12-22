@@ -43,7 +43,7 @@
     <string name="menu_amplify">Versterken</string>
 
     <string name="amplify_description">Audiovolume aanpassen</string>
-    <string name="amplify_normal_percentage">100%% (Normaal)</string>
+    <string name="amplify_normal_percentage">100% (Normaal)</string>
 
     <string name="progress_dialog_loading">Laden…</string>
     <string name="progress_dialog_recording">Opnemen…</string>

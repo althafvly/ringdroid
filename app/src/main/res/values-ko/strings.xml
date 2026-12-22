@@ -43,7 +43,7 @@
     <string name="menu_amplify">증폭</string>
 
     <string name="amplify_description">오디오 볼륨 조절</string>
-    <string name="amplify_normal_percentage">100%% (보통)</string>
+    <string name="amplify_normal_percentage">100% (보통)</string>
 
     <string name="progress_dialog_loading">로드 중…</string>
     <string name="progress_dialog_recording">녹음 중…</string>

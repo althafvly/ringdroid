@@ -43,7 +43,7 @@
     <string name="menu_amplify">Усилить</string>
 
     <string name="amplify_description">Настроить громкость аудио</string>
-    <string name="amplify_normal_percentage">100%% (Обычный)</string>
+    <string name="amplify_normal_percentage">100% (Обычный)</string>
 
     <string name="progress_dialog_loading">Загрузка…</string>
     <string name="progress_dialog_recording">Запись…</string>

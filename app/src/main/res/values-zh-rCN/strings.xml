@@ -43,7 +43,7 @@
     <string name="menu_amplify">放大</string>
 
     <string name="amplify_description">调整音频音量</string>
-    <string name="amplify_normal_percentage">100%%（正常）</string>
+    <string name="amplify_normal_percentage">100%（正常）</string>
 
     <string name="progress_dialog_loading">正在加载…</string>
     <string name="progress_dialog_recording">正在录制…</string>

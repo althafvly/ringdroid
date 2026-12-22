@@ -43,7 +43,7 @@
     <string name="menu_amplify">Amplifica</string>
 
     <string name="amplify_description">Regola il volume audio</string>
-    <string name="amplify_normal_percentage">100%% (Normale)</string>
+    <string name="amplify_normal_percentage">100% (Normale)</string>
 
     <string name="progress_dialog_loading">Caricamento…</string>
     <string name="progress_dialog_recording">Registrazione…</string>

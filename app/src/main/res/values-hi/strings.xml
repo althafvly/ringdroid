@@ -43,7 +43,7 @@
     <string name="menu_amplify">एम्प्लीफाई</string>
 
     <string name="amplify_description">ऑडियो की आवाज़ समायोजित करें</string>
-    <string name="amplify_normal_percentage">100%% (सामान्य)</string>
+    <string name="amplify_normal_percentage">100% (सामान्य)</string>
 
     <string name="progress_dialog_loading">लोड हो रहा है…</string>
     <string name="progress_dialog_recording">रिकॉर्ड हो रहा है…</string>

@@ -43,7 +43,7 @@
     <string name="menu_amplify">増幅</string>
 
     <string name="amplify_description">音量を調整</string>
-    <string name="amplify_normal_percentage">100%%（標準）</string>
+    <string name="amplify_normal_percentage">100%（標準）</string>
 
     <string name="progress_dialog_loading">読み込み中…</string>
     <string name="progress_dialog_recording">録音中…</string>

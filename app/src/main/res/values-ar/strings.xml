@@ -43,7 +43,7 @@
     <string name="menu_amplify">تضخيم</string>
 
     <string name="amplify_description">اضبط مستوى صوت الملف</string>
-    <string name="amplify_normal_percentage">100%% (عادي)</string>
+    <string name="amplify_normal_percentage">100% (عادي)</string>
 
     <string name="progress_dialog_loading">جارٍ التحميل…</string>
     <string name="progress_dialog_recording">جارٍ التسجيل…</string>
