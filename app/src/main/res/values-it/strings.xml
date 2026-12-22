@@ -65,7 +65,6 @@
     <string name="what_to_do_with_ringtone">Salvato! Vuoi impostarlo come suoneria predefinita o assegnarlo a un contatto?</string>
     <string name="set_default_notification">Salvato! Vuoi impostarlo come notifica predefinita?</string>
     <string name="make_default_ringtone_button">Imposta come predefinito</string>
-    <string name="choose_contact_ringtone_button">Assegna a contatto</string>
     <string name="do_nothing_with_ringtone_button">Chiudi</string>
     <string name="default_ringtone_success_message">Suoneria predefinita cambiata</string>
     <string name="default_notification_success_message">Suono di notifica predefinito cambiato</string>

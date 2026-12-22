@@ -65,7 +65,6 @@
     <string name="what_to_do_with_ringtone">Opgeslagen! Dit uw standaardbeltoon maken of toewijzen aan een contactpersoon?</string>
     <string name="set_default_notification">Opgeslagen! Dit uw standaardmelding maken?</string>
     <string name="make_default_ringtone_button">Maak Standaard</string>
-    <string name="choose_contact_ringtone_button">Toewijzen aan contact</string>
     <string name="do_nothing_with_ringtone_button">Sluiten</string>
     <string name="default_ringtone_success_message">Standaardbeltoon gewijzigd</string>
     <string name="default_notification_success_message">Standaardmeldingsgeluid gewijzigd</string>

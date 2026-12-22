@@ -65,7 +65,6 @@
     <string name="what_to_do_with_ringtone">تم الحفظ! هل تريد تعيين هذا كنغمة رنين افتراضية أو تعيينه لجهة اتصال؟</string>
     <string name="set_default_notification">تم الحفظ! هل تريد تعيين هذا كإشعار افتراضي؟</string>
     <string name="make_default_ringtone_button">جعله افتراضياً</string>
-    <string name="choose_contact_ringtone_button">تعيين لجهة اتصال</string>
     <string name="do_nothing_with_ringtone_button">إغلاق</string>
     <string name="default_ringtone_success_message">تم تغيير نغمة الرنين الافتراضية</string>
     <string name="default_notification_success_message">تم تغيير صوت الإشعار الافتراضي</string>

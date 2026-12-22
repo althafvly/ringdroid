@@ -65,7 +65,6 @@
     <string name="what_to_do_with_ringtone">Zapisano! Ustawić jako domyślny dzwonek czy przypisać do kontaktu?</string>
     <string name="set_default_notification">Zapisano! Ustawić jako domyślne powiadomienie?</string>
     <string name="make_default_ringtone_button">Ustaw domyślny</string>
-    <string name="choose_contact_ringtone_button">Przypisz do kontaktu</string>
     <string name="do_nothing_with_ringtone_button">Zamknij</string>
     <string name="default_ringtone_success_message">Zmieniono domyślny dzwonek</string>
     <string name="default_notification_success_message">Zmieniono domyślny dźwięk powiadomienia</string>

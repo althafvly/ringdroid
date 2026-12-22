@@ -65,7 +65,6 @@
     <string name="what_to_do_with_ringtone">¡Guardado! ¿Establecerlo como su tono de llamada predeterminado o asignarlo a un contacto?</string>
     <string name="set_default_notification">¡Guardado! ¿Establecerlo como su notificación predeterminada?</string>
     <string name="make_default_ringtone_button">Establecer Predeterminado</string>
-    <string name="choose_contact_ringtone_button">Asignar a Contacto</string>
     <string name="do_nothing_with_ringtone_button">Cerrar</string>
     <string name="default_ringtone_success_message">Tono de llamada predeterminado cambiado</string>
     <string name="default_notification_success_message">Sonido de notificación predeterminado cambiado</string>

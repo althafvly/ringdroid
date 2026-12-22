@@ -65,7 +65,6 @@
     <string name="what_to_do_with_ringtone">Enregistré! Voulez-vous en faire votre sonnerie par défaut ou l\'attribuer à un contact?</string>
     <string name="set_default_notification">Enregistré! Voulez-vous en faire votre notification par défaut?</string>
     <string name="make_default_ringtone_button">Définir par Défaut</string>
-    <string name="choose_contact_ringtone_button">Attribuer à un Contact</string>
     <string name="do_nothing_with_ringtone_button">Fermer</string>
     <string name="default_ringtone_success_message">Sonnerie par défaut changée</string>
     <string name="default_notification_success_message">Son de notification par défaut changé</string>

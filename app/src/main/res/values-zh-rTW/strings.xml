@@ -65,7 +65,6 @@
     <string name="what_to_do_with_ringtone">已儲存! 將此設為您的預設鈴聲或分配給聯絡人？</string>
     <string name="set_default_notification">已儲存! 將此設為您的預設通知？</string>
     <string name="make_default_ringtone_button">設為預設</string>
-    <string name="choose_contact_ringtone_button">分配給聯絡人</string>
     <string name="do_nothing_with_ringtone_button">關閉</string>
     <string name="default_ringtone_success_message">預設鈴聲已變更</string>
     <string name="default_notification_success_message">預設通知聲音已變更</string>

@@ -65,7 +65,6 @@
     <string name="what_to_do_with_ringtone">保存しました！これをデフォルトの着信音にしますか、それとも連絡先に割り当てますか？</string>
     <string name="set_default_notification">保存しました！これをデフォルトの通知にしますか？</string>
     <string name="make_default_ringtone_button">デフォルトにする</string>
-    <string name="choose_contact_ringtone_button">連絡先に割り当てる</string>
     <string name="do_nothing_with_ringtone_button">閉じる</string>
     <string name="default_ringtone_success_message">デフォルトの着信音が変更されました</string>
     <string name="default_notification_success_message">デフォルトの通知音が変更されました</string>

@@ -65,7 +65,6 @@
     <string name="what_to_do_with_ringtone">Salvo! Tornar este seu toque padrão ou atribuí-lo a um contato?</string>
     <string name="set_default_notification">Salvo! Tornar este sua notificação padrão?</string>
     <string name="make_default_ringtone_button">Tornar Padrão</string>
-    <string name="choose_contact_ringtone_button">Atribuir a Contato</string>
     <string name="do_nothing_with_ringtone_button">Fechar</string>
     <string name="default_ringtone_success_message">Toque padrão alterado</string>
     <string name="default_notification_success_message">Som de notificação padrão alterado</string>

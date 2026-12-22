@@ -111,7 +111,7 @@
     <string name="what_to_do_with_ringtone">Saved!  Make this your default ringtone or assign it to a contact?</string>
     <string name="set_default_notification">Saved!  Make this your default notification?</string>
     <string name="make_default_ringtone_button">Make Default</string>
-    <string name="choose_contact_ringtone_button">Assign to Contact</string>
+    <string name="choose_contact_ringtone_button" translatable="false">@string/context_menu_contact</string>
     <string name="do_nothing_with_ringtone_button">Close</string>
     <string name="default_ringtone_success_message">Changed default ringtone</string>
     <string name="default_notification_success_message">Changed default notification sound</string>

@@ -65,7 +65,6 @@
     <string name="what_to_do_with_ringtone">Gespeichert! Als Standard-Klingelton festlegen oder einem Kontakt zuweisen?</string>
     <string name="set_default_notification">Gespeichert! Als Standard-Benachrichtigung festlegen?</string>
     <string name="make_default_ringtone_button">Als Standard festlegen</string>
-    <string name="choose_contact_ringtone_button">Kontakt zuweisen</string>
     <string name="do_nothing_with_ringtone_button">Schließen</string>
     <string name="default_ringtone_success_message">Standard-Klingelton geändert</string>
     <string name="default_notification_success_message">Standard-Benachrichtigungston geändert</string>

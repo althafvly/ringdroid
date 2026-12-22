@@ -65,7 +65,6 @@
     <string name="what_to_do_with_ringtone">सहेज लिया गया! क्या इसे अपना डिफ़ॉल्ट रिंगटोन बनाना है या किसी संपर्क को असाइन करना है?</string>
     <string name="set_default_notification">सहेज लिया गया! क्या इसे अपनी डिफ़ॉल्ट अधिसूचना बनाना है?</string>
     <string name="make_default_ringtone_button">डिफ़ॉल्ट बनाएं</string>
-    <string name="choose_contact_ringtone_button">संपर्क को असाइन करें</string>
     <string name="do_nothing_with_ringtone_button">बंद करें</string>
     <string name="default_ringtone_success_message">डिफ़ॉल्ट रिंगटोन बदल दिया गया</string>
     <string name="default_notification_success_message">डिफ़ॉल्ट अधिसूचना ध्वनि बदल दी गई</string>

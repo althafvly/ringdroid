@@ -65,7 +65,6 @@
     <string name="what_to_do_with_ringtone">저장되었습니다! 이것을 기본 벨소리로 설정하거나 연락처에 할당하시겠습니까?</string>
     <string name="set_default_notification">저장되었습니다! 이것을 기본 알림으로 설정하시겠습니까?</string>
     <string name="make_default_ringtone_button">기본으로 설정</string>
-    <string name="choose_contact_ringtone_button">연락처에 할당</string>
     <string name="do_nothing_with_ringtone_button">닫기</string>
     <string name="default_ringtone_success_message">기본 벨소리가 변경되었습니다</string>
     <string name="default_notification_success_message">기본 알림 소리가 변경되었습니다</string>
