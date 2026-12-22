@@ -24,18 +24,11 @@ android {
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro",
             )
-            isDebuggable = false
-            isJniDebuggable = false
             vcsInfo.include = false
         }
 
         getByName("debug") {
             applicationIdSuffix = ".dev"
-            isDebuggable = true
-            isJniDebuggable = true
-            isMinifyEnabled = false
-            enableAndroidTestCoverage = true
-            enableUnitTestCoverage = true
         }
     }
 
