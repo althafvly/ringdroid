@@ -31,14 +31,6 @@ object RingdroidUtils {
                 MediaStore.Audio.Media.EXTERNAL_CONTENT_URI
             }
 
-    val internalAudioCollectionUri: Uri
-        get() =
-            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
-                MediaStore.Audio.Media.getContentUri(MediaStore.VOLUME_INTERNAL)
-            } else {
-                MediaStore.Audio.Media.INTERNAL_CONTENT_URI
-            }
-
     fun applyStatusBarInsets(toolbarContainer: View?) {
         if (toolbarContainer == null) return
         ViewCompat.setOnApplyWindowInsetsListener(toolbarContainer) { v, windowInsets ->

@@ -44,30 +44,25 @@ fun <D : Dialog> D.dismissOnDestroy(): D = apply {
 }
 
 /** Shows an error that closes [activity] when dismissed. */
-fun showFinalAlert(activity: Activity, message: CharSequence) {
-    if (activity.isFinishing || activity.isDestroyed) {
-        return
-    }
-    AlertDialog
-        .Builder(activity)
-        .setTitle(R.string.alert_title_failure)
-        .setMessage(message)
+fun showFinalAlert(activity: Activity, message: CharSequence) = showFailure(activity) {
+    setMessage(message)
         .setPositiveButton(android.R.string.ok) { _, _ -> activity.finish() }
         .setCancelable(false)
-        .show()
-        .dismissOnDestroy()
 }
 
 /** Shows an error that leaves the current screen open. */
-fun showErrorAlert(activity: Activity, messageId: Int) {
+fun showErrorAlert(activity: Activity, messageId: Int) = showFailure(activity) {
+    setMessage(messageId).setPositiveButton(android.R.string.ok, null)
+}
+
+private fun showFailure(activity: Activity, configure: AlertDialog.Builder.() -> Unit) {
     if (activity.isFinishing || activity.isDestroyed) {
         return
     }
     AlertDialog
         .Builder(activity)
         .setTitle(R.string.alert_title_failure)
-        .setMessage(messageId)
-        .setPositiveButton(android.R.string.ok, null)
+        .apply(configure)
         .show()
         .dismissOnDestroy()
 }
