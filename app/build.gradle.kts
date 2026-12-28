@@ -66,6 +66,17 @@ dependencies {
     androidTestImplementation(libs.androidx.test.runner)
 }
 
+// The shared-audio test provider runs in the test package's process, which lacks the Kotlin library.
+tasks.withType<org.jetbrains.kotlin.gradle.tasks.KotlinCompile>().configureEach {
+    if (name.endsWith("AndroidTestKotlin")) {
+        compilerOptions.freeCompilerArgs.addAll(
+            "-Xno-param-assertions",
+            "-Xno-call-assertions",
+            "-Xno-receiver-assertions",
+        )
+    }
+}
+
 configurations.configureEach {
     // Baseline profiles barely help an app this small.
     exclude(group = "androidx.profileinstaller")

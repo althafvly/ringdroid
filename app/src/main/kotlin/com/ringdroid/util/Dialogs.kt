@@ -55,10 +55,12 @@ fun showErrorAlert(activity: Activity, messageId: Int) = showFailure(activity) {
     setMessage(messageId).setPositiveButton(android.R.string.ok, null)
 }
 
-private fun showFailure(activity: Activity, configure: AlertDialog.Builder.() -> Unit) {
-    if (activity.isFinishing || activity.isDestroyed) {
-        return
-    }
+private fun showFailure(
+    activity: Activity,
+    configure: AlertDialog.Builder.() -> Unit,
+): AlertDialog? = if (activity.isFinishing || activity.isDestroyed) {
+    null
+} else {
     AlertDialog
         .Builder(activity)
         .setTitle(R.string.alert_title_failure)

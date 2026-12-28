@@ -38,7 +38,12 @@ class SoundFileTest {
     @Test
     fun supportedExtensions() {
         val extensions = SoundFile.getSupportedExtensions().toList()
-        assertTrue(extensions.containsAll(listOf("wav", "mp3", "flac", "opus", "wma", "mkv")))
+        assertTrue(
+            extensions.containsAll(
+                listOf("mp3", "wav", "amr", "aac", "m4a", "ogg", "flac", "opus"),
+            ),
+        )
+        assertFalse(extensions.contains("wma"))
     }
 
     @Test
@@ -49,11 +54,14 @@ class SoundFileTest {
             "track.m4a",
             "track.flac",
             "track.opus",
-            "track.wma",
-            "track.mkv",
+            "track.ogg",
+            "track.aac",
+            "track.amr",
         )) {
             assertTrue(name, SoundFile.isFilenameSupported(name))
         }
+        assertFalse(SoundFile.isFilenameSupported("track.wma"))
+        assertFalse(SoundFile.isFilenameSupported("track.mkv"))
         assertFalse(SoundFile.isFilenameSupported("image.jpg"))
         assertFalse(SoundFile.isFilenameSupported("document.txt"))
     }
