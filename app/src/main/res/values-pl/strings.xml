@@ -70,7 +70,6 @@
     <string name="play_error">Nie można odtworzyć tego pliku</string>
     <string name="record_error">Błąd nagrywania audio</string>
     <string name="too_small_error">Za krótki, aby zapisać. Wydłuż go.</string>
-    <string name="no_space_error">Za mało miejsca w pamięci.</string>
     <string name="bad_extension_error">Nieobsługiwany typ pliku:</string>
 
     <string name="required_storage_permission">Wymagane uprawnienie do pamięci, aby wyświetlić audio</string>

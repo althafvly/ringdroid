@@ -10,6 +10,7 @@ import com.ringdroid.dialog.FileSaveDialog
 import com.ringdroid.soundfile.SoundFile
 import com.ringdroid.util.ListenerEvents
 import com.ringdroid.util.RingdroidUtils
+import com.ringdroid.util.errorText
 
 /** Saves the editor's selection in the background and keeps the result across recreation. */
 internal class SaveViewModel(application: Application) : AndroidViewModel(application) {
@@ -26,10 +27,10 @@ internal class SaveViewModel(application: Application) : AndroidViewModel(applic
 
     /** The saved file, until the user has chosen what to do with it. */
     var savedUri: Uri? = null
-    private var errorId = 0
+    private var error: CharSequence? = null
 
     /** Returns the message of a failed save once, or null. */
-    fun takeError(): Int? = errorId.takeIf { it != 0 }?.also { errorId = 0 }
+    fun takeError(): CharSequence? = error?.also { error = null }
 
     fun save(soundFile: SoundFile, title: CharSequence, gain: Float, kind: Int, clip: Clip) {
         isSaving = true
@@ -42,7 +43,8 @@ internal class SaveViewModel(application: Application) : AndroidViewModel(applic
                 finish { savedUri = uri }
             } catch (e: RingtoneSaver.SaveException) {
                 Log.e(TAG, "Save failed", e.cause)
-                finish { errorId = e.messageId }
+                val message = errorText(getApplication(), e.cause, e.messageId)
+                finish { error = message }
             }
         }
     }

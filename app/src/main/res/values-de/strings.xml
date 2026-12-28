@@ -70,7 +70,6 @@
     <string name="play_error">Datei kann nicht abgespielt werden</string>
     <string name="record_error">Fehler bei der Audioaufnahme</string>
     <string name="too_small_error">Zu kurz zum Speichern. Bitte verlängern.</string>
-    <string name="no_space_error">Nicht genug Speicherplatz.</string>
     <string name="bad_extension_error">Nicht unterstützter Dateityp:</string>
 
     <string name="required_storage_permission">Speicherberechtigung zum Auflisten von Audio nötig</string>

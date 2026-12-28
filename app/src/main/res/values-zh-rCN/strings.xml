@@ -70,7 +70,6 @@
     <string name="play_error">无法播放此文件</string>
     <string name="record_error">录制音频时出错</string>
     <string name="too_small_error">太短，无法保存。请加长。</string>
-    <string name="no_space_error">存储空间不足。</string>
     <string name="bad_extension_error">不支持的文件类型:</string>
 
     <string name="required_storage_permission">需要存储权限才能列出音频</string>

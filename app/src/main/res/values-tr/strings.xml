@@ -70,7 +70,6 @@
     <string name="play_error">Bu dosya oynatılamıyor</string>
     <string name="record_error">Ses kaydı hatası</string>
     <string name="too_small_error">Kaydetmek için çok kısa. Uzatın.</string>
-    <string name="no_space_error">Yeterli depolama alanı yok.</string>
     <string name="bad_extension_error">Desteklenmeyen dosya türü:</string>
 
     <string name="required_storage_permission">Sesleri listelemek için depolama izni gerekli</string>

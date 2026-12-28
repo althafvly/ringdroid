@@ -70,7 +70,6 @@
     <string name="play_error">Não é possível reproduzir este arquivo</string>
     <string name="record_error">Erro ao gravar áudio</string>
     <string name="too_small_error">Curto demais para salvar. Deixe-o mais longo.</string>
-    <string name="no_space_error">Espaço de armazenamento insuficiente.</string>
     <string name="bad_extension_error">Tipo de arquivo não suportado:</string>
 
     <string name="required_storage_permission">Permissão de armazenamento necessária para listar áudio</string>

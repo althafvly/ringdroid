@@ -18,6 +18,7 @@ import com.ringdroid.data.Clip
 import com.ringdroid.data.EditorSelection
 import com.ringdroid.databinding.EditorBinding
 import com.ringdroid.soundfile.SoundFile
+import com.ringdroid.util.errorText
 import com.ringdroid.util.showErrorAlert
 import com.ringdroid.util.showFinalAlert
 import com.ringdroid.view.MarkerLayout
@@ -127,7 +128,7 @@ class RingdroidEditActivity : ComponentActivity() {
         val markerInput = MarkerInput(selection, binding.startmarker, handler) { updateDisplay() }
         playback =
             EditorPlayback(binding, viewModel, markerInput, { updateDisplay() }) {
-                closeWithError(it, getText(R.string.play_error))
+                closeWithError(it, errorText(this, it, R.string.play_error))
             }
         labels = PositionLabels(binding, selection, handler) { updateDisplay() }
         val waveformInput = WaveformInput(selection, waveformView, playback) { updateDisplay() }
@@ -201,7 +202,7 @@ class RingdroidEditActivity : ComponentActivity() {
         }
         val loaded = viewModel.soundFile ?: return
         if (selection.endPos <= selection.startPos) {
-            showErrorAlert(this, R.string.too_small_error)
+            showErrorAlert(this, getText(R.string.too_small_error))
             return
         }
         val scale = waveformView.scale

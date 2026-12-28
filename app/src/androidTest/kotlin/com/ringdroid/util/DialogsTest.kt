@@ -7,7 +7,6 @@ import android.view.View
 import androidx.test.core.app.ActivityScenario
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
-import com.ringdroid.R
 import com.ringdroid.activity.RingdroidEditActivity
 import com.ringdroid.soundfile.TestAudio
 import org.junit.Assert.assertFalse
@@ -47,7 +46,7 @@ class DialogsTest {
             lateinit var alert: AlertDialog
             scenario.onActivity {
                 activity = it
-                alert = checkNotNull(showErrorAlert(it, R.string.read_error))
+                alert = checkNotNull(showErrorAlert(it, "error"))
                 alert.getButton(AlertDialog.BUTTON_POSITIVE).performClick()
             }
             InstrumentationRegistry.getInstrumentation().waitForIdleSync()
@@ -76,7 +75,7 @@ class DialogsTest {
         withEditor { scenario ->
             scenario.onActivity { activity ->
                 activity.finish()
-                assertNull(showErrorAlert(activity, R.string.read_error))
+                assertNull(showErrorAlert(activity, "error"))
                 assertNull(showFinalAlert(activity, "error"))
             }
         }

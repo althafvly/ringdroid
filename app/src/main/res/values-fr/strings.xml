@@ -70,7 +70,6 @@
     <string name="play_error">Impossible de lire ce fichier</string>
     <string name="record_error">Erreur lors de l\'enregistrement audio</string>
     <string name="too_small_error">Trop court pour être enregistré. Allongez-le.</string>
-    <string name="no_space_error">Espace de stockage insuffisant.</string>
     <string name="bad_extension_error">Type de fichier non pris en charge:</string>
 
     <string name="required_storage_permission">Autorisation de stockage requise pour lister l\'audio</string>

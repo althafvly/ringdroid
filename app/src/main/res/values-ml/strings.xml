@@ -70,7 +70,6 @@
     <string name="play_error">ഈ ഫയൽ പ്ലേ ചെയ്യാനാകില്ല</string>
     <string name="record_error">ഓഡിയോ റെക്കോർഡിംഗിൽ പിശക്</string>
     <string name="too_small_error">സേവ് ചെയ്യാൻ വളരെ ചെറുതാണ്. നീളം കൂട്ടുക.</string>
-    <string name="no_space_error">ആവശ്യത്തിന് സ്റ്റോറേജ് ഇല്ല.</string>
     <string name="bad_extension_error">പിന്തുണയില്ലാത്ത ഫയൽ തരം:</string>
 
     <string name="required_storage_permission">ഓഡിയോ ലിസ്റ്റ് ചെയ്യാൻ സ്റ്റോറേജ് അനുമതി വേണം</string>

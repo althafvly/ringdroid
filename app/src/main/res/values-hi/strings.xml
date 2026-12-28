@@ -70,7 +70,6 @@
     <string name="play_error">यह फ़ाइल नहीं चल सकती</string>
     <string name="record_error">ऑडियो रिकॉर्ड करने में त्रुटि</string>
     <string name="too_small_error">सहेजने के लिए बहुत छोटा है। इसे लंबा करें।</string>
-    <string name="no_space_error">पर्याप्त स्टोरेज नहीं है।</string>
     <string name="bad_extension_error">असमर्थित फ़ाइल प्रकार:</string>
 
     <string name="required_storage_permission">ऑडियो सूची के लिए स्टोरेज अनुमति आवश्यक है</string>

@@ -7,6 +7,7 @@ import android.content.Context
 import android.content.ContextWrapper
 import android.graphics.Color
 import android.view.View
+import androidx.annotation.StringRes
 import androidx.core.graphics.drawable.toDrawable
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleEventObserver
@@ -51,9 +52,12 @@ fun showFinalAlert(activity: Activity, message: CharSequence) = showFailure(acti
 }
 
 /** Shows an error that leaves the current screen open. */
-fun showErrorAlert(activity: Activity, messageId: Int) = showFailure(activity) {
-    setMessage(messageId).setPositiveButton(android.R.string.ok, null)
+fun showErrorAlert(activity: Activity, message: CharSequence) = showFailure(activity) {
+    setMessage(message).setPositiveButton(android.R.string.ok, null)
 }
+
+fun errorText(context: Context, cause: Throwable?, @StringRes fallback: Int): CharSequence =
+    cause?.localizedMessage?.takeIf { it.isNotBlank() } ?: context.getText(fallback)
 
 private fun showFailure(
     activity: Activity,

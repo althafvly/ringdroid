@@ -104,7 +104,6 @@
     <string name="play_error">Can’t play this file</string>
     <string name="record_error">Error recording audio</string>
     <string name="too_small_error">Too short to save. Make it longer.</string>
-    <string name="no_space_error">Not enough storage space.</string>
     <string name="bad_extension_error">Unsupported file type:</string>
 
     <!-- Permissions -->

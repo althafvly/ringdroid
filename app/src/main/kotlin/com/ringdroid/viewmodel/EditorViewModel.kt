@@ -13,6 +13,7 @@ import com.ringdroid.soundfile.SoundFile
 import com.ringdroid.soundfile.SoundRecorder
 import com.ringdroid.util.ListenerEvents
 import com.ringdroid.util.RingdroidUtils
+import com.ringdroid.util.errorText
 import java.io.File
 import java.io.IOException
 
@@ -111,7 +112,7 @@ internal class EditorViewModel(application: Application) : AndroidViewModel(appl
 
             fun failed(e: Exception) {
                 sound?.release()
-                fail(e, app.getText(errorMessage))
+                fail(e, errorText(app, e, errorMessage))
             }
             try {
                 sound = produce()

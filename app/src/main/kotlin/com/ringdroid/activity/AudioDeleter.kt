@@ -16,6 +16,7 @@ import com.ringdroid.databinding.DialogConfirmDeleteBinding
 import com.ringdroid.util.PendingAction
 import com.ringdroid.util.RingdroidUtils
 import com.ringdroid.util.createDialog
+import com.ringdroid.util.errorText
 import java.io.File
 
 /**
@@ -125,7 +126,13 @@ internal class AudioDeleter(
 
     private fun showFailed(cause: RuntimeException?) {
         Log.e(TAG, "Delete failed", cause)
-        Toast.makeText(activity, R.string.delete_failed, Toast.LENGTH_SHORT).show()
+        Toast
+            .makeText(
+                activity,
+                errorText(activity, cause, R.string.delete_failed),
+                Toast.LENGTH_SHORT,
+            )
+            .show()
     }
 
     private companion object {

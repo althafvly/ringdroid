@@ -70,7 +70,6 @@
     <string name="play_error">تعذر تشغيل هذا الملف</string>
     <string name="record_error">خطأ في تسجيل الصوت</string>
     <string name="too_small_error">قصير جداً للحفظ. اجعله أطول.</string>
-    <string name="no_space_error">لا توجد مساحة تخزين كافية.</string>
     <string name="bad_extension_error">نوع ملف غير مدعوم:</string>
 
     <string name="required_storage_permission">يلزم إذن التخزين لعرض الملفات الصوتية</string>

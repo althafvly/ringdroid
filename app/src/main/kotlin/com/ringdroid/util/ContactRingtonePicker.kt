@@ -73,27 +73,27 @@ class ContactRingtonePicker(
             return
         }
         RingdroidUtils.BACKGROUND.execute {
-            val name =
-                try {
-                    assign(contactUri, ringtone)
-                } catch (e: SecurityException) {
-                    Log.e(TAG, "Failed to assign ringtone to $contactUri", e)
-                    null
-                } catch (e: IllegalArgumentException) {
-                    Log.e(TAG, "Failed to assign ringtone to $contactUri", e)
-                    null
-                }
-            activity.runOnUiThread { onAssigned(name) }
+            var name: String? = null
+            var error: RuntimeException? = null
+            try {
+                name = assign(contactUri, ringtone)
+            } catch (e: SecurityException) {
+                error = e
+            } catch (e: IllegalArgumentException) {
+                error = e
+            }
+            if (error != null) Log.e(TAG, "Failed to assign ringtone to $contactUri", error)
+            activity.runOnUiThread { onAssigned(name, error) }
         }
     }
 
-    private fun onAssigned(name: String?) {
+    private fun onAssigned(name: String?, error: RuntimeException?) {
         if (!activity.isFinishing && !activity.isDestroyed) {
             val message =
                 if (name != null) {
                     activity.getString(R.string.success_contact_ringtone) + " " + name
                 } else {
-                    activity.getString(R.string.assign_contact_failed)
+                    errorText(activity, error, R.string.assign_contact_failed)
                 }
             Toast.makeText(activity, message, Toast.LENGTH_SHORT).show()
         }

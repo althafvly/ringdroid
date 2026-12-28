@@ -70,7 +70,6 @@
     <string name="play_error">このファイルを再生できません</string>
     <string name="record_error">オーディオ録音エラー</string>
     <string name="too_small_error">短すぎて保存できません。長くしてください。</string>
-    <string name="no_space_error">ストレージの空き容量が不足しています。</string>
     <string name="bad_extension_error">未対応のファイル形式:</string>
 
     <string name="required_storage_permission">オーディオの一覧表示にはストレージの権限が必要です</string>

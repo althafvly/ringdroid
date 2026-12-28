@@ -70,7 +70,6 @@
     <string name="play_error">이 파일을 재생할 수 없습니다</string>
     <string name="record_error">오디오 녹음 오류</string>
     <string name="too_small_error">너무 짧아 저장할 수 없습니다. 더 길게 만드세요.</string>
-    <string name="no_space_error">저장 공간이 부족합니다.</string>
     <string name="bad_extension_error">지원되지 않는 파일 형식:</string>
 
     <string name="required_storage_permission">오디오 목록을 표시하려면 저장소 권한이 필요합니다</string>

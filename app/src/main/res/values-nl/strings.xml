@@ -70,7 +70,6 @@
     <string name="play_error">Kan dit bestand niet afspelen</string>
     <string name="record_error">Fout bij het opnemen van audio</string>
     <string name="too_small_error">Te kort om op te slaan. Maak het langer.</string>
-    <string name="no_space_error">Onvoldoende opslagruimte.</string>
     <string name="bad_extension_error">Niet-ondersteund bestandstype:</string>
 
     <string name="required_storage_permission">Opslagtoestemming nodig om audio te tonen</string>

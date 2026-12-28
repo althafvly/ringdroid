@@ -53,9 +53,7 @@ internal class RingtoneSaver(
                 failed(e)
             }
         }
-        val message = error?.message.orEmpty()
-        val noSpace = message.contains("ENOSPC") || message.contains("No space left on device")
-        throw SaveException(if (noSpace) R.string.no_space_error else R.string.write_error, error)
+        throw SaveException(R.string.write_error, error)
     }
 
     @RequiresApi(Build.VERSION_CODES.Q)

@@ -3,7 +3,6 @@ package com.ringdroid.viewmodel
 import android.app.Application
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
-import com.ringdroid.R
 import com.ringdroid.data.Clip
 import com.ringdroid.dialog.FileSaveDialog
 import com.ringdroid.soundfile.SoundFile
@@ -63,7 +62,7 @@ class SaveViewModelTest {
         save(Clip(0, 0, 0))
         assertFalse(viewModel.isSaving)
         assertNull(viewModel.savedUri)
-        assertEquals(R.string.write_error, viewModel.takeError())
+        assertFalse(viewModel.takeError().isNullOrBlank())
         assertNull(viewModel.takeError())
     }
 

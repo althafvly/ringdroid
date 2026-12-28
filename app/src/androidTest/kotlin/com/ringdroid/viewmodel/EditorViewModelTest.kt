@@ -59,7 +59,7 @@ class EditorViewModelTest {
         val events = Events()
         events.await(viewModel) { viewModel.load(Uri.fromFile(cacheFile("missing.wav"))) }
         assertEquals("failed", events.names.last())
-        assertEquals(context.getText(R.string.read_error), events.message)
+        assertTrue(events.message.toString().contains("missing.wav"))
     }
 
     @Test
