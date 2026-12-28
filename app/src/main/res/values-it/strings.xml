@@ -64,6 +64,7 @@
     <string name="success_contact_ringtone">Suoneria assegnata a:</string>
     <string name="assign_contact_failed">Impossibile assegnare la suoneria.</string>
     <string name="no_contacts_app">Nessuna app Contatti trovata.</string>
+    <string name="contact_ringtone_hint">Imposta la suoneria dal menu del contatto</string>
 
     <string name="alert_title_failure">Errore</string>
 
@@ -77,7 +78,6 @@
     <string name="required_storage_permission">Permesso di archiviazione necessario per elencare l\'audio</string>
     <string name="required_mic_permission">Permesso del microfono necessario per registrare</string>
     <string name="required_system_modify_permission">Permesso delle impostazioni necessario per impostare le suonerie</string>
-    <string name="require_contacts_permission">Permesso dei contatti necessario per assegnare le suonerie</string>
 
     <string name="about_description">Taglia file audio per creare suonerie, sveglie e notifiche.</string>
     <string name="about_developers_title">Sviluppatori:</string>

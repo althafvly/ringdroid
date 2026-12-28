@@ -64,6 +64,7 @@
     <string name="success_contact_ringtone">Beltoon toegewezen aan:</string>
     <string name="assign_contact_failed">Kan de beltoon niet toewijzen.</string>
     <string name="no_contacts_app">Geen contacten-app gevonden.</string>
+    <string name="contact_ringtone_hint">Stel de beltoon in via het menu van het contact</string>
 
     <string name="alert_title_failure">Fout</string>
 
@@ -77,7 +78,6 @@
     <string name="required_storage_permission">Opslagtoestemming nodig om audio te tonen</string>
     <string name="required_mic_permission">Microfoontoestemming nodig om op te nemen</string>
     <string name="required_system_modify_permission">Instellingentoestemming nodig om beltonen in te stellen</string>
-    <string name="require_contacts_permission">Contacttoestemming nodig om beltonen toe te wijzen</string>
 
     <string name="about_description">Knip audiobestanden tot beltonen, alarmen en meldingen.</string>
     <string name="about_developers_title">Ontwikkelaars:</string>

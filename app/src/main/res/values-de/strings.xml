@@ -64,6 +64,7 @@
     <string name="success_contact_ringtone">Klingelton zugewiesen an:</string>
     <string name="assign_contact_failed">Klingelton konnte nicht zugewiesen werden.</string>
     <string name="no_contacts_app">Keine Kontakte-App gefunden.</string>
+    <string name="contact_ringtone_hint">Klingelton im Menü des Kontakts festlegen</string>
 
     <string name="alert_title_failure">Fehler</string>
 
@@ -77,7 +78,6 @@
     <string name="required_storage_permission">Speicherberechtigung zum Auflisten von Audio nötig</string>
     <string name="required_mic_permission">Mikrofonberechtigung zum Aufnehmen nötig</string>
     <string name="required_system_modify_permission">Einstellungsberechtigung zum Festlegen von Klingeltönen nötig</string>
-    <string name="require_contacts_permission">Kontaktberechtigung zum Zuweisen von Klingeltönen nötig</string>
 
     <string name="about_description">Audiodateien zu Klingeltönen, Weckern und Benachrichtigungen schneiden.</string>
     <string name="about_developers_title">Entwickler:</string>

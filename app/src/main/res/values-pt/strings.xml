@@ -64,6 +64,7 @@
     <string name="success_contact_ringtone">Toque atribuído a:</string>
     <string name="assign_contact_failed">Não foi possível atribuir o toque.</string>
     <string name="no_contacts_app">Nenhum aplicativo de contatos encontrado.</string>
+    <string name="contact_ringtone_hint">Defina o toque pelo menu do contato</string>
 
     <string name="alert_title_failure">Erro</string>
 
@@ -77,7 +78,6 @@
     <string name="required_storage_permission">Permissão de armazenamento necessária para listar áudio</string>
     <string name="required_mic_permission">Permissão do microfone necessária para gravar</string>
     <string name="required_system_modify_permission">Permissão de configurações necessária para definir toques</string>
-    <string name="require_contacts_permission">Permissão de contatos necessária para atribuir toques</string>
 
     <string name="about_description">Corte arquivos de áudio para criar toques, alarmes e notificações.</string>
     <string name="about_developers_title">Desenvolvedores:</string>

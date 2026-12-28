@@ -64,6 +64,7 @@
     <string name="success_contact_ringtone">Рингтон назначен:</string>
     <string name="assign_contact_failed">Не удалось назначить рингтон.</string>
     <string name="no_contacts_app">Приложение «Контакты» не найдено.</string>
+    <string name="contact_ringtone_hint">Установите рингтон в меню контакта</string>
 
     <string name="alert_title_failure">Ошибка</string>
 
@@ -77,7 +78,6 @@
     <string name="required_storage_permission">Нужно разрешение на хранилище для списка аудио</string>
     <string name="required_mic_permission">Нужно разрешение на микрофон для записи</string>
     <string name="required_system_modify_permission">Нужно разрешение на изменение настроек для установки рингтонов</string>
-    <string name="require_contacts_permission">Нужно разрешение на контакты для назначения рингтонов</string>
 
     <string name="about_description">Обрезайте аудиофайлы, создавая рингтоны, будильники и уведомления.</string>
     <string name="about_developers_title">Разработчики:</string>

@@ -64,6 +64,7 @@
     <string name="success_contact_ringtone">已将铃声分配给:</string>
     <string name="assign_contact_failed">无法分配铃声。</string>
     <string name="no_contacts_app">未找到通讯录应用。</string>
+    <string name="contact_ringtone_hint">请在联系人菜单中设置铃声</string>
 
     <string name="alert_title_failure">错误</string>
 
@@ -77,7 +78,6 @@
     <string name="required_storage_permission">需要存储权限才能列出音频</string>
     <string name="required_mic_permission">需要麦克风权限才能录音</string>
     <string name="required_system_modify_permission">需要设置权限才能设置铃声</string>
-    <string name="require_contacts_permission">需要联系人权限才能分配铃声</string>
 
     <string name="about_description">剪辑音频文件，制作铃声、闹钟和通知音。</string>
     <string name="about_developers_title">开发者:</string>

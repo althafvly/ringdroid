@@ -64,6 +64,7 @@
     <string name="success_contact_ringtone">Dzwonek przypisany do:</string>
     <string name="assign_contact_failed">Nie udało się przypisać dzwonka.</string>
     <string name="no_contacts_app">Nie znaleziono aplikacji kontaktów.</string>
+    <string name="contact_ringtone_hint">Ustaw dzwonek w menu kontaktu</string>
 
     <string name="alert_title_failure">Błąd</string>
 
@@ -77,7 +78,6 @@
     <string name="required_storage_permission">Wymagane uprawnienie do pamięci, aby wyświetlić audio</string>
     <string name="required_mic_permission">Wymagane uprawnienie do mikrofonu, aby nagrywać</string>
     <string name="required_system_modify_permission">Wymagane uprawnienie do ustawień, aby ustawiać dzwonki</string>
-    <string name="require_contacts_permission">Wymagane uprawnienie do kontaktów, aby przypisywać dzwonki</string>
 
     <string name="about_description">Przycinaj pliki audio na dzwonki, alarmy i powiadomienia.</string>
     <string name="about_developers_title">Deweloperzy:</string>

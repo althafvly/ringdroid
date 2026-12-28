@@ -64,6 +64,7 @@
     <string name="success_contact_ringtone">रिंगटोन असाइन की गई:</string>
     <string name="assign_contact_failed">रिंगटोन असाइन नहीं हो सकी।</string>
     <string name="no_contacts_app">कोई संपर्क ऐप नहीं मिला।</string>
+    <string name="contact_ringtone_hint">संपर्क के मेनू से रिंगटोन सेट करें</string>
 
     <string name="alert_title_failure">त्रुटि</string>
 
@@ -77,7 +78,6 @@
     <string name="required_storage_permission">ऑडियो सूची के लिए स्टोरेज अनुमति आवश्यक है</string>
     <string name="required_mic_permission">रिकॉर्ड करने के लिए माइक्रोफ़ोन अनुमति आवश्यक है</string>
     <string name="required_system_modify_permission">रिंगटोन सेट करने के लिए सेटिंग्स अनुमति आवश्यक है</string>
-    <string name="require_contacts_permission">रिंगटोन असाइन करने के लिए संपर्क अनुमति आवश्यक है</string>
 
     <string name="about_description">ऑडियो फ़ाइलों को काटकर रिंगटोन, अलार्म और सूचनाएं बनाएं।</string>
     <string name="about_developers_title">डेवलपर्स:</string>

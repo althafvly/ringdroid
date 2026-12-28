@@ -1,11 +1,15 @@
 package com.ringdroid.util
 
 import android.Manifest
+import android.app.AppOpsManager
 import android.content.ActivityNotFoundException
 import android.content.ContentUris
 import android.content.ContentValues
+import android.content.Intent
 import android.content.pm.PackageManager
 import android.net.Uri
+import android.os.Build
+import android.os.Process
 import android.provider.ContactsContract.Contacts
 import android.util.Log
 import android.widget.Toast
@@ -25,19 +29,10 @@ class ContactRingtonePicker(
         activity.registerForActivityResult(ActivityResultContracts.PickContact()) {
             onContactPicked(it)
         }
+
     private val permissionLauncher =
-        activity.registerForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
-            if (granted) {
-                launchPicker()
-            } else {
-                Toast
-                    .makeText(
-                        activity,
-                        R.string.require_contacts_permission,
-                        Toast.LENGTH_LONG,
-                    ).show()
-                onDone.run()
-            }
+        activity.registerForActivityResult(ActivityResultContracts.RequestPermission()) {
+            launchPicker()
         }
 
     // The ringtone waiting for the user to pick a contact.
@@ -45,13 +40,7 @@ class ContactRingtonePicker(
 
     fun pick(ringtoneUri: Uri) {
         pending.uri = ringtoneUri
-        if (activity.checkSelfPermission(Manifest.permission.WRITE_CONTACTS) ==
-            PackageManager.PERMISSION_GRANTED
-        ) {
-            launchPicker()
-        } else {
-            permissionLauncher.launch(Manifest.permission.WRITE_CONTACTS)
-        }
+        permissionLauncher.launch(Manifest.permission.WRITE_CONTACTS)
     }
 
     private fun launchPicker() {
@@ -69,6 +58,11 @@ class ContactRingtonePicker(
         val ringtone = pending.uri
         pending.uri = null
         if (contactUri == null || ringtone == null) {
+            onDone.run()
+            return
+        }
+        if (!canWriteContacts()) {
+            openContact(contactUri)
             onDone.run()
             return
         }
@@ -99,6 +93,36 @@ class ContactRingtonePicker(
         }
         onDone.run()
     }
+
+    // WRITE_CONTACTS ends at API 37; from 37.2, MANAGE_CONTACTS is granted in Settings as an app op.
+    private fun canWriteContacts(): Boolean =
+        activity.checkSelfPermission(Manifest.permission.WRITE_CONTACTS) ==
+            PackageManager.PERMISSION_GRANTED ||
+            (
+                Build.VERSION.SDK_INT >= Build.VERSION_CODES.CINNAMON_BUN &&
+                    Build.VERSION.SDK_INT_FULL >= Build.VERSION_CODES_FULL.CINNAMON_BUN_2 &&
+                    activity
+                        .getSystemService(AppOpsManager::class.java)
+                        .checkOpNoThrow(
+                            AppOpsManager.OPSTR_MANAGE_CONTACTS,
+                            Process.myUid(),
+                            activity.packageName,
+                        ) == AppOpsManager.MODE_ALLOWED
+                )
+
+    private fun openContact(contactUri: Uri) {
+        try {
+            activity.startActivity(Intent(Intent.ACTION_VIEW, withoutUserId(contactUri)))
+            Toast.makeText(activity, R.string.contact_ringtone_hint, Toast.LENGTH_LONG).show()
+        } catch (e: ActivityNotFoundException) {
+            Log.e(TAG, "No contacts app available", e)
+            Toast.makeText(activity, R.string.no_contacts_app, Toast.LENGTH_LONG).show()
+        }
+    }
+
+    // Some pickers return a user-qualified authority ("0@com.android.contacts") that contacts apps don't open.
+    private fun withoutUserId(uri: Uri): Uri =
+        uri.buildUpon().encodedAuthority(uri.encodedAuthority?.substringAfter('@')).build()
 
     /** Returns the contact's name, or null if [contactUri] didn't resolve to a contact. */
     private fun assign(contactUri: Uri, ringtone: Uri): String? {

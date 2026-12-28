@@ -64,6 +64,7 @@
     <string name="success_contact_ringtone">റിംഗ്‌ടോൺ നൽകി:</string>
     <string name="assign_contact_failed">റിംഗ്‌ടോൺ നൽകാനായില്ല.</string>
     <string name="no_contacts_app">കോൺടാക്റ്റ് ആപ്പ് കണ്ടെത്തിയില്ല.</string>
+    <string name="contact_ringtone_hint">കോൺടാക്റ്റിന്റെ മെനുവിൽ നിന്ന് റിംഗ്‌ടോൺ സജ്ജമാക്കുക</string>
 
     <string name="alert_title_failure">പിശക്</string>
 
@@ -77,7 +78,6 @@
     <string name="required_storage_permission">ഓഡിയോ ലിസ്റ്റ് ചെയ്യാൻ സ്റ്റോറേജ് അനുമതി വേണം</string>
     <string name="required_mic_permission">റെക്കോർഡ് ചെയ്യാൻ മൈക്രോഫോൺ അനുമതി വേണം</string>
     <string name="required_system_modify_permission">റിംഗ്‌ടോൺ സജ്ജമാക്കാൻ ക്രമീകരണ അനുമതി വേണം</string>
-    <string name="require_contacts_permission">റിംഗ്‌ടോൺ നൽകാൻ കോൺടാക്റ്റ് അനുമതി വേണം</string>
 
     <string name="about_description">ഓഡിയോ ഫയലുകൾ മുറിച്ച് റിംഗ്‌ടോണുകൾ, അലാറങ്ങൾ, നോട്ടിഫിക്കേഷനുകൾ ഉണ്ടാക്കുക.</string>
     <string name="about_developers_title">ഡെവലപ്പർമാർ:</string>

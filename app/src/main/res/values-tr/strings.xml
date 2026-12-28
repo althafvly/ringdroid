@@ -64,6 +64,7 @@
     <string name="success_contact_ringtone">Zil sesi atandı:</string>
     <string name="assign_contact_failed">Zil sesi atanamadı.</string>
     <string name="no_contacts_app">Kişiler uygulaması bulunamadı.</string>
+    <string name="contact_ringtone_hint">Zil sesini kişinin menüsünden ayarlayın</string>
 
     <string name="alert_title_failure">Hata</string>
 
@@ -77,7 +78,6 @@
     <string name="required_storage_permission">Sesleri listelemek için depolama izni gerekli</string>
     <string name="required_mic_permission">Kayıt için mikrofon izni gerekli</string>
     <string name="required_system_modify_permission">Zil sesi ayarlamak için ayar izni gerekli</string>
-    <string name="require_contacts_permission">Zil sesi atamak için kişiler izni gerekli</string>
 
     <string name="about_description">Ses dosyalarını keserek zil sesleri, alarmlar ve bildirimler oluşturun.</string>
     <string name="about_developers_title">Geliştiriciler:</string>

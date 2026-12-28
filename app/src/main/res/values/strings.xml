@@ -96,6 +96,7 @@
     <string name="success_contact_ringtone">Ringtone assigned to:</string>
     <string name="assign_contact_failed">Couldn’t assign the ringtone.</string>
     <string name="no_contacts_app">No contacts app found.</string>
+    <string name="contact_ringtone_hint">Set the ringtone from the contact’s menu</string>
 
     <!-- Alert dialogs -->
     <string name="alert_title_failure">Error</string>
@@ -112,7 +113,6 @@
     <string name="required_storage_permission">Storage permission needed to list audio</string>
     <string name="required_mic_permission">Microphone permission needed to record</string>
     <string name="required_system_modify_permission">Settings permission needed to set ringtones</string>
-    <string name="require_contacts_permission">Contacts permission needed to assign ringtones</string>
 
     <!-- About dialog -->
     <string name="about_description">Cut audio files into ringtones, alarms and notifications.</string>

@@ -64,6 +64,7 @@
     <string name="success_contact_ringtone">着信音を割り当てました:</string>
     <string name="assign_contact_failed">着信音を割り当てられませんでした。</string>
     <string name="no_contacts_app">連絡先アプリが見つかりません。</string>
+    <string name="contact_ringtone_hint">連絡先のメニューから着信音を設定してください</string>
 
     <string name="alert_title_failure">エラー</string>
 
@@ -77,7 +78,6 @@
     <string name="required_storage_permission">オーディオの一覧表示にはストレージの権限が必要です</string>
     <string name="required_mic_permission">録音にはマイクの権限が必要です</string>
     <string name="required_system_modify_permission">着信音の設定には設定変更の権限が必要です</string>
-    <string name="require_contacts_permission">着信音の割り当てには連絡先の権限が必要です</string>
 
     <string name="about_description">音声ファイルをカットして着信音、アラーム、通知を作成します。</string>
     <string name="about_developers_title">開発者:</string>

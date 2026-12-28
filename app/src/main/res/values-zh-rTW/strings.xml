@@ -64,6 +64,7 @@
     <string name="success_contact_ringtone">已將鈴聲指定給:</string>
     <string name="assign_contact_failed">無法指定鈴聲。</string>
     <string name="no_contacts_app">找不到聯絡人應用程式。</string>
+    <string name="contact_ringtone_hint">請在聯絡人選單中設定鈴聲</string>
 
     <string name="alert_title_failure">錯誤</string>
 
@@ -77,7 +78,6 @@
     <string name="required_storage_permission">需要儲存權限才能列出音訊</string>
     <string name="required_mic_permission">需要麥克風權限才能錄音</string>
     <string name="required_system_modify_permission">需要設定權限才能設定鈴聲</string>
-    <string name="require_contacts_permission">需要聯絡人權限才能指定鈴聲</string>
 
     <string name="about_description">剪輯音訊檔案，製作鈴聲、鬧鐘和通知音。</string>
     <string name="about_developers_title">開發者:</string>

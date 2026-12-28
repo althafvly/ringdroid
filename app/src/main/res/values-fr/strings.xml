@@ -64,6 +64,7 @@
     <string name="success_contact_ringtone">Sonnerie attribuée à:</string>
     <string name="assign_contact_failed">Impossible d\'attribuer la sonnerie.</string>
     <string name="no_contacts_app">Aucune application de contacts trouvée.</string>
+    <string name="contact_ringtone_hint">Définissez la sonnerie depuis le menu du contact</string>
 
     <string name="alert_title_failure">Erreur</string>
 
@@ -77,7 +78,6 @@
     <string name="required_storage_permission">Autorisation de stockage requise pour lister l\'audio</string>
     <string name="required_mic_permission">Autorisation du micro requise pour enregistrer</string>
     <string name="required_system_modify_permission">Autorisation des paramètres requise pour définir les sonneries</string>
-    <string name="require_contacts_permission">Autorisation des contacts requise pour attribuer les sonneries</string>
 
     <string name="about_description">Découpez des fichiers audio en sonneries, alarmes et notifications.</string>
     <string name="about_developers_title">Développeurs:</string>

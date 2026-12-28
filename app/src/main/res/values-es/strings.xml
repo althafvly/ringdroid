@@ -64,6 +64,7 @@
     <string name="success_contact_ringtone">Tono asignado a:</string>
     <string name="assign_contact_failed">No se pudo asignar el tono.</string>
     <string name="no_contacts_app">No se encontró ninguna aplicación de contactos.</string>
+    <string name="contact_ringtone_hint">Establece el tono desde el menú del contacto</string>
 
     <string name="alert_title_failure">Error</string>
 
@@ -77,7 +78,6 @@
     <string name="required_storage_permission">Se necesita permiso de almacenamiento para listar audio</string>
     <string name="required_mic_permission">Se necesita permiso de micrófono para grabar</string>
     <string name="required_system_modify_permission">Se necesita permiso de ajustes para establecer tonos</string>
-    <string name="require_contacts_permission">Se necesita permiso de contactos para asignar tonos</string>
 
     <string name="about_description">Corta archivos de audio para crear tonos, alarmas y notificaciones.</string>
     <string name="about_developers_title">Desarrolladores:</string>

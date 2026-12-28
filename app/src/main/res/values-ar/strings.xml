@@ -64,6 +64,7 @@
     <string name="success_contact_ringtone">تم تعيين نغمة الرنين لـ:</string>
     <string name="assign_contact_failed">تعذّر تعيين نغمة الرنين.</string>
     <string name="no_contacts_app">لم يتم العثور على تطبيق جهات اتصال.</string>
+    <string name="contact_ringtone_hint">عيّن نغمة الرنين من قائمة جهة الاتصال</string>
 
     <string name="alert_title_failure">خطأ</string>
 
@@ -77,7 +78,6 @@
     <string name="required_storage_permission">يلزم إذن التخزين لعرض الملفات الصوتية</string>
     <string name="required_mic_permission">يلزم إذن الميكروفون للتسجيل</string>
     <string name="required_system_modify_permission">يلزم إذن الإعدادات لتعيين النغمات</string>
-    <string name="require_contacts_permission">يلزم إذن جهات الاتصال لتعيين النغمات</string>
 
     <string name="about_description">قص الملفات الصوتية لإنشاء نغمات رنين ومنبهات وإشعارات.</string>
     <string name="about_developers_title">المطورون:</string>
