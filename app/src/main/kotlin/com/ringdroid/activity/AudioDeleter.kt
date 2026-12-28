@@ -14,6 +14,7 @@ import androidx.annotation.RequiresApi
 import com.ringdroid.R
 import com.ringdroid.databinding.DialogConfirmDeleteBinding
 import com.ringdroid.util.PendingAction
+import com.ringdroid.util.RingdroidUtils
 import com.ringdroid.util.createDialog
 import java.io.File
 
@@ -63,38 +64,48 @@ internal class AudioDeleter(
         binding.btnCancel.setOnClickListener { dialog.dismiss() }
         binding.btnConfirmDelete.setOnClickListener {
             dialog.dismiss()
-            if (Build.VERSION.SDK_INT < Build.VERSION_CODES.Q && filePath != null) {
-                val file = File(filePath)
-                if (!file.delete()) {
-                    Log.w(TAG, "Failed to delete $file")
-                }
-            }
-            deleteFromMediaStore(uri)
+            val file =
+                filePath?.takeIf {
+                    Build.VERSION.SDK_INT < Build.VERSION_CODES.Q
+                }?.let { path -> File(path) }
+            deleteFromMediaStore(uri, file)
         }
         dialog.show()
     }
 
-    private fun deleteFromMediaStore(uri: Uri) {
-        try {
-            if (activity.contentResolver.delete(uri, null, null) == 0) {
-                showFailed(null)
-            } else {
-                onDeleted()
+    private fun deleteFromMediaStore(uri: Uri, file: File? = null) {
+        val resolver = activity.contentResolver
+        RingdroidUtils.BACKGROUND.execute {
+            if (file != null && !file.delete()) {
+                Log.w(TAG, "Failed to delete $file")
             }
-        } catch (e: SecurityException) {
-            if (Build.VERSION.SDK_INT ==
-                Build.VERSION_CODES.Q
-            ) {
-                requestConsent(uri, e)
-            } else {
-                showFailed(e)
+            var deleted = false
+            var error: RuntimeException? = null
+            try {
+                deleted = resolver.delete(uri, null, null) > 0
+            } catch (e: SecurityException) {
+                error = e
+            } catch (e: IllegalArgumentException) {
+                error = e
+            } catch (e: IllegalStateException) {
+                error = e
+            } catch (e: UnsupportedOperationException) {
+                error = e
             }
-        } catch (e: IllegalArgumentException) {
-            showFailed(e)
-        } catch (e: IllegalStateException) {
-            showFailed(e)
-        } catch (e: UnsupportedOperationException) {
-            showFailed(e)
+            activity.runOnUiThread { onDeleteFinished(uri, deleted, error) }
+        }
+    }
+
+    private fun onDeleteFinished(uri: Uri, deleted: Boolean, error: RuntimeException?) {
+        when {
+            activity.isFinishing || activity.isDestroyed -> Unit
+
+            deleted -> onDeleted()
+
+            error is SecurityException && Build.VERSION.SDK_INT == Build.VERSION_CODES.Q ->
+                requestConsent(uri, error)
+
+            else -> showFailed(error)
         }
     }
 
