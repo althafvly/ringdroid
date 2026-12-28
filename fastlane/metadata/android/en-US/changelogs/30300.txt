@@ -1,0 +1,10 @@
+• Light theme that follows the system setting
+• Share sounds from the list or right after saving
+• Edit audio shared from other apps
+• Sharper app icon
+• Search treats % and _ as normal characters
+• Deleting sounds and assigning contact ringtones no longer freeze the app
+• Error messages show the actual cause
+• Better TalkBack support
+• Playback keeps going when the screen rotates
+• Clearer text and a smaller app
