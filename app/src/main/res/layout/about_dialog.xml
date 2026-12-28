@@ -32,8 +32,8 @@
     <!-- App Icon -->
     <ImageView
         android:id="@+id/about_icon"
-        android:layout_width="56dp"
-        android:layout_height="56dp"
+        android:layout_width="72dp"
+        android:layout_height="72dp"
         android:contentDescription="@string/ringdroid_app_name"
         android:src="@drawable/ic_launcher" />
 
