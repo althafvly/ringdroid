@@ -12,6 +12,7 @@ import androidx.core.content.edit
 import androidx.core.content.getSystemService
 import androidx.lifecycle.AndroidViewModel
 import com.ringdroid.data.AudioQuery
+import com.ringdroid.data.AudioSearch
 import com.ringdroid.data.AudioSort
 import com.ringdroid.soundfile.SoundFile
 import com.ringdroid.util.ListenerEvents
@@ -54,7 +55,6 @@ internal class SelectViewModel(application: Application) : AndroidViewModel(appl
         val query =
             AudioQuery.build(
                 showAll,
-                filter,
                 SoundFile.getSupportedExtensions(),
                 storageRoots(),
                 sort,
@@ -73,6 +73,10 @@ internal class SelectViewModel(application: Application) : AndroidViewModel(appl
             try {
                 internal = query.run(resolver, MediaStore.Audio.Media.INTERNAL_CONTENT_URI)
                 external = query.run(resolver, MediaStore.Audio.Media.EXTERNAL_CONTENT_URI)
+                if (!filter.isNullOrEmpty()) {
+                    internal = internal?.let { AudioSearch.filter(it, filter) }
+                    external = external?.let { AudioSearch.filter(it, filter) }
+                }
             } catch (e: SecurityException) {
                 failed(e)
                 return@execute
