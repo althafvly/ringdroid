@@ -33,7 +33,8 @@
         <com.ringdroid.view.WaveformView
             android:id="@+id/waveform"
             android:layout_width="match_parent"
-            android:layout_height="match_parent" />
+            android:layout_height="match_parent"
+            android:contentDescription="@string/waveform_description" />
 
         <com.ringdroid.view.MarkerView
             android:id="@+id/startmarker"

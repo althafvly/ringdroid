@@ -2,6 +2,8 @@
 <resources>
     <string name="button_start_record_activity">새로 녹음</string>
     <string name="button_options">옵션</string>
+    <string name="button_back">뒤로</string>
+    <string name="button_clear">지우기</string>
     <string name="list_is_empty">오디오 파일이 없습니다. 메뉴에서 ‘모든 오디오 표시’를 사용해 보세요.</string>
 
     <string name="menu_show_all_audio">모든 오디오 표시</string>

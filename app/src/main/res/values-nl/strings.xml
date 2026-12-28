@@ -2,6 +2,8 @@
 <resources>
     <string name="button_start_record_activity">Nieuwe opname</string>
     <string name="button_options">Opties</string>
+    <string name="button_back">Terug</string>
+    <string name="button_clear">Wissen</string>
     <string name="list_is_empty">Geen audiobestanden gevonden. Probeer ‘Toon alle audio’ in het menu.</string>
 
     <string name="menu_show_all_audio">Toon alle audio</string>

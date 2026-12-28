@@ -2,6 +2,8 @@ package com.ringdroid.dialog
 
 import android.view.LayoutInflater
 import android.view.View
+import android.view.accessibility.AccessibilityNodeInfo
+import android.widget.Switch
 import com.ringdroid.BuildConfig
 import com.ringdroid.R
 import com.ringdroid.data.AudioSort
@@ -27,6 +29,18 @@ internal object OptionsPopup {
         binding.menuAboutVersion.text =
             context.getString(R.string.version_label, BuildConfig.VERSION_NAME)
         val popup = Popups.create(binding.root, WIDTH_DP)
+        binding.menuItemShowAll.accessibilityDelegate =
+            object : View.AccessibilityDelegate() {
+                override fun onInitializeAccessibilityNodeInfo(
+                    host: View,
+                    info: AccessibilityNodeInfo,
+                ) {
+                    super.onInitializeAccessibilityNodeInfo(host, info)
+                    info.className = Switch::class.java.name
+                    info.isCheckable = true
+                    info.isChecked = checked
+                }
+            }
         binding.menuItemShowAll.setOnClickListener {
             checked = !checked
             binding.switchShowAll.isChecked = checked

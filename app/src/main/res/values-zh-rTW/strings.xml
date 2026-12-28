@@ -2,6 +2,8 @@
 <resources>
     <string name="button_start_record_activity">錄製新內容</string>
     <string name="button_options">選項</string>
+    <string name="button_back">返回</string>
+    <string name="button_clear">清除</string>
     <string name="list_is_empty">找不到音訊檔案。請嘗試選單中的「顯示所有音訊」。</string>
 
     <string name="menu_show_all_audio">顯示所有音訊</string>

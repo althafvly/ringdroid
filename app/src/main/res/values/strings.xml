@@ -24,6 +24,8 @@
     <!-- Audio list screen -->
     <string name="button_start_record_activity">Record New</string>
     <string name="button_options">Options</string>
+    <string name="button_back">Back</string>
+    <string name="button_clear">Clear</string>
     <string name="list_is_empty">No audio files found. Try ‘Show All Audio’ in the menu.</string>
 
     <!-- Options menu (three-dot menu on the list screen) -->

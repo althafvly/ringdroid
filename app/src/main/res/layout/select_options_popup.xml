@@ -63,6 +63,7 @@
             android:layout_height="wrap_content"
             android:clickable="false"
             android:focusable="false"
+            android:importantForAccessibility="no"
             android:showText="false"
             android:splitTrack="false"
             android:thumb="@drawable/switch_thumb_selector"

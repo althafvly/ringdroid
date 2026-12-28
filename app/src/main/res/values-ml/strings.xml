@@ -2,6 +2,8 @@
 <resources>
     <string name="button_start_record_activity">പുതിയത് റെക്കോർഡ് ചെയ്യുക</string>
     <string name="button_options">ഓപ്ഷനുകൾ</string>
+    <string name="button_back">മടങ്ങുക</string>
+    <string name="button_clear">മായ്ക്കുക</string>
     <string name="list_is_empty">ഓഡിയോ ഫയലുകളൊന്നും കണ്ടെത്താനായില്ല. മെനുവിൽ “എല്ലാ ഓഡിയോയും കാണിക്കുക” പരീക്ഷിക്കുക.</string>
 
     <string name="menu_show_all_audio">എല്ലാ ഓഡിയോയും കാണിക്കുക</string>

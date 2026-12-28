@@ -2,6 +2,8 @@
 <resources>
     <string name="button_start_record_activity">تسجيل جديد</string>
     <string name="button_options">خيارات</string>
+    <string name="button_back">رجوع</string>
+    <string name="button_clear">مسح</string>
     <string name="list_is_empty">لا توجد ملفات صوتية. جرّب \"عرض كل الملفات الصوتية\" من القائمة.</string>
 
     <string name="menu_show_all_audio">عرض كل الملفات الصوتية</string>

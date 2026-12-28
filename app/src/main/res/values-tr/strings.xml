@@ -2,6 +2,8 @@
 <resources>
     <string name="button_start_record_activity">Yeni Kaydet</string>
     <string name="button_options">Seçenekler</string>
+    <string name="button_back">Geri</string>
+    <string name="button_clear">Temizle</string>
     <string name="list_is_empty">Ses dosyası bulunamadı. Menüden “Tüm Sesleri Göster” seçeneğini deneyin.</string>
 
     <string name="menu_show_all_audio">Tüm Sesleri Göster</string>

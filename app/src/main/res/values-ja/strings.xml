@@ -2,6 +2,8 @@
 <resources>
     <string name="button_start_record_activity">新しく録音</string>
     <string name="button_options">オプション</string>
+    <string name="button_back">戻る</string>
+    <string name="button_clear">クリア</string>
     <string name="list_is_empty">オーディオファイルが見つかりません。メニューの「すべてのオーディオを表示」をお試しください。</string>
 
     <string name="menu_show_all_audio">すべてのオーディオを表示</string>

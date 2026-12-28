@@ -2,6 +2,8 @@
 <resources>
     <string name="button_start_record_activity">Grabar Nuevo</string>
     <string name="button_options">Opciones</string>
+    <string name="button_back">Atrás</string>
+    <string name="button_clear">Borrar</string>
     <string name="list_is_empty">No se encontraron archivos de audio. Prueba “Mostrar todo el audio” en el menú.</string>
 
     <string name="menu_show_all_audio">Mostrar todo el audio</string>

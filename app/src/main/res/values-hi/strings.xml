@@ -2,6 +2,8 @@
 <resources>
     <string name="button_start_record_activity">नया रिकॉर्ड करें</string>
     <string name="button_options">विकल्प</string>
+    <string name="button_back">वापस</string>
+    <string name="button_clear">साफ़ करें</string>
     <string name="list_is_empty">कोई ऑडियो फ़ाइल नहीं मिली। मेनू में “सभी ऑडियो दिखाएँ” आज़माएं।</string>
 
     <string name="menu_show_all_audio">सभी ऑडियो दिखाएँ</string>

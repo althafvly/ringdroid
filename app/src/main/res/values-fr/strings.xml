@@ -2,6 +2,8 @@
 <resources>
     <string name="button_start_record_activity">Enregistrer Nouveau</string>
     <string name="button_options">Options</string>
+    <string name="button_back">Retour</string>
+    <string name="button_clear">Effacer</string>
     <string name="list_is_empty">Aucun fichier audio trouvé. Essayez « Afficher tous les fichiers audio » dans le menu.</string>
 
     <string name="menu_show_all_audio">Afficher tous les fichiers audio</string>

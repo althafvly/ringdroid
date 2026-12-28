@@ -2,6 +2,8 @@
 <resources>
     <string name="button_start_record_activity">Gravar Novo</string>
     <string name="button_options">Opções</string>
+    <string name="button_back">Voltar</string>
+    <string name="button_clear">Limpar</string>
     <string name="list_is_empty">Nenhum arquivo de áudio encontrado. Tente “Mostrar Todo o Áudio” no menu.</string>
 
     <string name="menu_show_all_audio">Mostrar Todo o Áudio</string>

@@ -2,6 +2,8 @@
 <resources>
     <string name="button_start_record_activity">Registra Nuovo</string>
     <string name="button_options">Opzioni</string>
+    <string name="button_back">Indietro</string>
+    <string name="button_clear">Cancella</string>
     <string name="list_is_empty">Nessun file audio trovato. Prova “Mostra tutti gli audio” nel menu.</string>
 
     <string name="menu_show_all_audio">Mostra tutti gli audio</string>

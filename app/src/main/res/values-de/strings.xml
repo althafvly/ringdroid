@@ -2,6 +2,8 @@
 <resources>
     <string name="button_start_record_activity">Neu aufnehmen</string>
     <string name="button_options">Optionen</string>
+    <string name="button_back">Zurück</string>
+    <string name="button_clear">Löschen</string>
     <string name="list_is_empty">Keine Audiodateien gefunden. Versuchen Sie „Alle Audiodateien anzeigen“ im Menü.</string>
 
     <string name="menu_show_all_audio">Alle Audiodateien anzeigen</string>

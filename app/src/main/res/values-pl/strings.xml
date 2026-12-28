@@ -2,6 +2,8 @@
 <resources>
     <string name="button_start_record_activity">Nagraj nowy</string>
     <string name="button_options">Opcje</string>
+    <string name="button_back">Wstecz</string>
+    <string name="button_clear">Wyczyść</string>
     <string name="list_is_empty">Nie znaleziono plików audio. Spróbuj „Pokaż wszystkie pliki audio” w menu.</string>
 
     <string name="menu_show_all_audio">Pokaż wszystkie pliki audio</string>

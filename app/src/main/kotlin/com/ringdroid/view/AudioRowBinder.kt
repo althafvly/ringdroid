@@ -24,6 +24,11 @@ internal class AudioRowBinder(private val onOptions: (anchor: View, position: In
             R.id.row_options_button -> {
                 val position = cursor.position
                 view.setOnClickListener { onOptions(it, position) }
+                val title = cursor.getString(
+                    cursor.getColumnIndexOrThrow(MediaStore.Audio.Media.TITLE),
+                )
+                view.contentDescription =
+                    view.context.getString(R.string.button_options) + ", " + title.orEmpty()
             }
 
             R.id.row_icon -> {
