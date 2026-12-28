@@ -79,13 +79,7 @@
     <string name="require_contacts_permission">يلزم إذن جهات الاتصال لتعيين النغمات</string>
 
     <string name="about_description">قص الملفات الصوتية لإنشاء نغمات رنين ومنبهات وإشعارات.</string>
-    <string name="about_tips_title">نصائح:</string>
-    <string name="about_tip_play">انقر على شكل الموجة للتشغيل</string>
-    <string name="about_tip_markers">انقر على البداية/النهاية أثناء التشغيل لتعيين العلامات</string>
     <string name="about_developers_title">المطورون:</string>
-    <string name="about_graphics_title">الرسومات:</string>
-    <string name="about_support_title">الدعم:</string>
-    <string name="about_enhancements_title">التحسينات:</string>
     <string name="about_license">برنامج مجاني بترخيص Apache 2.0.</string>
     <string name="about_source_title">كود المصدر:</string>
 </resources>

@@ -79,13 +79,7 @@
     <string name="require_contacts_permission">Permesso dei contatti necessario per assegnare le suonerie</string>
 
     <string name="about_description">Taglia file audio per creare suonerie, sveglie e notifiche.</string>
-    <string name="about_tips_title">Suggerimenti:</string>
-    <string name="about_tip_play">Tocca la forma d\'onda per riprodurre</string>
-    <string name="about_tip_markers">Tocca Inizio/Fine durante la riproduzione per impostare i marcatori</string>
     <string name="about_developers_title">Sviluppatori:</string>
-    <string name="about_graphics_title">Grafica:</string>
-    <string name="about_support_title">Supporto:</string>
-    <string name="about_enhancements_title">Miglioramenti:</string>
     <string name="about_license">Software libero con licenza Apache 2.0.</string>
     <string name="about_source_title">Codice sorgente:</string>
 </resources>

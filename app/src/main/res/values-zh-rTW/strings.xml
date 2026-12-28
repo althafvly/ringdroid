@@ -79,13 +79,7 @@
     <string name="require_contacts_permission">需要聯絡人權限才能指定鈴聲</string>
 
     <string name="about_description">剪輯音訊檔案，製作鈴聲、鬧鐘和通知音。</string>
-    <string name="about_tips_title">提示:</string>
-    <string name="about_tip_play">輕觸波形即可播放</string>
-    <string name="about_tip_markers">播放時輕觸「開始/結束」設定標記</string>
     <string name="about_developers_title">開發者:</string>
-    <string name="about_graphics_title">圖形:</string>
-    <string name="about_support_title">支援:</string>
-    <string name="about_enhancements_title">增強功能:</string>
     <string name="about_license">採用 Apache 2.0 的自由軟體。</string>
     <string name="about_source_title">原始碼:</string>
 </resources>

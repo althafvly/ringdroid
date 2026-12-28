@@ -79,13 +79,7 @@
     <string name="require_contacts_permission">റിംഗ്‌ടോൺ നൽകാൻ കോൺടാക്റ്റ് അനുമതി വേണം</string>
 
     <string name="about_description">ഓഡിയോ ഫയലുകൾ മുറിച്ച് റിംഗ്‌ടോണുകൾ, അലാറങ്ങൾ, നോട്ടിഫിക്കേഷനുകൾ ഉണ്ടാക്കുക.</string>
-    <string name="about_tips_title">നുറുങ്ങുകൾ:</string>
-    <string name="about_tip_play">പ്ലേ ചെയ്യാൻ വേവ്ഫോമിൽ ടാപ്പ് ചെയ്യുക</string>
-    <string name="about_tip_markers">മാർക്കറുകൾ സജ്ജമാക്കാൻ പ്ലേ ചെയ്യുമ്പോൾ Start/End ടാപ്പുചെയ്യുക</string>
     <string name="about_developers_title">ഡെവലപ്പർമാർ:</string>
-    <string name="about_graphics_title">ഗ്രാഫിക്സ്:</string>
-    <string name="about_support_title">പിന്തുണ:</string>
-    <string name="about_enhancements_title">മെച്ചപ്പെടുത്തലുകൾ:</string>
     <string name="about_license">Apache 2.0 പ്രകാരമുള്ള സൗജന്യ സോഫ്റ്റ്‌വെയർ.</string>
     <string name="about_source_title">സോഴ്സ് കോഡ്:</string>
 </resources>

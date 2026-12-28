@@ -79,13 +79,7 @@
     <string name="require_contacts_permission">Autorisation des contacts requise pour attribuer les sonneries</string>
 
     <string name="about_description">Découpez des fichiers audio en sonneries, alarmes et notifications.</string>
-    <string name="about_tips_title">Conseils:</string>
-    <string name="about_tip_play">Touchez la forme d\'onde pour lire</string>
-    <string name="about_tip_markers">Appuyez sur Début/Fin pendant la lecture pour définir des marqueurs</string>
     <string name="about_developers_title">Développeurs:</string>
-    <string name="about_graphics_title">Graphismes:</string>
-    <string name="about_support_title">Support:</string>
-    <string name="about_enhancements_title">Améliorations:</string>
     <string name="about_license">Logiciel libre sous Apache 2.0.</string>
     <string name="about_source_title">Code source:</string>
 </resources>

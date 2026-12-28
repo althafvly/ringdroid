@@ -79,13 +79,7 @@
     <string name="require_contacts_permission">Se necesita permiso de contactos para asignar tonos</string>
 
     <string name="about_description">Corta archivos de audio para crear tonos, alarmas y notificaciones.</string>
-    <string name="about_tips_title">Consejos:</string>
-    <string name="about_tip_play">Toca la forma de onda para reproducir</string>
-    <string name="about_tip_markers">Toque Inicio/Fin mientras se reproduce para establecer marcadores</string>
     <string name="about_developers_title">Desarrolladores:</string>
-    <string name="about_graphics_title">Gráficos:</string>
-    <string name="about_support_title">Soporte:</string>
-    <string name="about_enhancements_title">Mejoras:</string>
     <string name="about_license">Software libre bajo Apache 2.0.</string>
     <string name="about_source_title">Código fuente:</string>
 </resources>

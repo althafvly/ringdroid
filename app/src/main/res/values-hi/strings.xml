@@ -79,13 +79,7 @@
     <string name="require_contacts_permission">रिंगटोन असाइन करने के लिए संपर्क अनुमति आवश्यक है</string>
 
     <string name="about_description">ऑडियो फ़ाइलों को काटकर रिंगटोन, अलार्म और सूचनाएं बनाएं।</string>
-    <string name="about_tips_title">टिप्स:</string>
-    <string name="about_tip_play">चलाने के लिए वेवफ़ॉर्म पर टैप करें</string>
-    <string name="about_tip_markers">मार्कर सेट करने के लिए चलाने के दौरान शुरुआत/समाप्ति पर टैप करें</string>
     <string name="about_developers_title">डेवलपर्स:</string>
-    <string name="about_graphics_title">ग्राफिक्स:</string>
-    <string name="about_support_title">समर्थन:</string>
-    <string name="about_enhancements_title">सुधार:</string>
     <string name="about_license">Apache 2.0 के तहत मुफ़्त सॉफ़्टवेयर।</string>
     <string name="about_source_title">स्रोत कोड:</string>
 </resources>

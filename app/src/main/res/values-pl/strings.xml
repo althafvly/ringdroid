@@ -79,13 +79,7 @@
     <string name="require_contacts_permission">Wymagane uprawnienie do kontaktów, aby przypisywać dzwonki</string>
 
     <string name="about_description">Przycinaj pliki audio na dzwonki, alarmy i powiadomienia.</string>
-    <string name="about_tips_title">Wskazówki:</string>
-    <string name="about_tip_play">Dotknij przebiegu fali, aby odtworzyć</string>
-    <string name="about_tip_markers">Dotknij Start/Koniec podczas odtwarzania, aby ustawić znaczniki</string>
     <string name="about_developers_title">Deweloperzy:</string>
-    <string name="about_graphics_title">Grafika:</string>
-    <string name="about_support_title">Wsparcie:</string>
-    <string name="about_enhancements_title">Ulepszenia:</string>
     <string name="about_license">Wolne oprogramowanie na licencji Apache 2.0.</string>
     <string name="about_source_title">Kod źródłowy:</string>
 </resources>

@@ -79,13 +79,7 @@
     <string name="require_contacts_permission">벨소리를 할당하려면 연락처 권한이 필요합니다</string>
 
     <string name="about_description">오디오 파일을 잘라 벨소리, 알람, 알림을 만드세요.</string>
-    <string name="about_tips_title">팁:</string>
-    <string name="about_tip_play">파형을 탭하여 재생</string>
-    <string name="about_tip_markers">재생 중에 시작/종료를 탭하여 마커를 설정합니다</string>
     <string name="about_developers_title">개발자:</string>
-    <string name="about_graphics_title">그래픽:</string>
-    <string name="about_support_title">지원:</string>
-    <string name="about_enhancements_title">개선 사항:</string>
     <string name="about_license">Apache 2.0 기반 무료 소프트웨어입니다.</string>
     <string name="about_source_title">소스 코드:</string>
 </resources>

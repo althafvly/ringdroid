@@ -79,13 +79,7 @@
     <string name="require_contacts_permission">Contacttoestemming nodig om beltonen toe te wijzen</string>
 
     <string name="about_description">Knip audiobestanden tot beltonen, alarmen en meldingen.</string>
-    <string name="about_tips_title">Tips:</string>
-    <string name="about_tip_play">Tik op de golfvorm om af te spelen</string>
-    <string name="about_tip_markers">Tik op Start/Einde tijdens het afspelen om markeringen in te stellen</string>
     <string name="about_developers_title">Ontwikkelaars:</string>
-    <string name="about_graphics_title">Grafisch:</string>
-    <string name="about_support_title">Ondersteuning:</string>
-    <string name="about_enhancements_title">Verbeteringen:</string>
     <string name="about_license">Vrije software onder Apache 2.0.</string>
     <string name="about_source_title">Broncode:</string>
 </resources>

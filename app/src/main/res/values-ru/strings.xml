@@ -79,13 +79,7 @@
     <string name="require_contacts_permission">Нужно разрешение на контакты для назначения рингтонов</string>
 
     <string name="about_description">Обрезайте аудиофайлы, создавая рингтоны, будильники и уведомления.</string>
-    <string name="about_tips_title">Советы:</string>
-    <string name="about_tip_play">Нажмите на волну для воспроизведения</string>
-    <string name="about_tip_markers">Нажмите Начало/Конец во время воспроизведения, чтобы установить маркеры</string>
     <string name="about_developers_title">Разработчики:</string>
-    <string name="about_graphics_title">Графика:</string>
-    <string name="about_support_title">Поддержка:</string>
-    <string name="about_enhancements_title">Улучшения:</string>
     <string name="about_license">Свободное ПО под лицензией Apache 2.0.</string>
     <string name="about_source_title">Исходный код:</string>
 </resources>

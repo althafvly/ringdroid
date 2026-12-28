@@ -79,13 +79,7 @@
     <string name="require_contacts_permission">需要联系人权限才能分配铃声</string>
 
     <string name="about_description">剪辑音频文件，制作铃声、闹钟和通知音。</string>
-    <string name="about_tips_title">提示:</string>
-    <string name="about_tip_play">点按波形即可播放</string>
-    <string name="about_tip_markers">播放时轻触“开始/结束”设置标记</string>
     <string name="about_developers_title">开发者:</string>
-    <string name="about_graphics_title">图形:</string>
-    <string name="about_support_title">支持:</string>
-    <string name="about_enhancements_title">增强功能:</string>
     <string name="about_license">基于 Apache 2.0 的自由软件。</string>
     <string name="about_source_title">源代码:</string>
 </resources>

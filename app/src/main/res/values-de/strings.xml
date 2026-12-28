@@ -79,13 +79,7 @@
     <string name="require_contacts_permission">Kontaktberechtigung zum Zuweisen von Klingeltönen nötig</string>
 
     <string name="about_description">Audiodateien zu Klingeltönen, Weckern und Benachrichtigungen schneiden.</string>
-    <string name="about_tips_title">Tipps:</string>
-    <string name="about_tip_play">Zum Abspielen auf die Wellenform tippen</string>
-    <string name="about_tip_markers">Tippen Sie während der Wiedergabe auf Start/Ende, um Markierungen zu setzen</string>
     <string name="about_developers_title">Entwickler:</string>
-    <string name="about_graphics_title">Grafik:</string>
-    <string name="about_support_title">Support:</string>
-    <string name="about_enhancements_title">Verbesserungen:</string>
     <string name="about_license">Freie Software unter Apache 2.0.</string>
     <string name="about_source_title">Quellcode:</string>
 </resources>

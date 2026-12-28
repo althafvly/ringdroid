@@ -79,13 +79,7 @@
     <string name="require_contacts_permission">着信音の割り当てには連絡先の権限が必要です</string>
 
     <string name="about_description">音声ファイルをカットして着信音、アラーム、通知を作成します。</string>
-    <string name="about_tips_title">ヒント:</string>
-    <string name="about_tip_play">波形をタップして再生</string>
-    <string name="about_tip_markers">再生中に開始/終了をタップしてマーカーを設定します</string>
     <string name="about_developers_title">開発者:</string>
-    <string name="about_graphics_title">グラフィック:</string>
-    <string name="about_support_title">サポート:</string>
-    <string name="about_enhancements_title">機能強化:</string>
     <string name="about_license">Apache 2.0 のフリーソフトウェアです。</string>
     <string name="about_source_title">ソースコード:</string>
 </resources>
