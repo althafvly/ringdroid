@@ -68,7 +68,11 @@ class ContactRingtonePicker(
     private fun onContactPicked(contactUri: Uri?) {
         val ringtone = pending.uri
         pending.uri = null
-        if (contactUri != null && ringtone != null) {
+        if (contactUri == null || ringtone == null) {
+            onDone.run()
+            return
+        }
+        RingdroidUtils.BACKGROUND.execute {
             val name =
                 try {
                     assign(contactUri, ringtone)
@@ -79,6 +83,12 @@ class ContactRingtonePicker(
                     Log.e(TAG, "Failed to assign ringtone to $contactUri", e)
                     null
                 }
+            activity.runOnUiThread { onAssigned(name) }
+        }
+    }
+
+    private fun onAssigned(name: String?) {
+        if (!activity.isFinishing && !activity.isDestroyed) {
             val message =
                 if (name != null) {
                     activity.getString(R.string.success_contact_ringtone) + " " + name
